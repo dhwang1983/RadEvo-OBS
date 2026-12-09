@@ -1,0 +1,12389 @@
+[
+ {
+  "modern": "⺀",
+  "ancestor": "冬",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "冬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "⺊",
+  "ancestor": "卣",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卣",
+    "count": 2
+   },
+   {
+    "radical": "囗",
+    "count": 1
+   },
+   {
+    "radical": "卜",
+    "count": 1
+   },
+   {
+    "radical": "歺",
+    "count": 1
+   },
+   {
+    "radical": "虍",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "⺌",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "火",
+    "count": 1
+   },
+   {
+    "radical": "几",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "⺼",
+  "ancestor": "肉",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "肉",
+    "count": 4
+   },
+   {
+    "radical": "丁",
+    "count": 1
+   },
+   {
+    "radical": "𠁥",
+    "count": 1
+   },
+   {
+    "radical": "京",
+    "count": 1
+   },
+   {
+    "radical": "甲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "コ",
+  "ancestor": "帚",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 5
+   },
+   {
+    "radical": "屮",
+    "count": 2
+   },
+   {
+    "radical": "凵",
+    "count": 2
+   },
+   {
+    "radical": "廌",
+    "count": 2
+   },
+   {
+    "radical": "心",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "ユ",
+  "ancestor": "厂",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "厂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㇀",
+  "ancestor": "七",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "七",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㇇",
+  "ancestor": "水",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "水",
+    "count": 1
+   },
+   {
+    "radical": "今",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㇉",
+  "ancestor": "丂",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㐁",
+  "ancestor": "㐁",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "㐄",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "虫",
+    "count": 1
+   },
+   {
+    "radical": "𠂤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㐅",
+  "ancestor": "网",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "䇂",
+    "count": 1
+   },
+   {
+    "radical": "虫",
+    "count": 1
+   },
+   {
+    "radical": "网",
+    "count": 1
+   },
+   {
+    "radical": "爻",
+    "count": 1
+   },
+   {
+    "radical": "甶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㐆",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "身",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㐌",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "它",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㐭",
+  "ancestor": "㐭",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "㑴",
+  "ancestor": "帚",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "帚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㔾",
+  "ancestor": "卩",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "㚔",
+  "ancestor": "㚔",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "㚘",
+  "ancestor": "大",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "立",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㝉",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㝴",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㝵",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "貝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㞢",
+  "ancestor": "止",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "㠩",
+  "ancestor": "㠩",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "㠭",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "工",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㠯",
+  "ancestor": "㠯",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠂤",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "㡀",
+  "ancestor": "黹",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "巾",
+    "count": 1
+   },
+   {
+    "radical": "黹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㣇",
+  "ancestor": "㣇",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豸",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "㣎",
+  "ancestor": "稻穗符",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "稻穗符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㫃",
+  "ancestor": "㫃",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "㫗",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "石",
+    "count": 1
+   },
+   {
+    "radical": "覃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㯥",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "東",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㲋",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "兔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㳄",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "舟",
+    "count": 1
+   },
+   {
+    "radical": "欠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㳟",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "虎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㸚",
+  "ancestor": "火",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㽞",
+  "ancestor": "單",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "單",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "㿝",
+  "ancestor": "㿝",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "䀠",
+  "ancestor": "五",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "五",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "䂞",
+  "ancestor": "東",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "東",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "䇂",
+  "ancestor": "䇂",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "䏍",
+  "ancestor": "能",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "能",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "䏎",
+  "ancestor": "𣎆",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𣎆",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "䒑",
+  "ancestor": "水",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屰",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "䜌",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "幺",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "䠶",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "弓",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "䧹",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "隹",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "䩗",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "革",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "䩻",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "网",
+    "count": 1
+   },
+   {
+    "radical": "馬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "一",
+  "ancestor": "一",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 16
+   },
+   {
+    "radical": "屮",
+    "count": 9
+   },
+   {
+    "radical": "丨",
+    "count": 5
+   },
+   {
+    "radical": "大",
+    "count": 4
+   },
+   {
+    "radical": "丁",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "modern": "丁",
+  "ancestor": "丁",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丂",
+    "count": 4
+   },
+   {
+    "radical": "皿",
+    "count": 2
+   },
+   {
+    "radical": "宁",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丂",
+  "ancestor": "丂",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "于",
+    "count": 1
+   },
+   {
+    "radical": "我",
+    "count": 1
+   },
+   {
+    "radical": "亥",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "七",
+  "ancestor": "七",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "虍",
+    "count": 1
+   },
+   {
+    "radical": "乇",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丅",
+  "ancestor": "斤",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豕",
+    "count": 1
+   },
+   {
+    "radical": "斤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丆",
+  "ancestor": "矢",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "石",
+    "count": 1
+   },
+   {
+    "radical": "包围圆",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "万",
+  "ancestor": "万",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "上",
+  "ancestor": "上",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戈",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "下",
+  "ancestor": "下",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "丌",
+  "ancestor": "畀",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "畀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "不",
+  "ancestor": "不",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "丏",
+  "ancestor": "万",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "万",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丑",
+  "ancestor": "丑",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "且",
+  "ancestor": "且",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "网",
+    "count": 1
+   },
+   {
+    "radical": "鼎",
+    "count": 1
+   },
+   {
+    "radical": "叀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "世",
+  "ancestor": "止",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "丘",
+  "ancestor": "丘",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "羊",
+    "count": 1
+   },
+   {
+    "radical": "斤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丙",
+  "ancestor": "丙",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "业",
+  "ancestor": "黹",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丵",
+    "count": 1
+   },
+   {
+    "radical": "黹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "东",
+  "ancestor": "東",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "丝",
+  "ancestor": "糸",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "丨",
+  "ancestor": "丨",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屮",
+    "count": 4
+   },
+   {
+    "radical": "羊",
+    "count": 2
+   },
+   {
+    "radical": "土",
+    "count": 2
+   },
+   {
+    "radical": "廌",
+    "count": 2
+   },
+   {
+    "radical": "心",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丩",
+  "ancestor": "丩",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "丫",
+  "ancestor": "齊",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "齊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "中",
+  "ancestor": "中",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "東",
+    "count": 1
+   },
+   {
+    "radical": "束",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丮",
+  "ancestor": "丮",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𦟀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丯",
+  "ancestor": "丯",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "丰",
+  "ancestor": "丰",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "彗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丵",
+  "ancestor": "丵",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "丶",
+  "ancestor": "丶",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "一",
+    "count": 2
+   },
+   {
+    "radical": "乙",
+    "count": 2
+   },
+   {
+    "radical": "戈",
+    "count": 1
+   },
+   {
+    "radical": "八",
+    "count": 1
+   },
+   {
+    "radical": "戶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丷",
+  "ancestor": "大",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "八",
+    "count": 3
+   },
+   {
+    "radical": "丙",
+    "count": 1
+   },
+   {
+    "radical": "囗",
+    "count": 1
+   },
+   {
+    "radical": "必",
+    "count": 1
+   },
+   {
+    "radical": "己",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丸",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "土",
+    "count": 1
+   },
+   {
+    "radical": "㚔",
+    "count": 1
+   },
+   {
+    "radical": "亯",
+    "count": 1
+   },
+   {
+    "radical": "丮",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丹",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "井",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "主",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "王",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丿",
+  "ancestor": "丶",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": true,
+  "candidates": [
+   {
+    "radical": "丶",
+    "count": 5
+   },
+   {
+    "radical": "屮",
+    "count": 4
+   },
+   {
+    "radical": "人",
+    "count": 3
+   },
+   {
+    "radical": "刀",
+    "count": 3
+   },
+   {
+    "radical": "土",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "乀",
+  "ancestor": "水",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "辰",
+    "count": 1
+   },
+   {
+    "radical": "卜",
+    "count": 1
+   },
+   {
+    "radical": "工",
+    "count": 1
+   },
+   {
+    "radical": "乂",
+    "count": 1
+   },
+   {
+    "radical": "長",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "乁",
+  "ancestor": "气",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "气",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "乂",
+  "ancestor": "乂",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丨",
+    "count": 2
+   },
+   {
+    "radical": "爻",
+    "count": 1
+   },
+   {
+    "radical": "文",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "乃",
+  "ancestor": "乃",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "身",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "乇",
+  "ancestor": "乇",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "乍",
+  "ancestor": "乍",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "刀",
+    "count": 2
+   },
+   {
+    "radical": "卜",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "乎",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丂",
+    "count": 1
+   },
+   {
+    "radical": "气",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "乙",
+  "ancestor": "乙",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "乚",
+  "ancestor": "匕",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "女",
+    "count": 1
+   },
+   {
+    "radical": "子",
+    "count": 1
+   },
+   {
+    "radical": "爪",
+    "count": 1
+   },
+   {
+    "radical": "匕",
+    "count": 1
+   },
+   {
+    "radical": "七",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "乛",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "心",
+    "count": 1
+   },
+   {
+    "radical": "廌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "九",
+  "ancestor": "九",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "也",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "它",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "习",
+  "ancestor": "翼",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "翼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "乡",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "亅",
+  "ancestor": "亅",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "凵",
+    "count": 2
+   },
+   {
+    "radical": "丁",
+    "count": 1
+   },
+   {
+    "radical": "皿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "了",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "囗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "亇",
+  "ancestor": "竹",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "竹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "事",
+  "ancestor": "史",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "史",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "二",
+  "ancestor": "二",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "一",
+    "count": 2
+   },
+   {
+    "radical": "辰",
+    "count": 1
+   },
+   {
+    "radical": "𠂤",
+    "count": 1
+   },
+   {
+    "radical": "才",
+    "count": 1
+   },
+   {
+    "radical": "丰",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "亍",
+  "ancestor": "行",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "行",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "modern": "于",
+  "ancestor": "于",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "亏",
+  "ancestor": "于",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "于",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "云",
+  "ancestor": "云",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "互",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "且",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "五",
+  "ancestor": "五",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "井",
+  "ancestor": "井",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "亘",
+  "ancestor": "亘",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "月",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "亙",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "月",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "亚",
+  "ancestor": "亚",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亞",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "亞",
+  "ancestor": "亞",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "亠",
+  "ancestor": "京",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": true,
+  "candidates": [
+   {
+    "radical": "大",
+    "count": 4
+   },
+   {
+    "radical": "京",
+    "count": 4
+   },
+   {
+    "radical": "一",
+    "count": 3
+   },
+   {
+    "radical": "衣",
+    "count": 2
+   },
+   {
+    "radical": "亯",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "亡",
+  "ancestor": "亡",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "刀",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "交",
+  "ancestor": "交",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "交叉环符",
+  "ancestor": "交叉环符",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "亥",
+  "ancestor": "亥",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "享",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亯",
+    "count": 2
+   },
+   {
+    "radical": "羊",
+    "count": 1
+   },
+   {
+    "radical": "京",
+    "count": 1
+   },
+   {
+    "radical": "丮",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "京",
+  "ancestor": "京",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "亯",
+  "ancestor": "亯",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "亲",
+  "ancestor": "辛",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "亶",
+  "ancestor": "㐭",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㐭",
+    "count": 2
+   },
+   {
+    "radical": "虫",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "人",
+  "ancestor": "人",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "大",
+    "count": 3
+   },
+   {
+    "radical": "火",
+    "count": 2
+   },
+   {
+    "radical": "宀",
+    "count": 1
+   },
+   {
+    "radical": "丙",
+    "count": 1
+   },
+   {
+    "radical": "㫃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "亻",
+  "ancestor": "人",
+  "rule": "majority",
+  "support": 15,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "人",
+    "count": 28
+   },
+   {
+    "radical": "子",
+    "count": 3
+   },
+   {
+    "radical": "目",
+    "count": 2
+   },
+   {
+    "radical": "彳",
+    "count": 2
+   },
+   {
+    "radical": "爪",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "亼",
+  "ancestor": "亼",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "今",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "仄",
+  "ancestor": "大",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "今",
+  "ancestor": "今",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亼",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "modern": "仌",
+  "ancestor": "卣",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卣",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "从",
+  "ancestor": "人",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "人",
+    "count": 3
+   },
+   {
+    "radical": "來",
+    "count": 3
+   },
+   {
+    "radical": "㐭",
+    "count": 1
+   },
+   {
+    "radical": "㐁",
+    "count": 1
+   },
+   {
+    "radical": "巫",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "以",
+  "ancestor": "㠯",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㠯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "余",
+  "ancestor": "余",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亼",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "佰",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㐁",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "來",
+  "ancestor": "來",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "侵",
+  "ancestor": "帚",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "帚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "俞",
+  "ancestor": "亼",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亼",
+    "count": 2
+   },
+   {
+    "radical": "𠂤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "倒三角符",
+  "ancestor": "倒三角符",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "儿",
+  "ancestor": "人",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "人",
+    "count": 7
+   },
+   {
+    "radical": "凵",
+    "count": 1
+   },
+   {
+    "radical": "虎",
+    "count": 1
+   },
+   {
+    "radical": "𠁥",
+    "count": 1
+   },
+   {
+    "radical": "允",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "兀",
+  "ancestor": "臀",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卩",
+    "count": 2
+   },
+   {
+    "radical": "火",
+    "count": 1
+   },
+   {
+    "radical": "土",
+    "count": 1
+   },
+   {
+    "radical": "二",
+    "count": 1
+   },
+   {
+    "radical": "臀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "允",
+  "ancestor": "允",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "兂",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "女",
+    "count": 1
+   },
+   {
+    "radical": "二",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "元",
+  "ancestor": "元",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "兄",
+  "ancestor": "兄",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "口",
+    "count": 3
+   },
+   {
+    "radical": "示",
+    "count": 1
+   },
+   {
+    "radical": "八",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "兆",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "水",
+    "count": 1
+   },
+   {
+    "radical": "戶",
+    "count": 1
+   },
+   {
+    "radical": "㫃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "先",
+  "ancestor": "先",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "用",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "克",
+  "ancestor": "克",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "免",
+  "ancestor": "卩",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丁",
+    "count": 2
+   },
+   {
+    "radical": "冖",
+    "count": 2
+   },
+   {
+    "radical": "兔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "兓",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㣇",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "兔",
+  "ancestor": "兔",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "幸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "兕",
+  "ancestor": "兕",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "入",
+  "ancestor": "入",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "內",
+  "ancestor": "丙",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "兩",
+  "ancestor": "兩",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "八",
+  "ancestor": "八",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 7
+   },
+   {
+    "radical": "矢",
+    "count": 2
+   },
+   {
+    "radical": "鼎",
+    "count": 2
+   },
+   {
+    "radical": "黄",
+    "count": 2
+   },
+   {
+    "radical": "斤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "六",
+  "ancestor": "六",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "兮",
+  "ancestor": "兮",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "关",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "舟",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "其",
+  "ancestor": "其",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "冂",
+  "ancestor": "丙",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丙",
+    "count": 2
+   },
+   {
+    "radical": "宀",
+    "count": 1
+   },
+   {
+    "radical": "网",
+    "count": 1
+   },
+   {
+    "radical": "凡",
+    "count": 1
+   },
+   {
+    "radical": "冃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "冃",
+  "ancestor": "冃",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "冄",
+  "ancestor": "竹",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "竹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "内",
+  "ancestor": "丙",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "冉",
+  "ancestor": "冉",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "魚",
+    "count": 1
+   },
+   {
+    "radical": "竹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "冊",
+  "ancestor": "冊",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "冋",
+  "ancestor": "京",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "京",
+    "count": 2
+   },
+   {
+    "radical": "几",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "册",
+  "ancestor": "一",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "冊",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "冎",
+  "ancestor": "冎",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "冏",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丙",
+    "count": 2
+   },
+   {
+    "radical": "隹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "冓",
+  "ancestor": "冓",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "冖",
+  "ancestor": "冖",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "人",
+    "count": 3
+   },
+   {
+    "radical": "宀",
+    "count": 2
+   },
+   {
+    "radical": "爪",
+    "count": 2
+   },
+   {
+    "radical": "亼",
+    "count": 1
+   },
+   {
+    "radical": "爿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "冘",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "牛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "冫",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "肉",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "冬",
+  "ancestor": "冬",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "几",
+  "ancestor": "几",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "隹",
+    "count": 5
+   },
+   {
+    "radical": "辛",
+    "count": 3
+   },
+   {
+    "radical": "大",
+    "count": 2
+   },
+   {
+    "radical": "勹",
+    "count": 2
+   },
+   {
+    "radical": "宀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "凡",
+  "ancestor": "凡",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "凵",
+  "ancestor": "凵",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "囗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "凶",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "凵",
+    "count": 1
+   },
+   {
+    "radical": "乂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "凹",
+  "ancestor": "兕",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "兕",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "出",
+  "ancestor": "木",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "刀",
+  "ancestor": "刀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "齊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "刂",
+  "ancestor": "刀",
+  "rule": "majority",
+  "support": 7,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "刀",
+    "count": 16
+   },
+   {
+    "radical": "木",
+    "count": 2
+   },
+   {
+    "radical": "禾",
+    "count": 1
+   },
+   {
+    "radical": "䇂",
+    "count": 1
+   },
+   {
+    "radical": "网",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "刅",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "水",
+    "count": 1
+   },
+   {
+    "radical": "亡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "分",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "八",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "刖",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "圆圈符",
+    "count": 1
+   },
+   {
+    "radical": "舟",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "前",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "舟",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "力",
+  "ancestor": "力",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丶",
+    "count": 2
+   },
+   {
+    "radical": "火",
+    "count": 1
+   },
+   {
+    "radical": "衣",
+    "count": 1
+   },
+   {
+    "radical": "叀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "加",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "女",
+    "count": 1
+   },
+   {
+    "radical": "豆",
+    "count": 1
+   },
+   {
+    "radical": "力",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "劦",
+  "ancestor": "力",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "力",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "勹",
+  "ancestor": "勹",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丶",
+    "count": 2
+   },
+   {
+    "radical": "刀",
+    "count": 2
+   },
+   {
+    "radical": "旬",
+    "count": 2
+   },
+   {
+    "radical": "殳",
+    "count": 1
+   },
+   {
+    "radical": "歺",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "勺",
+  "ancestor": "氒",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "氒",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "勿",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "日",
+    "count": 1
+   },
+   {
+    "radical": "皿",
+    "count": 1
+   },
+   {
+    "radical": "彡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "包",
+  "ancestor": "圆圈符",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "圆圈符",
+    "count": 2
+   },
+   {
+    "radical": "勹",
+    "count": 2
+   },
+   {
+    "radical": "㿝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "包围圆",
+  "ancestor": "包围圆",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "匕",
+  "ancestor": "匕",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "人",
+    "count": 3
+   },
+   {
+    "radical": "豕",
+    "count": 1
+   },
+   {
+    "radical": "皀",
+    "count": 1
+   },
+   {
+    "radical": "歺",
+    "count": 1
+   },
+   {
+    "radical": "鼎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "北",
+  "ancestor": "燕",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "燕",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "匚",
+  "ancestor": "匚",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "虎",
+    "count": 1
+   },
+   {
+    "radical": "匕",
+    "count": 1
+   },
+   {
+    "radical": "𠃊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "匸",
+  "ancestor": "匚",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "匚",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "十",
+  "ancestor": "十",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屮",
+    "count": 6
+   },
+   {
+    "radical": "田",
+    "count": 3
+   },
+   {
+    "radical": "丨",
+    "count": 2
+   },
+   {
+    "radical": "土",
+    "count": 1
+   },
+   {
+    "radical": "阜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "卅",
+  "ancestor": "卅",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "升",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "阜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "午",
+  "ancestor": "午",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "卉",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㫃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "卌",
+  "ancestor": "卌",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "大",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "卑",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丨",
+    "count": 2
+   },
+   {
+    "radical": "田",
+    "count": 2
+   },
+   {
+    "radical": "高",
+    "count": 1
+   },
+   {
+    "radical": "妾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "卓",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "网",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "单",
+  "ancestor": "蝉",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "蝉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "南",
+  "ancestor": "南",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "卜",
+  "ancestor": "卜",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "下",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "卝",
+  "ancestor": "羊",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "卣",
+  "ancestor": "卣",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "卤",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鹵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "卩",
+  "ancestor": "卩",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "卯",
+  "ancestor": "卯",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㐁",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "卸",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "午",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "厂",
+  "ancestor": "厂",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "石",
+    "count": 3
+   },
+   {
+    "radical": "禾",
+    "count": 1
+   },
+   {
+    "radical": "辰",
+    "count": 1
+   },
+   {
+    "radical": "覃",
+    "count": 1
+   },
+   {
+    "radical": "厃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "厃",
+  "ancestor": "厃",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "厂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "厤",
+  "ancestor": "禾",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "禾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "厶",
+  "ancestor": "口",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "口",
+    "count": 4
+   },
+   {
+    "radical": "丁",
+    "count": 2
+   },
+   {
+    "radical": "虫",
+    "count": 1
+   },
+   {
+    "radical": "皀",
+    "count": 1
+   },
+   {
+    "radical": "允",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "厷",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丁",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "厸",
+  "ancestor": "矢",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "叀",
+  "ancestor": "叀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "又",
+  "ancestor": "又",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "殳",
+    "count": 3
+   },
+   {
+    "radical": "歺",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "叉",
+  "ancestor": "又",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "小",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "叔",
+  "ancestor": "尗",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "尗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "取",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "耳",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "口",
+  "ancestor": "口",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丁",
+    "count": 5
+   },
+   {
+    "radical": "止",
+    "count": 3
+   },
+   {
+    "radical": "京",
+    "count": 2
+   },
+   {
+    "radical": "亯",
+    "count": 2
+   },
+   {
+    "radical": "𦰩",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "古",
+  "ancestor": "克",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豕",
+    "count": 1
+   },
+   {
+    "radical": "中",
+    "count": 1
+   },
+   {
+    "radical": "克",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "句",
+  "ancestor": "丩",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠁥",
+    "count": 2
+   },
+   {
+    "radical": "丩",
+    "count": 1
+   },
+   {
+    "radical": "拘",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "只",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "甾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "召",
+  "ancestor": "刀",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "刀",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "可",
+  "ancestor": "丂",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丂",
+    "count": 2
+   },
+   {
+    "radical": "戈",
+    "count": 1
+   },
+   {
+    "radical": "乃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "史",
+  "ancestor": "史",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "右",
+  "ancestor": "右",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "示",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "司",
+  "ancestor": "司",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "示",
+    "count": 1
+   },
+   {
+    "radical": "冊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "叹",
+  "ancestor": "人",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "吂",
+  "ancestor": "𣎆",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𣎆",
+    "count": 1
+   },
+   {
+    "radical": "𦟀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "吅",
+  "ancestor": "口",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "口",
+    "count": 4
+   },
+   {
+    "radical": "單",
+    "count": 1
+   },
+   {
+    "radical": "襄",
+    "count": 1
+   },
+   {
+    "radical": "斝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "合",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "口",
+    "count": 3
+   },
+   {
+    "radical": "亼",
+    "count": 2
+   },
+   {
+    "radical": "彳",
+    "count": 1
+   },
+   {
+    "radical": "示",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "同",
+  "ancestor": "同",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "吏",
+  "ancestor": "史",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "史",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "吕",
+  "ancestor": "口",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "吝",
+  "ancestor": "文",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "文",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "启",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "吾",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "兔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "呂",
+  "ancestor": "口",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "呆",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "子",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "周",
+  "ancestor": "周",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "咼",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "囗",
+    "count": 1
+   },
+   {
+    "radical": "卜",
+    "count": 1
+   },
+   {
+    "radical": "冎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "品",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "匚",
+    "count": 1
+   },
+   {
+    "radical": "川",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "啇",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "辛",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "啚",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㐭",
+    "count": 1
+   },
+   {
+    "radical": "王",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "善",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠁥",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "喜",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "壴",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "單",
+  "ancestor": "單",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "蝉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "嗇",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "禾",
+    "count": 1
+   },
+   {
+    "radical": "㐭",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "嘼",
+  "ancestor": "單",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "單",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "囗",
+  "ancestor": "囗",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "甶",
+    "count": 2
+   },
+   {
+    "radical": "乙",
+    "count": 1
+   },
+   {
+    "radical": "中",
+    "count": 1
+   },
+   {
+    "radical": "卣",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "囙",
+  "ancestor": "卣",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卣",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "囚",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "井",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "四",
+  "ancestor": "囧",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "囧",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "回",
+  "ancestor": "㐭",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㐭",
+    "count": 2
+   },
+   {
+    "radical": "來",
+    "count": 1
+   },
+   {
+    "radical": "𩫏",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "囟",
+  "ancestor": "囟",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "囧",
+  "ancestor": "囧",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "囬",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "包围圆",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "囱",
+  "ancestor": "丶",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "囿",
+  "ancestor": "囿",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "圆圈符",
+  "ancestor": "圆圈符",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "土",
+  "ancestor": "土",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "口",
+    "count": 3
+   },
+   {
+    "radical": "卩",
+    "count": 3
+   },
+   {
+    "radical": "大",
+    "count": 3
+   },
+   {
+    "radical": "丶",
+    "count": 2
+   },
+   {
+    "radical": "一",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "圥",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "允",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "圭",
+  "ancestor": "圭",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "土",
+    "count": 2
+   },
+   {
+    "radical": "丰",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "坴",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "土",
+    "count": 2
+   },
+   {
+    "radical": "六",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "垚",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "土",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "執",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㚔",
+    "count": 4
+   },
+   {
+    "radical": "耳",
+    "count": 1
+   },
+   {
+    "radical": "丮",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "墨",
+  "ancestor": "墨",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "士",
+  "ancestor": "圭",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "圭",
+    "count": 1
+   },
+   {
+    "radical": "壬",
+    "count": 1
+   },
+   {
+    "radical": "南",
+    "count": 1
+   },
+   {
+    "radical": "壺",
+    "count": 1
+   },
+   {
+    "radical": "豰",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "壬",
+  "ancestor": "壬",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "壴",
+  "ancestor": "壴",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "木",
+    "count": 2
+   },
+   {
+    "radical": "女",
+    "count": 1
+   },
+   {
+    "radical": "豆",
+    "count": 1
+   },
+   {
+    "radical": "力",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "壹",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亼",
+    "count": 1
+   },
+   {
+    "radical": "欠",
+    "count": 1
+   },
+   {
+    "radical": "豆",
+    "count": 1
+   },
+   {
+    "radical": "亚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "壺",
+  "ancestor": "壺",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "壽",
+  "ancestor": "木",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "申",
+    "count": 2
+   },
+   {
+    "radical": "鬲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夂",
+  "ancestor": "夂",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "止",
+    "count": 3
+   },
+   {
+    "radical": "月",
+    "count": 1
+   },
+   {
+    "radical": "冬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夅",
+  "ancestor": "止",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "止",
+    "count": 3
+   },
+   {
+    "radical": "阜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夊",
+  "ancestor": "夊",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "止",
+    "count": 3
+   },
+   {
+    "radical": "卩",
+    "count": 2
+   },
+   {
+    "radical": "日",
+    "count": 1
+   },
+   {
+    "radical": "首",
+    "count": 1
+   },
+   {
+    "radical": "允",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夋",
+  "ancestor": "允",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "允",
+    "count": 2
+   },
+   {
+    "radical": "夊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "复",
+  "ancestor": "复",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "夕",
+  "ancestor": "夕",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "肉",
+    "count": 1
+   },
+   {
+    "radical": "爪",
+    "count": 1
+   },
+   {
+    "radical": "爿",
+    "count": 1
+   },
+   {
+    "radical": "月",
+    "count": 1
+   },
+   {
+    "radical": "歺",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夗",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "肉",
+    "count": 2
+   },
+   {
+    "radical": "乃",
+    "count": 1
+   },
+   {
+    "radical": "夕",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "多",
+  "ancestor": "夕",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "夕",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "大",
+  "ancestor": "大",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "矢",
+    "count": 2
+   },
+   {
+    "radical": "圆圈符",
+    "count": 1
+   },
+   {
+    "radical": "酉",
+    "count": 1
+   },
+   {
+    "radical": "㚔",
+    "count": 1
+   },
+   {
+    "radical": "㫃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "天",
+  "ancestor": "癸",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠦪",
+    "count": 1
+   },
+   {
+    "radical": "癸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夫",
+  "ancestor": "𦰩",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "壴",
+    "count": 1
+   },
+   {
+    "radical": "𦰩",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夭",
+  "ancestor": "夭",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𡴘",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夰",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "大",
+    "count": 2
+   },
+   {
+    "radical": "首",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "失",
+  "ancestor": "矢",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "夲",
+  "ancestor": "𠦪",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠦪",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "夷",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "矢",
+    "count": 1
+   },
+   {
+    "radical": "爿",
+    "count": 1
+   },
+   {
+    "radical": "阜",
+    "count": 1
+   },
+   {
+    "radical": "尸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "奄",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "今",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "奇",
+  "ancestor": "大",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "奚",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "幺",
+    "count": 2
+   },
+   {
+    "radical": "鳥",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "女",
+  "ancestor": "女",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "匕",
+    "count": 1
+   },
+   {
+    "radical": "万",
+    "count": 1
+   },
+   {
+    "radical": "冖",
+    "count": 1
+   },
+   {
+    "radical": "妾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "妥",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "女",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "妻",
+  "ancestor": "妻",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "妾",
+  "ancestor": "妾",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "翼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "子",
+  "ancestor": "子",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "䇂",
+    "count": 1
+   },
+   {
+    "radical": "月",
+    "count": 1
+   },
+   {
+    "radical": "爻",
+    "count": 1
+   },
+   {
+    "radical": "冖",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "孚",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "子",
+    "count": 3
+   },
+   {
+    "radical": "女",
+    "count": 1
+   },
+   {
+    "radical": "彳",
+    "count": 1
+   },
+   {
+    "radical": "爪",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "孝",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爻",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "學",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爻",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "宀",
+  "ancestor": "宀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "目",
+    "count": 2
+   },
+   {
+    "radical": "肉",
+    "count": 2
+   },
+   {
+    "radical": "爿",
+    "count": 1
+   },
+   {
+    "radical": "帚",
+    "count": 1
+   },
+   {
+    "radical": "且",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "宁",
+  "ancestor": "宁",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "它",
+  "ancestor": "它",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "虫",
+    "count": 2
+   },
+   {
+    "radical": "禾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "守",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "犬",
+    "count": 1
+   },
+   {
+    "radical": "單",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "宗",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亞",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "害",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "刀",
+    "count": 2
+   },
+   {
+    "radical": "糸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "家",
+  "ancestor": "田",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "寅",
+  "ancestor": "寅",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "寍",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皿",
+    "count": 2
+   },
+   {
+    "radical": "丂",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "寸",
+  "ancestor": "又",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 11
+   },
+   {
+    "radical": "貝",
+    "count": 2
+   },
+   {
+    "radical": "彳",
+    "count": 1
+   },
+   {
+    "radical": "弓",
+    "count": 1
+   },
+   {
+    "radical": "酉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "尃",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "田",
+    "count": 1
+   },
+   {
+    "radical": "干",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "將",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "肉",
+    "count": 1
+   },
+   {
+    "radical": "爿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "專",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "叀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "尌",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豆",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "小",
+  "ancestor": "小",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "京",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "少",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "小",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "尗",
+  "ancestor": "尗",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "田",
+    "count": 1
+   },
+   {
+    "radical": "丁",
+    "count": 1
+   },
+   {
+    "radical": "戉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "尞",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "木",
+    "count": 5
+   },
+   {
+    "radical": "火",
+    "count": 4
+   },
+   {
+    "radical": "丶",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "尤",
+  "ancestor": "犬",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "犬",
+    "count": 1
+   },
+   {
+    "radical": "亯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "尸",
+  "ancestor": "尸",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "人",
+    "count": 4
+   },
+   {
+    "radical": "戶",
+    "count": 3
+   },
+   {
+    "radical": "工",
+    "count": 1
+   },
+   {
+    "radical": "臀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "尹",
+  "ancestor": "尹",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "尼",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "匕",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "屮",
+  "ancestor": "屮",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屰",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "屯",
+  "ancestor": "屯",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "屰",
+  "ancestor": "屰",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𡴘",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "山",
+  "ancestor": "山",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "䇂",
+    "count": 1
+   },
+   {
+    "radical": "戉",
+    "count": 1
+   },
+   {
+    "radical": "不",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "岡",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "刀",
+    "count": 2
+   },
+   {
+    "radical": "网",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "崔",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "隹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "巛",
+  "ancestor": "川",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "川",
+    "count": 3
+   },
+   {
+    "radical": "甾",
+    "count": 2
+   },
+   {
+    "radical": "彳",
+    "count": 1
+   },
+   {
+    "radical": "虫",
+    "count": 1
+   },
+   {
+    "radical": "𡿪",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "川",
+  "ancestor": "川",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "水",
+    "count": 1
+   },
+   {
+    "radical": "卅",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "州",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "川",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "巢",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "甾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "工",
+  "ancestor": "工",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㐁",
+    "count": 1
+   },
+   {
+    "radical": "巫",
+    "count": 1
+   },
+   {
+    "radical": "虹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "巫",
+  "ancestor": "巫",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "差",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卣",
+    "count": 1
+   },
+   {
+    "radical": "交叉环符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "己",
+  "ancestor": "己",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "巳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "巳",
+  "ancestor": "巳",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "子",
+    "count": 1
+   },
+   {
+    "radical": "首",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "巴",
+  "ancestor": "卩",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卩",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "巾",
+  "ancestor": "巾",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "帚",
+    "count": 1
+   },
+   {
+    "radical": "豸",
+    "count": 1
+   },
+   {
+    "radical": "帝",
+    "count": 1
+   },
+   {
+    "radical": "兩",
+    "count": 1
+   },
+   {
+    "radical": "币",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "币",
+  "ancestor": "币",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "帇",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "帚",
+  "ancestor": "帚",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "帝",
+  "ancestor": "帝",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "帶",
+  "ancestor": "帶",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "干",
+  "ancestor": "干",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "年",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "禾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "幵",
+  "ancestor": "丂",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丂",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "幸",
+  "ancestor": "幸",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㚔",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "幺",
+  "ancestor": "幺",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "糸",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "广",
+  "ancestor": "宀",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": true,
+  "candidates": [
+   {
+    "radical": "宀",
+    "count": 5
+   },
+   {
+    "radical": "庚",
+    "count": 4
+   },
+   {
+    "radical": "石",
+    "count": 2
+   },
+   {
+    "radical": "廌",
+    "count": 2
+   },
+   {
+    "radical": "耳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "庚",
+  "ancestor": "庚",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "康",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "庚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "庸",
+  "ancestor": "𩫏",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𩫏",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "廌",
+  "ancestor": "廌",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "廴",
+  "ancestor": "彳",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "彳",
+    "count": 2
+   },
+   {
+    "radical": "𠃊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "廷",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "耳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "廾",
+  "ancestor": "又",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 10
+   },
+   {
+    "radical": "犬",
+    "count": 1
+   },
+   {
+    "radical": "囗",
+    "count": 1
+   },
+   {
+    "radical": "豆",
+    "count": 1
+   },
+   {
+    "radical": "工",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "廿",
+  "ancestor": "廿",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "火",
+    "count": 2
+   },
+   {
+    "radical": "石",
+    "count": 2
+   },
+   {
+    "radical": "𦰩",
+    "count": 2
+   },
+   {
+    "radical": "其",
+    "count": 1
+   },
+   {
+    "radical": "壴",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "开",
+  "ancestor": "丂",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "弋",
+  "ancestor": "弋",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戈",
+    "count": 4
+   },
+   {
+    "radical": "尗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "弓",
+  "ancestor": "弓",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "己",
+    "count": 2
+   },
+   {
+    "radical": "束",
+    "count": 1
+   },
+   {
+    "radical": "缠绕符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "弗",
+  "ancestor": "弗",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "弱",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "水",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "彐",
+  "ancestor": "彗",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爪",
+    "count": 1
+   },
+   {
+    "radical": "㐁",
+    "count": 1
+   },
+   {
+    "radical": "彗",
+    "count": 1
+   },
+   {
+    "radical": "彔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "彑",
+  "ancestor": "豕",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豕",
+    "count": 2
+   },
+   {
+    "radical": "豸",
+    "count": 1
+   },
+   {
+    "radical": "彔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "彔",
+  "ancestor": "彔",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "录",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "彔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "彖",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豕",
+    "count": 1
+   },
+   {
+    "radical": "阜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "彗",
+  "ancestor": "彗",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "彡",
+  "ancestor": "彡",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "大",
+    "count": 3
+   },
+   {
+    "radical": "乙",
+    "count": 1
+   },
+   {
+    "radical": "行",
+    "count": 1
+   },
+   {
+    "radical": "丯",
+    "count": 1
+   },
+   {
+    "radical": "晶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "彭",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "壴",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "彳",
+  "ancestor": "彳",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "止",
+    "count": 6
+   },
+   {
+    "radical": "行",
+    "count": 5
+   },
+   {
+    "radical": "鬲",
+    "count": 1
+   },
+   {
+    "radical": "午",
+    "count": 1
+   },
+   {
+    "radical": "王",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "御",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "午",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "心",
+  "ancestor": "心",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "八",
+    "count": 1
+   },
+   {
+    "radical": "必",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "忄",
+  "ancestor": "心",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "心",
+    "count": 3
+   },
+   {
+    "radical": "一",
+    "count": 2
+   },
+   {
+    "radical": "月",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "必",
+  "ancestor": "必",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "󿴙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "忌",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "己",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "息",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "八",
+    "count": 1
+   },
+   {
+    "radical": "自",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "戈",
+  "ancestor": "戈",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "或",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "戉",
+  "ancestor": "戉",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "戊",
+  "ancestor": "戊",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戌",
+    "count": 2
+   },
+   {
+    "radical": "戉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "戌",
+  "ancestor": "戌",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戉",
+    "count": 3
+   },
+   {
+    "radical": "戈",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "成",
+  "ancestor": "戉",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戉",
+    "count": 2
+   },
+   {
+    "radical": "戈",
+    "count": 1
+   },
+   {
+    "radical": "亯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "我",
+  "ancestor": "我",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "戕",
+  "ancestor": "戈",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "或",
+  "ancestor": "或",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "而",
+    "count": 1
+   },
+   {
+    "radical": "馘",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "戠",
+  "ancestor": "戠",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "殳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "戶",
+  "ancestor": "戶",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "肩",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "手",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㚔",
+    "count": 1
+   },
+   {
+    "radical": "丮",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "扌",
+  "ancestor": "又",
+  "rule": "majority",
+  "support": 4,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 12
+   },
+   {
+    "radical": "耳",
+    "count": 1
+   },
+   {
+    "radical": "虫",
+    "count": 1
+   },
+   {
+    "radical": "欠",
+    "count": 1
+   },
+   {
+    "radical": "㚔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "才",
+  "ancestor": "才",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "拘",
+  "ancestor": "拘",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "攴",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丨",
+    "count": 3
+   },
+   {
+    "radical": "且",
+    "count": 1
+   },
+   {
+    "radical": "它",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "攵",
+  "ancestor": "又",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 18
+   },
+   {
+    "radical": "丨",
+    "count": 12
+   },
+   {
+    "radical": "宀",
+    "count": 2
+   },
+   {
+    "radical": "爻",
+    "count": 2
+   },
+   {
+    "radical": "羊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "敖",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "高",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "敝",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "龜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "文",
+  "ancestor": "文",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "斗",
+  "ancestor": "斗",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "斝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "斝",
+  "ancestor": "斝",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "斤",
+  "ancestor": "斤",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "犬",
+    "count": 1
+   },
+   {
+    "radical": "乃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "方",
+  "ancestor": "方",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㫃",
+    "count": 6
+   },
+   {
+    "radical": "它",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "斿",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㫃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "旡",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皀",
+    "count": 1
+   },
+   {
+    "radical": "欠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "日",
+  "ancestor": "日",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "口",
+    "count": 12
+   },
+   {
+    "radical": "冊",
+    "count": 2
+   },
+   {
+    "radical": "東",
+    "count": 2
+   },
+   {
+    "radical": "皿",
+    "count": 1
+   },
+   {
+    "radical": "小",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "旦",
+  "ancestor": "亘",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "日",
+    "count": 3
+   },
+   {
+    "radical": "貝",
+    "count": 1
+   },
+   {
+    "radical": "亘",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "早",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "西",
+    "count": 1
+   },
+   {
+    "radical": "鹵",
+    "count": 1
+   },
+   {
+    "radical": "畢",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "旬",
+  "ancestor": "旬",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "旾",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "日",
+    "count": 1
+   },
+   {
+    "radical": "屯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "明",
+  "ancestor": "囧",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "囧",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "昏",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "欠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "昜",
+  "ancestor": "子",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "昷",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "井",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "晶",
+  "ancestor": "晶",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "暴",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "虎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "曲",
+  "ancestor": "曲",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "東",
+    "count": 1
+   },
+   {
+    "radical": "玉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "曹",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "未",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "月",
+  "ancestor": "月",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丨",
+    "count": 2
+   },
+   {
+    "radical": "肉",
+    "count": 2
+   },
+   {
+    "radical": "舟",
+    "count": 2
+   },
+   {
+    "radical": "玉",
+    "count": 1
+   },
+   {
+    "radical": "凡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "有",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "子",
+    "count": 1
+   },
+   {
+    "radical": "肉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "朋",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "玉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "木",
+  "ancestor": "木",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "禾",
+    "count": 2
+   },
+   {
+    "radical": "殳",
+    "count": 1
+   },
+   {
+    "radical": "虫",
+    "count": 1
+   },
+   {
+    "radical": "虎",
+    "count": 1
+   },
+   {
+    "radical": "𠂤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "朩",
+  "ancestor": "木",
+  "rule": "majority",
+  "support": 5,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "木",
+    "count": 12
+   },
+   {
+    "radical": "屮",
+    "count": 2
+   },
+   {
+    "radical": "水",
+    "count": 1
+   },
+   {
+    "radical": "辛",
+    "count": 1
+   },
+   {
+    "radical": "殳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "未",
+  "ancestor": "未",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "首",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "朮",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "八",
+    "count": 1
+   },
+   {
+    "radical": "虫",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "朱",
+  "ancestor": "鼄",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鼄",
+    "count": 4
+   },
+   {
+    "radical": "歺",
+    "count": 1
+   },
+   {
+    "radical": "束",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "朿",
+  "ancestor": "朿",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "束",
+  "ancestor": "束",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "禾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "東",
+  "ancestor": "東",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "林",
+  "ancestor": "木",
+  "rule": "majority",
+  "support": 6,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "木",
+    "count": 8
+   },
+   {
+    "radical": "丨",
+    "count": 2
+   },
+   {
+    "radical": "鹿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "果",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "示",
+    "count": 1
+   },
+   {
+    "radical": "酉",
+    "count": 1
+   },
+   {
+    "radical": "甾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "枼",
+  "ancestor": "枼",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "桼",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "圆圈符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "棥",
+  "ancestor": "木",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "楙",
+  "ancestor": "矛",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "矛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "樂",
+  "ancestor": "幺",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "幺",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "橐",
+  "ancestor": "橐",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "欠",
+  "ancestor": "欠",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "凵",
+    "count": 1
+   },
+   {
+    "radical": "斤",
+    "count": 1
+   },
+   {
+    "radical": "𠂤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "次",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "竹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "止",
+  "ancestor": "止",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "齒",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "正",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "止",
+    "count": 3
+   },
+   {
+    "radical": "丁",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "此",
+  "ancestor": "木",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "凵",
+    "count": 2
+   },
+   {
+    "radical": "乙",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "步",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "阜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "武",
+  "ancestor": "戈",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "歹",
+  "ancestor": "歺",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "歺",
+    "count": 4
+   },
+   {
+    "radical": "殳",
+    "count": 1
+   },
+   {
+    "radical": "井",
+    "count": 1
+   },
+   {
+    "radical": "夕",
+    "count": 1
+   },
+   {
+    "radical": "尸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "歺",
+  "ancestor": "歺",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "死",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "囗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "殳",
+  "ancestor": "殳",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 6
+   },
+   {
+    "radical": "丨",
+    "count": 4
+   },
+   {
+    "radical": "虫",
+    "count": 1
+   },
+   {
+    "radical": "皀",
+    "count": 1
+   },
+   {
+    "radical": "身",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "殸",
+  "ancestor": "殳",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "殳",
+    "count": 2
+   },
+   {
+    "radical": "石",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "殿",
+  "ancestor": "臀",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "臀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "毌",
+  "ancestor": "盾",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "盾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "母",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丶",
+    "count": 3
+   },
+   {
+    "radical": "女",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "每",
+  "ancestor": "每",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "女",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "比",
+  "ancestor": "比",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "匕",
+    "count": 2
+   },
+   {
+    "radical": "衣",
+    "count": 1
+   },
+   {
+    "radical": "歺",
+    "count": 1
+   },
+   {
+    "radical": "虍",
+    "count": 1
+   },
+   {
+    "radical": "兔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "毛",
+  "ancestor": "毛",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "氏",
+  "ancestor": "氏",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "氒",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "氐",
+  "ancestor": "祗",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "祗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "民",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "甲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "氒",
+  "ancestor": "氒",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "气",
+  "ancestor": "气",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "水",
+  "ancestor": "水",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "氵",
+  "ancestor": "水",
+  "rule": "majority",
+  "support": 35,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "水",
+    "count": 71
+   },
+   {
+    "radical": "口",
+    "count": 8
+   },
+   {
+    "radical": "止",
+    "count": 7
+   },
+   {
+    "radical": "丶",
+    "count": 7
+   },
+   {
+    "radical": "皿",
+    "count": 6
+   }
+  ]
+ },
+ {
+  "modern": "氶",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "凵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "氺",
+  "ancestor": "彔",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "彔",
+    "count": 2
+   },
+   {
+    "radical": "求",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "求",
+  "ancestor": "求",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "浸",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "帚",
+    "count": 1
+   },
+   {
+    "radical": "匚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "火",
+  "ancestor": "火",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "犬",
+    "count": 1
+   },
+   {
+    "radical": "斤",
+    "count": 1
+   },
+   {
+    "radical": "小",
+    "count": 1
+   },
+   {
+    "radical": "川",
+    "count": 1
+   },
+   {
+    "radical": "才",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "灬",
+  "ancestor": "馬",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "火",
+    "count": 3
+   },
+   {
+    "radical": "石",
+    "count": 1
+   },
+   {
+    "radical": "馬",
+    "count": 1
+   },
+   {
+    "radical": "匕",
+    "count": 1
+   },
+   {
+    "radical": "鬲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "煔",
+  "ancestor": "彡",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "彡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "熊",
+  "ancestor": "熊",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "燕",
+  "ancestor": "燕",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "爪",
+  "ancestor": "爪",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "爫",
+  "ancestor": "又",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": true,
+  "candidates": [
+   {
+    "radical": "爪",
+    "count": 5
+   },
+   {
+    "radical": "丨",
+    "count": 2
+   },
+   {
+    "radical": "幺",
+    "count": 2
+   },
+   {
+    "radical": "舟",
+    "count": 1
+   },
+   {
+    "radical": "爵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "爯",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爪",
+    "count": 1
+   },
+   {
+    "radical": "冉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "爲",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "象",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "爵",
+  "ancestor": "爵",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "父",
+  "ancestor": "交",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "交",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "爻",
+  "ancestor": "爻",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "爾",
+  "ancestor": "爾",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "爿",
+  "ancestor": "爿",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "片",
+  "ancestor": "爿",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "牛",
+  "ancestor": "牛",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "犬",
+  "ancestor": "犬",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "犭",
+  "ancestor": "口",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "犬",
+    "count": 8
+   },
+   {
+    "radical": "酉",
+    "count": 1
+   },
+   {
+    "radical": "單",
+    "count": 1
+   },
+   {
+    "radical": "乃",
+    "count": 1
+   },
+   {
+    "radical": "亡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "獄",
+  "ancestor": "羊",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "羊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "獻",
+  "ancestor": "𣎴",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𣎴",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "玄",
+  "ancestor": "圆圈符",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "糸",
+    "count": 1
+   },
+   {
+    "radical": "囿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "率",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "行",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "玉",
+  "ancestor": "玉",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "王",
+  "ancestor": "王",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "玉",
+    "count": 4
+   },
+   {
+    "radical": "䇂",
+    "count": 2
+   },
+   {
+    "radical": "同",
+    "count": 2
+   },
+   {
+    "radical": "羊",
+    "count": 1
+   },
+   {
+    "radical": "山",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "玨",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "󿴙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "瓜",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "犬",
+    "count": 1
+   },
+   {
+    "radical": "亡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "瓦",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鬲",
+    "count": 1
+   },
+   {
+    "radical": "鼎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "生",
+  "ancestor": "屮",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屮",
+    "count": 6
+   },
+   {
+    "radical": "一",
+    "count": 4
+   },
+   {
+    "radical": "晶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "用",
+  "ancestor": "用",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "甫",
+  "ancestor": "甫",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "甬",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "用",
+    "count": 1
+   },
+   {
+    "radical": "夂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "田",
+  "ancestor": "田",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "申",
+    "count": 2
+   },
+   {
+    "radical": "黄",
+    "count": 2
+   },
+   {
+    "radical": "卜",
+    "count": 1
+   },
+   {
+    "radical": "魚",
+    "count": 1
+   },
+   {
+    "radical": "甾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "由",
+  "ancestor": "由",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "甲",
+  "ancestor": "甲",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "單",
+    "count": 1
+   },
+   {
+    "radical": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "申",
+  "ancestor": "申",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "東",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "甶",
+  "ancestor": "甶",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "甹",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "甾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "甾",
+  "ancestor": "甾",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "畀",
+  "ancestor": "畀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "畐",
+  "ancestor": "畐",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "矢",
+    "count": 2
+   },
+   {
+    "radical": "酉",
+    "count": 1
+   },
+   {
+    "radical": "蝠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "畟",
+  "ancestor": "兄",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "兄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "畢",
+  "ancestor": "畢",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "畫",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "心",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "異",
+  "ancestor": "翼",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "示",
+    "count": 1
+   },
+   {
+    "radical": "其",
+    "count": 1
+   },
+   {
+    "radical": "甾",
+    "count": 1
+   },
+   {
+    "radical": "翼",
+    "count": 1
+   },
+   {
+    "radical": "巳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "畺",
+  "ancestor": "田",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "田",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "畾",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "申",
+    "count": 2
+   },
+   {
+    "radical": "晶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "疋",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丘",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "疒",
+  "ancestor": "大",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爿",
+    "count": 3
+   },
+   {
+    "radical": "卣",
+    "count": 1
+   },
+   {
+    "radical": "尸",
+    "count": 1
+   },
+   {
+    "radical": "交叉环符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "癶",
+  "ancestor": "癸",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "殳",
+    "count": 1
+   },
+   {
+    "radical": "弓",
+    "count": 1
+   },
+   {
+    "radical": "癸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "癸",
+  "ancestor": "癸",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "登",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豆",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "白",
+  "ancestor": "白",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皀",
+    "count": 2
+   },
+   {
+    "radical": "田",
+    "count": 1
+   },
+   {
+    "radical": "歺",
+    "count": 1
+   },
+   {
+    "radical": "虍",
+    "count": 1
+   },
+   {
+    "radical": "立",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "皀",
+  "ancestor": "皀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "皃",
+  "ancestor": "皃",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "皇",
+  "ancestor": "皇",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "皕",
+  "ancestor": "爻",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爻",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "皿",
+  "ancestor": "皿",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "井",
+    "count": 2
+   },
+   {
+    "radical": "舟",
+    "count": 1
+   },
+   {
+    "radical": "欠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "目",
+  "ancestor": "目",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鼎",
+    "count": 2
+   },
+   {
+    "radical": "貝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "直",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "目",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "盾",
+  "ancestor": "盾",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "眉",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丶",
+    "count": 2
+   },
+   {
+    "radical": "目",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "睪",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㚔",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "矛",
+  "ancestor": "矛",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "矢",
+  "ancestor": "矢",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "知",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "冊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "石",
+  "ancestor": "石",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "示",
+  "ancestor": "示",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "礻",
+  "ancestor": "示",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "示",
+    "count": 11
+   },
+   {
+    "radical": "口",
+    "count": 5
+   },
+   {
+    "radical": "酉",
+    "count": 2
+   },
+   {
+    "radical": "單",
+    "count": 2
+   },
+   {
+    "radical": "辛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "祗",
+  "ancestor": "祗",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "禹",
+  "ancestor": "虫",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "禺",
+  "ancestor": "禺",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "萬",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "离",
+  "ancestor": "禽",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "甲",
+    "count": 1
+   },
+   {
+    "radical": "禽",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "禽",
+  "ancestor": "禽",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "禾",
+  "ancestor": "禾",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "木",
+    "count": 2
+   },
+   {
+    "radical": "日",
+    "count": 2
+   },
+   {
+    "radical": "𠁥",
+    "count": 2
+   },
+   {
+    "radical": "八",
+    "count": 1
+   },
+   {
+    "radical": "米",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "秝",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "禾",
+    "count": 1
+   },
+   {
+    "radical": "石",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "秦",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "禾",
+    "count": 1
+   },
+   {
+    "radical": "午",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "稻穗符",
+  "ancestor": "稻穗符",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "穴",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "宀",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "穴室符",
+  "ancestor": "穴室符",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "立",
+  "ancestor": "立",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "䇂",
+    "count": 4
+   },
+   {
+    "radical": "辛",
+    "count": 3
+   },
+   {
+    "radical": "翼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "竝",
+  "ancestor": "立",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "立",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "竹",
+  "ancestor": "竹",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "節",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "米",
+  "ancestor": "米",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丶",
+    "count": 3
+   },
+   {
+    "radical": "其",
+    "count": 1
+   },
+   {
+    "radical": "麑",
+    "count": 1
+   },
+   {
+    "radical": "釆",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "粦",
+  "ancestor": "粦",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "心",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "糸",
+  "ancestor": "糸",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "女",
+    "count": 2
+   },
+   {
+    "radical": "幺",
+    "count": 2
+   },
+   {
+    "radical": "㚔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "糹",
+  "ancestor": "幺",
+  "rule": "majority",
+  "support": 4,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "幺",
+    "count": 8
+   },
+   {
+    "radical": "糸",
+    "count": 2
+   },
+   {
+    "radical": "女",
+    "count": 1
+   },
+   {
+    "radical": "冊",
+    "count": 1
+   },
+   {
+    "radical": "庚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "系",
+  "ancestor": "幺",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "幺",
+    "count": 2
+   },
+   {
+    "radical": "糸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "維",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "网",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "纟",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "彔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "缠绕符",
+  "ancestor": "缠绕符",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "缶",
+  "ancestor": "缶",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "网",
+  "ancestor": "网",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "罒",
+  "ancestor": "网",
+  "rule": "majority",
+  "support": 4,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "网",
+    "count": 9
+   },
+   {
+    "radical": "目",
+    "count": 5
+   },
+   {
+    "radical": "人",
+    "count": 3
+   },
+   {
+    "radical": "皿",
+    "count": 1
+   },
+   {
+    "radical": "爿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "罙",
+  "ancestor": "罙",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "羊",
+  "ancestor": "羊",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "羍",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "羍",
+  "ancestor": "羍",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "羽",
+  "ancestor": "羽",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "翼",
+    "count": 3
+   },
+   {
+    "radical": "彗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "翏",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "交叉环符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "習",
+  "ancestor": "習",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "翟",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "羊",
+    "count": 1
+   },
+   {
+    "radical": "鳥",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "翼",
+  "ancestor": "翼",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "老",
+  "ancestor": "老",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "耂",
+  "ancestor": "老",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "老",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "者",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "匕",
+    "count": 1
+   },
+   {
+    "radical": "鬲",
+    "count": 1
+   },
+   {
+    "radical": "東",
+    "count": 1
+   },
+   {
+    "radical": "米",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "而",
+  "ancestor": "而",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "不",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "耒",
+  "ancestor": "耒",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "耳",
+  "ancestor": "耳",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豕",
+    "count": 1
+   },
+   {
+    "radical": "而",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "聚",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "耳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "聿",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "竹",
+    "count": 1
+   },
+   {
+    "radical": "𠃊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "肀",
+  "ancestor": "庚",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "庚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "肉",
+  "ancestor": "肉",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "肖",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "月",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "肩",
+  "ancestor": "肩",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "育",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鬲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "能",
+  "ancestor": "能",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "臀",
+  "ancestor": "臀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "臣",
+  "ancestor": "臣",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "目",
+    "count": 3
+   },
+   {
+    "radical": "卩",
+    "count": 2
+   },
+   {
+    "radical": "川",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "自",
+  "ancestor": "自",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "首",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "臬",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "木",
+    "count": 2
+   },
+   {
+    "radical": "自",
+    "count": 2
+   },
+   {
+    "radical": "水",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "臱",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "自",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "至",
+  "ancestor": "至",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "臼",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "凵",
+    "count": 3
+   },
+   {
+    "radical": "小",
+    "count": 1
+   },
+   {
+    "radical": "兔",
+    "count": 1
+   },
+   {
+    "radical": "囟",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "臽",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "牛",
+    "count": 1
+   },
+   {
+    "radical": "鹿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "舀",
+  "ancestor": "舀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "舂",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "午",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "舌",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "辛",
+    "count": 1
+   },
+   {
+    "radical": "示",
+    "count": 1
+   },
+   {
+    "radical": "余",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "舟",
+  "ancestor": "舟",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "般",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "殳",
+    "count": 1
+   },
+   {
+    "radical": "凡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "艮",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "壴",
+    "count": 1
+   },
+   {
+    "radical": "乙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "良",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "犬",
+    "count": 1
+   },
+   {
+    "radical": "乙",
+    "count": 1
+   },
+   {
+    "radical": "㿝",
+    "count": 1
+   },
+   {
+    "radical": "橐",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "艹",
+  "ancestor": "屮",
+  "rule": "majority",
+  "support": 6,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屮",
+    "count": 16
+   },
+   {
+    "radical": "又",
+    "count": 6
+   },
+   {
+    "radical": "人",
+    "count": 4
+   },
+   {
+    "radical": "木",
+    "count": 4
+   },
+   {
+    "radical": "日",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "若",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "匚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "菐",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "辛",
+    "count": 2
+   },
+   {
+    "radical": "小",
+    "count": 1
+   },
+   {
+    "radical": "其",
+    "count": 1
+   },
+   {
+    "radical": "玉",
+    "count": 1
+   },
+   {
+    "radical": "山",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "萬",
+  "ancestor": "万",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "蒦",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "隹",
+    "count": 4
+   },
+   {
+    "radical": "鬲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "薛",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "䇂",
+    "count": 1
+   },
+   {
+    "radical": "月",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "虍",
+  "ancestor": "虍",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "虎",
+    "count": 2
+   },
+   {
+    "radical": "匕",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "虎",
+  "ancestor": "虎",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "虘",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "且",
+    "count": 2
+   },
+   {
+    "radical": "虍",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "虫",
+  "ancestor": "虫",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "蝉",
+    "count": 2
+   },
+   {
+    "radical": "虹",
+    "count": 1
+   },
+   {
+    "radical": "蝠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "虹",
+  "ancestor": "虹",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "蜀",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "且",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "蝉",
+  "ancestor": "蝉",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "蝠",
+  "ancestor": "蝠",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "蟲",
+  "ancestor": "虫",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "行",
+  "ancestor": "行",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "衣",
+  "ancestor": "衣",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "衤",
+  "ancestor": "衣",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "衣",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "襄",
+  "ancestor": "襄",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "襾",
+  "ancestor": "襾",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "西",
+  "ancestor": "西",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鹵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "覀",
+  "ancestor": "襾",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卣",
+    "count": 1
+   },
+   {
+    "radical": "西",
+    "count": 1
+   },
+   {
+    "radical": "鹵",
+    "count": 1
+   },
+   {
+    "radical": "襾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "覃",
+  "ancestor": "覃",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "見",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "目",
+    "count": 5
+   },
+   {
+    "radical": "卩",
+    "count": 4
+   },
+   {
+    "radical": "彳",
+    "count": 1
+   },
+   {
+    "radical": "貝",
+    "count": 1
+   },
+   {
+    "radical": "𠁥",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "角",
+  "ancestor": "角",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "言",
+  "ancestor": "言",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "辛",
+    "count": 5
+   },
+   {
+    "radical": "口",
+    "count": 4
+   },
+   {
+    "radical": "乃",
+    "count": 1
+   },
+   {
+    "radical": "束",
+    "count": 1
+   },
+   {
+    "radical": "鼄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "誩",
+  "ancestor": "目",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "豆",
+  "ancestor": "豆",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "壴",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "豕",
+  "ancestor": "豕",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "高",
+    "count": 1
+   },
+   {
+    "radical": "㣇",
+    "count": 1
+   },
+   {
+    "radical": "豰",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "豖",
+  "ancestor": "豖",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "象",
+  "ancestor": "象",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "豰",
+  "ancestor": "豰",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "豸",
+  "ancestor": "豸",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "貍",
+  "ancestor": "兔",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "兔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "貝",
+  "ancestor": "貝",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鼎",
+    "count": 2
+   },
+   {
+    "radical": "万",
+    "count": 1
+   },
+   {
+    "radical": "貞",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "貞",
+  "ancestor": "貞",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "賁",
+  "ancestor": "丶",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "賓",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "万",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "贊",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "同",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "贝",
+  "ancestor": "貝",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "赞",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "同",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "足",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㚔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "身",
+  "ancestor": "身",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "弓",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "車",
+  "ancestor": "車",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "軍",
+  "ancestor": "一",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "车",
+  "ancestor": "車",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "辛",
+  "ancestor": "辛",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "䇂",
+    "count": 4
+   },
+   {
+    "radical": "乃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "辟",
+  "ancestor": "卩",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卩",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "辰",
+  "ancestor": "辰",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "辱",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "辰",
+    "count": 2
+   },
+   {
+    "radical": "阜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "辶",
+  "ancestor": "止",
+  "rule": "majority",
+  "support": 4,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "止",
+    "count": 24
+   },
+   {
+    "radical": "彳",
+    "count": 18
+   },
+   {
+    "radical": "丶",
+    "count": 2
+   },
+   {
+    "radical": "亼",
+    "count": 2
+   },
+   {
+    "radical": "子",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "速",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "束",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "邕",
+  "ancestor": "丁",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "圆圈符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "郎",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "鄉",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "酉",
+  "ancestor": "酉",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "酋",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "酉",
+    "count": 3
+   },
+   {
+    "radical": "犬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "酓",
+  "ancestor": "酉",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "酉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "釆",
+  "ancestor": "釆",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "米",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "里",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "來",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "金",
+  "ancestor": "𨪐",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "辛",
+    "count": 2
+   },
+   {
+    "radical": "鬲",
+    "count": 2
+   },
+   {
+    "radical": "王",
+    "count": 1
+   },
+   {
+    "radical": "𨪐",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "長",
+  "ancestor": "長",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "长",
+  "ancestor": "長",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "門",
+  "ancestor": "門",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戶",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "门",
+  "ancestor": "門",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "阜",
+  "ancestor": "阜",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "阝",
+  "ancestor": "口",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "阜",
+    "count": 11
+   },
+   {
+    "radical": "田",
+    "count": 2
+   },
+   {
+    "radical": "矢",
+    "count": 1
+   },
+   {
+    "radical": "豕",
+    "count": 1
+   },
+   {
+    "radical": "牛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "隋",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "甲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "隶",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "庚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "隹",
+  "ancestor": "隹",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鳥",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "雀",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "隹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "雔",
+  "ancestor": "隹",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "雥",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "隹",
+    "count": 3
+   },
+   {
+    "radical": "丂",
+    "count": 1
+   },
+   {
+    "radical": "小",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "雨",
+  "ancestor": "雨",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "圆圈符",
+    "count": 2
+   },
+   {
+    "radical": "申",
+    "count": 2
+   },
+   {
+    "radical": "小",
+    "count": 1
+   },
+   {
+    "radical": "革",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "雷",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "水",
+    "count": 1
+   },
+   {
+    "radical": "申",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "非",
+  "ancestor": "非",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "革",
+  "ancestor": "革",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "韋",
+  "ancestor": "止",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "止",
+    "count": 4
+   },
+   {
+    "radical": "行",
+    "count": 1
+   },
+   {
+    "radical": "丯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "音",
+  "ancestor": "倒三角符",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "言",
+    "count": 1
+   },
+   {
+    "radical": "倒三角符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "頁",
+  "ancestor": "而",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卩",
+    "count": 3
+   },
+   {
+    "radical": "首",
+    "count": 3
+   },
+   {
+    "radical": "乙",
+    "count": 1
+   },
+   {
+    "radical": "而",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "飛",
+  "ancestor": "翼",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "翼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "飠",
+  "ancestor": "酉",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㿝",
+    "count": 3
+   },
+   {
+    "radical": "亼",
+    "count": 2
+   },
+   {
+    "radical": "酉",
+    "count": 1
+   },
+   {
+    "radical": "勹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "首",
+  "ancestor": "首",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "馘",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "馘",
+  "ancestor": "馘",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "馬",
+  "ancestor": "馬",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "羊",
+    "count": 2
+   },
+   {
+    "radical": "牛",
+    "count": 2
+   },
+   {
+    "radical": "耳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "马",
+  "ancestor": "馬",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "骨",
+  "ancestor": "冎",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "冎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "高",
+  "ancestor": "高",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "京",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "髟",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "乙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "鬯",
+  "ancestor": "鬯",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "鬲",
+  "ancestor": "鬲",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "鬳",
+  "ancestor": "鬲",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鬲",
+    "count": 2
+   },
+   {
+    "radical": "鼎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "鬼",
+  "ancestor": "鬼",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "田",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "魚",
+  "ancestor": "魚",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "魯",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "虎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "鱼",
+  "ancestor": "魚",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "魚",
+    "count": 1
+   },
+   {
+    "radical": "龜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "鳥",
+  "ancestor": "鳥",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "隹",
+    "count": 7
+   },
+   {
+    "radical": "勹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "鸟",
+  "ancestor": "鳥",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "鹵",
+  "ancestor": "鹵",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "鹿",
+  "ancestor": "鹿",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "目",
+    "count": 3
+   },
+   {
+    "radical": "豕",
+    "count": 2
+   },
+   {
+    "radical": "麑",
+    "count": 2
+   },
+   {
+    "radical": "网",
+    "count": 1
+   },
+   {
+    "radical": "麗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "麑",
+  "ancestor": "麑",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "麗",
+  "ancestor": "麗",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "黃",
+  "ancestor": "黄",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "黄",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "黄",
+  "ancestor": "黄",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "黑",
+  "ancestor": "墨",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "墨",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "黹",
+  "ancestor": "黹",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "黽",
+  "ancestor": "黽",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鼄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "鼄",
+  "ancestor": "鼄",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "鼎",
+  "ancestor": "鼎",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "鼻",
+  "ancestor": "鼻",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "自",
+    "count": 1
+   },
+   {
+    "radical": "畀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "齊",
+  "ancestor": "齊",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "齒",
+  "ancestor": "齒",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "齿刀",
+  "ancestor": "齿刀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "龍",
+  "ancestor": "龍",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "龙",
+  "ancestor": "龍",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "龜",
+  "ancestor": "龜",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "龟",
+  "ancestor": "龜",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "龰",
+  "ancestor": "人",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "行",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "龴",
+  "ancestor": "卩",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "龶",
+  "ancestor": "朿",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "朿",
+    "count": 1
+   },
+   {
+    "radical": "矛",
+    "count": 1
+   },
+   {
+    "radical": "𦰩",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "龷",
+  "ancestor": "川",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "工",
+    "count": 1
+   },
+   {
+    "radical": "川",
+    "count": 1
+   },
+   {
+    "radical": "黄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "龹",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "舟",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "艹",
+  "ancestor": "𠁥",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠁥",
+    "count": 3
+   },
+   {
+    "radical": "目",
+    "count": 2
+   },
+   {
+    "radical": "爿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠀎",
+  "ancestor": "魚",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "魚",
+    "count": 1
+   },
+   {
+    "radical": "襄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠁁",
+  "ancestor": "𨪐",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𨪐",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠁣",
+  "ancestor": "戶",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠁤",
+  "ancestor": "西",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "西",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠁥",
+  "ancestor": "𠁥",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠁳",
+  "ancestor": "丰",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丰",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠂆",
+  "ancestor": "斤",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "斤",
+    "count": 1
+   },
+   {
+    "radical": "盾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠂇",
+  "ancestor": "又",
+  "rule": "majority",
+  "support": 3,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丁",
+    "count": 1
+   },
+   {
+    "radical": "甲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠂈",
+  "ancestor": "亥",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亥",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠂉",
+  "ancestor": "㫃",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屮",
+    "count": 4
+   },
+   {
+    "radical": "㫃",
+    "count": 4
+   },
+   {
+    "radical": "大",
+    "count": 3
+   },
+   {
+    "radical": "戶",
+    "count": 1
+   },
+   {
+    "radical": "午",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠂊",
+  "ancestor": "又",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "又",
+    "count": 5
+   },
+   {
+    "radical": "肉",
+    "count": 2
+   },
+   {
+    "radical": "魚",
+    "count": 1
+   },
+   {
+    "radical": "冃",
+    "count": 1
+   },
+   {
+    "radical": "厃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠂋",
+  "ancestor": "人",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠂎",
+  "ancestor": "卯",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爪",
+    "count": 1
+   },
+   {
+    "radical": "卯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠂒",
+  "ancestor": "屮",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠂤",
+  "ancestor": "𠂤",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "阜",
+    "count": 2
+   },
+   {
+    "radical": "䇂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠂭",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "甶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠃊",
+  "ancestor": "𠃊",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卣",
+    "count": 1
+   },
+   {
+    "radical": "亡",
+    "count": 1
+   },
+   {
+    "radical": "鹵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠃌",
+  "ancestor": "刀",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "刀",
+    "count": 2
+   },
+   {
+    "radical": "力",
+    "count": 1
+   },
+   {
+    "radical": "万",
+    "count": 1
+   },
+   {
+    "radical": "戌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠃍",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "圆圈符",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠃛",
+  "ancestor": "戶",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠃜",
+  "ancestor": "丶",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠃨",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亯",
+    "count": 1
+   },
+   {
+    "radical": "丮",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠄌",
+  "ancestor": "辰",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "辰",
+    "count": 1
+   },
+   {
+    "radical": "卜",
+    "count": 1
+   },
+   {
+    "radical": "工",
+    "count": 1
+   },
+   {
+    "radical": "長",
+    "count": 1
+   },
+   {
+    "radical": "鬼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠄎",
+  "ancestor": "乃",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "乃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠅃",
+  "ancestor": "衣",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "衣",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠈌",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "土",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠑹",
+  "ancestor": "𠑹",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠓜",
+  "ancestor": "兩",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "兩",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠔼",
+  "ancestor": "凡",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "凡",
+    "count": 1
+   },
+   {
+    "radical": "南",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠕁",
+  "ancestor": "冊",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "冊",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "𠕒",
+  "ancestor": "雨",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "雨",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠘧",
+  "ancestor": "殳",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "殳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠚍",
+  "ancestor": "鬯",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "鬯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠚕",
+  "ancestor": "齒",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "齒",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠤎",
+  "ancestor": "匕",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "匕",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠤕",
+  "ancestor": "𠤕",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠦄",
+  "ancestor": "𠦪",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠦪",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠦝",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "日",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "𠦪",
+  "ancestor": "𠦪",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠧢",
+  "ancestor": "皀",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠧪",
+  "ancestor": "卣",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "卣",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "𠩺",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "來",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠫓",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "子",
+    "count": 2
+   },
+   {
+    "radical": "其",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠫔",
+  "ancestor": "長",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "長",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠫯",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "晶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠬝",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "凡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠬶",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "牛",
+    "count": 1
+   },
+   {
+    "radical": "帚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠮛",
+  "ancestor": "畐",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "畐",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠮥",
+  "ancestor": "兔",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "兔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠮷",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "田",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𠱠",
+  "ancestor": "冊",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𠳋",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠂤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𡈼",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "目",
+    "count": 2
+   },
+   {
+    "radical": "子",
+    "count": 1
+   },
+   {
+    "radical": "耳",
+    "count": 1
+   },
+   {
+    "radical": "山",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𡗗",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "𠦪",
+    "count": 2
+   },
+   {
+    "radical": "午",
+    "count": 1
+   },
+   {
+    "radical": "屯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𡨄",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "宀",
+    "count": 2
+   },
+   {
+    "radical": "工",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𡩧",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "玉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𡬠",
+  "ancestor": "爵",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𡰲",
+  "ancestor": "彡",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "彡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𡳾",
+  "ancestor": "屯",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𡴘",
+  "ancestor": "𡴘",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𡿪",
+  "ancestor": "𡿪",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𢆉",
+  "ancestor": "矢",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "矢",
+    "count": 1
+   },
+   {
+    "radical": "㚔",
+    "count": 1
+   },
+   {
+    "radical": "凡",
+    "count": 1
+   },
+   {
+    "radical": "幸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𢆶",
+  "ancestor": "幺",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "幺",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "modern": "𢆸",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𢇇",
+  "ancestor": "幺",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𢎨",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "必",
+    "count": 1
+   },
+   {
+    "radical": "己",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𢖻",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "心",
+    "count": 1
+   },
+   {
+    "radical": "廌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𢛳",
+  "ancestor": "口",
+  "rule": "majority",
+  "support": 2,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𢦏",
+  "ancestor": "戈",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戈",
+    "count": 3
+   },
+   {
+    "radical": "才",
+    "count": 2
+   },
+   {
+    "radical": "斤",
+    "count": 1
+   },
+   {
+    "radical": "甾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𢼄",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戶",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "𢽠",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "齿刀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𣎆",
+  "ancestor": "𣎆",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𣎳",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "八",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𣎴",
+  "ancestor": "𣎴",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𣐺",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "丯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𣥂",
+  "ancestor": "戉",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "戉",
+    "count": 2
+   },
+   {
+    "radical": "万",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𣦵",
+  "ancestor": "歺",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "歺",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𣬉",
+  "ancestor": "壬",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "壬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𣶒",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "隹",
+    "count": 1
+   },
+   {
+    "radical": "丂",
+    "count": 1
+   },
+   {
+    "radical": "川",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𤆌",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "火",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𤇾",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "火",
+    "count": 1
+   },
+   {
+    "radical": "衣",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𤔔",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "幺",
+    "count": 2
+   },
+   {
+    "radical": "爪",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "𤕻",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爿",
+    "count": 1
+   },
+   {
+    "radical": "五",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𤰇",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "矢",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𤰔",
+  "ancestor": "叀",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "叀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𥃭",
+  "ancestor": "盾",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "盾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𥆞",
+  "ancestor": "目",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𦆕",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "叀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦉪",
+  "ancestor": "鬲",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𦉫",
+  "ancestor": "冊",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "冊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦍌",
+  "ancestor": "羊",
+  "rule": "majority",
+  "support": 4,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "羊",
+    "count": 6
+   },
+   {
+    "radical": "𠁥",
+    "count": 2
+   },
+   {
+    "radical": "我",
+    "count": 1
+   },
+   {
+    "radical": "亥",
+    "count": 1
+   },
+   {
+    "radical": "丵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦎫",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "亯",
+    "count": 1
+   },
+   {
+    "radical": "丮",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦓐",
+  "ancestor": "而",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "而",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦔻",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "耳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦘒",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "屮",
+    "count": 3
+   },
+   {
+    "radical": "日",
+    "count": 1
+   },
+   {
+    "radical": "乂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦚏",
+  "ancestor": "龍",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "龍",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦟀",
+  "ancestor": "𦟀",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𦣞",
+  "ancestor": "𦣞",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𦣻",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "日",
+    "count": 1
+   },
+   {
+    "radical": "首",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦥑",
+  "ancestor": "爪",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "木",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "modern": "𦥔",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "宀",
+    "count": 1
+   },
+   {
+    "radical": "火",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦥯",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "爻",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦬫",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "犬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𦰩",
+  "ancestor": "𦰩",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𧘇",
+  "ancestor": "衣",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "衣",
+    "count": 3
+   },
+   {
+    "radical": "襄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𧰨",
+  "ancestor": "豕",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "豕",
+    "count": 2
+   },
+   {
+    "radical": "象",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𧾷",
+  "ancestor": "止",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "止",
+    "count": 5
+   },
+   {
+    "radical": "𠂤",
+    "count": 1
+   },
+   {
+    "radical": "己",
+    "count": 1
+   },
+   {
+    "radical": "夂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𨪐",
+  "ancestor": "𨪐",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𩫏",
+  "ancestor": "𩫏",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ },
+ {
+  "modern": "𫝀",
+  "ancestor": "五",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "五",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𫠠",
+  "ancestor": "弋",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "弋",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𫧇",
+  "ancestor": "能",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "能",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𫩏",
+  "ancestor": "象",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "象",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𫶧",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "彳",
+    "count": 1
+   },
+   {
+    "radical": "彡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𬎾",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "庚",
+    "count": 1
+   },
+   {
+    "radical": "用",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𬐘",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "皿",
+    "count": 1
+   },
+   {
+    "radical": "心",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𭁟",
+  "ancestor": "冎",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "冎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𭚧",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "弓",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𭥴",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "八",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𭷆",
+  "ancestor": "帚",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "帚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𭷔",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "牛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "𭻾",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "㫃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "丽",
+  "ancestor": "麗",
+  "rule": "majority",
+  "support": 1,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "麗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "冗",
+  "ancestor": null,
+  "rule": "none",
+  "support": null,
+  "ambiguous": false,
+  "candidates": [
+   {
+    "radical": "牛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "modern": "󿴙",
+  "ancestor": "󿴙",
+  "rule": "identity",
+  "support": null,
+  "ambiguous": false,
+  "candidates": []
+ }
+]

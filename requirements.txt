@@ -1,0 +1,6 @@
+torch>=2.1
+torchvision>=0.16
+transformers>=4.40
+numpy>=1.26
+pillow>=10.0
+openai>=1.30        # auditing stage only (scripts/audit.py)

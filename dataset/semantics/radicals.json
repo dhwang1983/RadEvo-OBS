@@ -1,0 +1,8760 @@
+[
+ {
+  "id": "R001",
+  "radical": "又",
+  "codepoint": "U+53C8",
+  "kind": "character",
+  "gloss": "右手，正面朝南时位于身体西侧的那只手",
+  "role": "表示/与右手、手部动作相关，常由“右手”本义引申到持握、操作或劳作等意义。",
+  "visual_form": "甲骨文中像一只五指朝左的手，以三指代五指，整体呈右手之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 255,
+  "n_instances": 320,
+  "examples": [
+   "㕢",
+   "㘝",
+   "㝡",
+   "䢅",
+   "農",
+   "丞",
+   "丮",
+   "亂"
+  ],
+  "image": "semantics/radical_images/R001.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R002",
+  "radical": "口",
+  "codepoint": "U+53E3",
+  "kind": "character",
+  "gloss": "嘴巴，人类进食、呼吸、发音的器官",
+  "role": "表示嘴巴以及与进食、呼吸、发音相关的意义。",
+  "visual_form": "甲骨文中像人张开的嘴巴，常由几笔围出一个中间留空的口形轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 162,
+  "n_instances": 187,
+  "examples": [
+   "㕣",
+   "㕯",
+   "㗊",
+   "㠭",
+   "展",
+   "㴩",
+   "㵢",
+   "㺇"
+  ],
+  "image": "semantics/radical_images/R002.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R003",
+  "radical": "丶",
+  "codepoint": "U+4E36",
+  "kind": "character",
+  "gloss": "点画，短横点状指事符号，标示位置或加以强调",
+  "role": "表示点示、标识或特定部位，与局部强调、物点标记相关。",
+  "visual_form": "甲骨文中该部件通常写作短小的一点或短促斜点，附着或点置于主体笔画旁。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 84,
+  "n_instances": 176,
+  "examples": [
+   "丹",
+   "亦",
+   "介",
+   "值",
+   "助",
+   "勞",
+   "勺",
+   "勿"
+  ],
+  "image": "semantics/radical_images/R003.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R004",
+  "radical": "人",
+  "codepoint": "U+4EBA",
+  "kind": "character",
+  "gloss": "躬身垂臂的劳作者，会创造符号、自觉进化的动物",
+  "role": "表示人及其劳作、行动等相关意义。",
+  "visual_form": "甲骨文像一个侧立的人形，身躯微弯，垂臂直立，显出臂与腿的轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 132,
+  "n_instances": 147,
+  "examples": [
+   "㐱",
+   "㦰",
+   "亟",
+   "人",
+   "介",
+   "从",
+   "仲",
+   "任"
+  ],
+  "image": "semantics/radical_images/R004.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R005",
+  "radical": "屮",
+  "codepoint": "U+5C6E",
+  "kind": "character",
+  "gloss": "注：古籍多以“艸”代替“屮”。 屮，古文或以为艸字。——《说文 • 屮部",
+  "role": "表示草木初生，与植物、萌芽的草木相关。",
+  "visual_form": "甲骨文中像一根竖直嫩茎向上伸出，顶端左右对称叉生两片小叶。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 85,
+  "n_instances": 139,
+  "examples": [
+   "㭉",
+   "余",
+   "刈",
+   "匿",
+   "南",
+   "博",
+   "告",
+   "哭"
+  ],
+  "image": "semantics/radical_images/R005.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R006",
+  "radical": "木",
+  "codepoint": "U+6728",
+  "kind": "character",
+  "gloss": "扎根于土地的树",
+  "role": "表示树木、木本植物，或与木材、伐木耕作等相关。",
+  "visual_form": "甲骨文像一棵树，上部伸出枝干，下部露出根系。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 111,
+  "n_instances": 139,
+  "examples": [
+   "㭉",
+   "㭒",
+   "㴪",
+   "䆁",
+   "䢅",
+   "農",
+   "䮯",
+   "乘"
+  ],
+  "image": "semantics/radical_images/R006.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R007",
+  "radical": "止",
+  "codepoint": "U+6B62",
+  "kind": "character",
+  "gloss": "张开五趾的脚掌",
+  "role": "表示/与脚掌、脚趾及行止活动相关。",
+  "visual_form": "甲骨文像张开脚趾的脚掌剪影，常以三趾代五趾，趾端叉开。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 110,
+  "n_instances": 127,
+  "examples": [
+   "㢟",
+   "䂫",
+   "䟴",
+   "䠟",
+   "䢔",
+   "之",
+   "企",
+   "先"
+  ],
+  "image": "semantics/radical_images/R007.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R008",
+  "radical": "水",
+  "codepoint": "U+6C34",
+  "kind": "character",
+  "gloss": "峭壁上飞溅而下的山泉",
+  "role": "表示水、液体或流涎等与水流相关的意义。",
+  "visual_form": "甲骨文像峭壁或山涧两侧凹凸，中间与两边有液滴或水流向下飞溅流泻的形状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 82,
+  "n_instances": 87,
+  "examples": [
+   "㳄",
+   "㴪",
+   "㵢",
+   "兆",
+   "尿",
+   "溺",
+   "㲻",
+   "川"
+  ],
+  "image": "semantics/radical_images/R008.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R009",
+  "radical": "女",
+  "codepoint": "U+5973",
+  "kind": "character",
+  "gloss": "妇人，能生育、哺乳的人类中雌性",
+  "role": "表示妇人、女性，或与女子身份、体貌相关。",
+  "visual_form": "甲骨文像一个屈膝跪坐、双手交叠于身前的人形，少数在头部加一短横作发簪标记。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 82,
+  "n_instances": 82,
+  "examples": [
+   "㚤",
+   "㚩",
+   "姌",
+   "㚵",
+   "㚸",
+   "㛝",
+   "䋣",
+   "乳"
+  ],
+  "image": "semantics/radical_images/R009.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R010",
+  "radical": "卩",
+  "codepoint": "U+5369",
+  "kind": "character",
+  "gloss": "注：在汉字字形中，“㔾”、“卩”、“卪”鲜见独立使用，多以字件形式出现在",
+  "role": "表示受训领命者，也可与广义的“人”相关，常见于会义字中并引申出肃敬恭从、承命行事的意味。",
+  "visual_form": "甲骨文中像由“人”形分化出的跪坐或屈身人形，整体呈弯身垂臂、姿态恭顺的简化轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 70,
+  "n_instances": 72,
+  "examples": [
+   "䀠",
+   "丞",
+   "丮",
+   "令",
+   "俔",
+   "光",
+   "免",
+   "冕"
+  ],
+  "image": "semantics/radical_images/R010.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R011",
+  "radical": "大",
+  "codepoint": "U+5927",
+  "kind": "character",
+  "gloss": "顶天立地的成年人 dà",
+  "role": "表示成年人，或与成人身体、人的动作相关。",
+  "visual_form": "甲骨文中像一个正立的人形，双臂左右张开、双腿分开，呈顶天立地之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 66,
+  "n_instances": 69,
+  "examples": [
+   "䆁",
+   "罩",
+   "乘",
+   "亢",
+   "亦",
+   "仄",
+   "刖",
+   "去"
+  ],
+  "image": "semantics/radical_images/R011.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R012",
+  "radical": "宀",
+  "codepoint": "U+5B80",
+  "kind": "character",
+  "gloss": "由墙体、屋顶、地板门面构成的房屋",
+  "role": "表示与房屋、居处、覆盖空间相关。",
+  "visual_form": "甲骨文中像侧视房屋之形，两面立墙之上覆两坡斜顶，有时屋顶加一短竖表示烟囱。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 67,
+  "n_instances": 67,
+  "examples": [
+   "㝡",
+   "㝪",
+   "㞤",
+   "㢀",
+   "冗",
+   "宂",
+   "叟",
+   "叜"
+  ],
+  "image": "semantics/radical_images/R012.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R013",
+  "radical": "隹",
+  "codepoint": "U+96B9",
+  "kind": "character",
+  "gloss": "/ 斑隹 山隹 注：“隹”后来成为单纯字件，作为边旁，与“鸟字边”同义。",
+  "role": "表示与鸟类、猛禽或驯养猎鸟相关。",
+  "visual_form": "甲骨文中的「隹」像一只喙尖翼长的鸟，字形常突出鸟的长翼、短尾和足爪，有的还特别强调利爪。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 54,
+  "n_instances": 58,
+  "examples": [
+   "䍜",
+   "䨊",
+   "唯",
+   "寉",
+   "巂",
+   "截",
+   "𢧵",
+   "椎"
+  ],
+  "image": "semantics/radical_images/R013.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R014",
+  "radical": "一",
+  "codepoint": "U+4E00",
+  "kind": "character",
+  "gloss": "最小原始单位，最小正整数",
+  "role": "表示最初、单一和数之始，与原始单位、浑沌整体及最小正整数相关。",
+  "visual_form": "甲骨文中写作一条平直的横画，字形极简，呈单横线状的抽象符号。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 45,
+  "n_instances": 57,
+  "examples": [
+   "㡭",
+   "㲹",
+   "一",
+   "三",
+   "主",
+   "之",
+   "二",
+   "亟"
+  ],
+  "image": "semantics/radical_images/R014.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R015",
+  "radical": "目",
+  "codepoint": "U+76EE",
+  "kind": "character",
+  "gloss": "人的眼睛",
+  "role": "表示眼睛、视觉、注视等相关意义。",
+  "visual_form": "甲骨文像人的眼睛外廓，整体呈眼形，中间以圆圈或圆点表示聚焦的黑瞳。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 54,
+  "n_instances": 54,
+  "examples": [
+   "䀠",
+   "䍡",
+   "俔",
+   "值",
+   "冒",
+   "勻",
+   "夏",
+   "夢"
+  ],
+  "image": "semantics/radical_images/R015.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R016",
+  "radical": "幺",
+  "codepoint": "U+5E7A",
+  "kind": "character",
+  "gloss": "单根的蚕丝",
+  "role": "表示细小、丝缕之义，与单根蚕丝、纤细卷曲之物相关。",
+  "visual_form": "甲骨文字形像“丝”的一半，整体如一根卷曲的细丝线，笔画细长而回绕。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 38,
+  "n_instances": 50,
+  "examples": [
+   "㡭",
+   "䋙",
+   "䋣",
+   "䜌",
+   "亂",
+   "𤔔",
+   "奚",
+   "孫"
+  ],
+  "image": "semantics/radical_images/R016.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R017",
+  "radical": "丨",
+  "codepoint": "U+4E28",
+  "kind": "character",
+  "gloss": "竖画，纵贯上下的指事笔画",
+  "role": "表示竖立的线状物，与插立、贯穿或居中支撑的意义相关。",
+  "visual_form": "甲骨文中该部件通常写作一笔自上而下的竖直长画，线条简直而挺立。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 49,
+  "n_instances": 50,
+  "examples": [
+   "兂",
+   "十",
+   "君",
+   "吾",
+   "城",
+   "婢",
+   "寇",
+   "尹"
+  ],
+  "image": "semantics/radical_images/R017.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R018",
+  "radical": "圆圈符",
+  "codepoint": null,
+  "kind": "symbol",
+  "gloss": "环形圈状笔画符号，表器物的圆形部件、环状物或圆形轮廓",
+  "role": "作构件时表示环状物、器物的圆形部分或被圈指的部位，多为象物或指示性的附加符号，不单独成字。",
+  "visual_form": "甲骨文中作一个闭合的小圆圈或椭圆圈，常附着于其他构件的顶端、中部或腹部。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 30,
+  "n_instances": 42,
+  "examples": [
+   "㴩",
+   "侜",
+   "俞",
+   "厀",
+   "夬",
+   "州",
+   "弦",
+   "徒"
+  ],
+  "image": "semantics/radical_images/R018.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R019",
+  "radical": "火",
+  "codepoint": "U+706B",
+  "kind": "character",
+  "gloss": "物体燃烧而生的光焰",
+  "role": "表示火焰、燃烧、照明或施刑等与火及其作用相关。",
+  "visual_form": "甲骨文中像下有圆洞状土坑、上有腾起热焰的象形，简体形常将热焰简化成人形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 35,
+  "n_instances": 42,
+  "examples": [
+   "光",
+   "勞",
+   "叟",
+   "叜",
+   "堇",
+   "幽",
+   "庶",
+   "潦"
+  ],
+  "image": "semantics/radical_images/R019.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R020",
+  "radical": "日",
+  "codepoint": "U+65E5",
+  "kind": "character",
+  "gloss": "天宇中发光的天体，太阳",
+  "role": "表示太阳、白昼发光天体及其运行状态，与天明、日出、日斜、季节时令等相关。",
+  "visual_form": "甲骨文字形多像一个圈形天体，或在圈内加一点、短横，亦有内外双圈以示发光光晕。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 38,
+  "n_instances": 40,
+  "examples": [
+   "夏",
+   "妟",
+   "日",
+   "旦",
+   "昃",
+   "昌",
+   "昏",
+   "昔"
+  ],
+  "image": "semantics/radical_images/R020.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R021",
+  "radical": "戈",
+  "codepoint": "U+6208",
+  "kind": "character",
+  "gloss": "戈矛 戈甲 / 干戈 止戈为武 化干戈为玉帛 戈，平头戟也。从弋、一，横",
+  "role": "表示与兵器、武力征伐相关。",
+  "visual_form": "甲骨文中像一件长柄带横刃或钩刃的兵器，常见为直柄前端出刃的象形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 37,
+  "n_instances": 39,
+  "examples": [
+   "㚤",
+   "㦰",
+   "伐",
+   "何",
+   "咸",
+   "城",
+   "尗",
+   "戈"
+  ],
+  "image": "semantics/radical_images/R021.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R022",
+  "radical": "禾",
+  "codepoint": "U+79BE",
+  "kind": "character",
+  "gloss": "结穗的谷类作物的总称",
+  "role": "表示结穗的谷类作物，或与庄稼、生长、农时收获相关。",
+  "visual_form": "甲骨文中像一株庄稼，“木”形为植株，顶端或末稍有下垂的穗子，有时穗形简化为一曲笔。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 33,
+  "n_instances": 39,
+  "examples": [
+   "䆁",
+   "利",
+   "剌",
+   "厤",
+   "姀",
+   "委",
+   "嫀",
+   "季"
+  ],
+  "image": "semantics/radical_images/R022.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R023",
+  "radical": "刀",
+  "codepoint": "U+5200",
+  "kind": "character",
+  "gloss": "有锋刃的切割器具",
+  "role": "表示与刀具及切割、砍斫、削刻等行为相关。",
+  "visual_form": "甲骨文字形像一把有锋刃的长柄刀具或兵器，锋刃与握柄分明，有的还画出握柄上的带扣。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 38,
+  "n_instances": 38,
+  "examples": [
+   "㓞",
+   "乍",
+   "作",
+   "刀",
+   "刃",
+   "分",
+   "刖",
+   "刜"
+  ],
+  "image": "semantics/radical_images/R023.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R024",
+  "radical": "矢",
+  "codepoint": "U+77E2",
+  "kind": "character",
+  "gloss": "尾部有双羽平衡的箭只",
+  "role": "表示箭只，也与射猎、守候等用箭活动相关。",
+  "visual_form": "甲骨文字形像一支箭，前端尖锋明显，中间为直杆，尾部有燕尾状双羽，有的在箭杆中间加一短横。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 33,
+  "n_instances": 38,
+  "examples": [
+   "䧅",
+   "侯",
+   "矦",
+   "備",
+   "医",
+   "圅",
+   "函",
+   "夷"
+  ],
+  "image": "semantics/radical_images/R024.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R025",
+  "radical": "彳",
+  "codepoint": "U+5F73",
+  "kind": "character",
+  "gloss": "彳亍 蹇兮宕往；彳兮中辄。——汉 • 张衡《舞赋》 彳亍中辍。——潘岳《",
+  "role": "表示供人行走的通道，也与小步缓行、往来行进相关。",
+  "visual_form": "字形大体像“行”字的左半边，笔画简短连属，近似人胫三节相连。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 35,
+  "n_instances": 35,
+  "examples": [
+   "㢟",
+   "㣙",
+   "䢔",
+   "侃",
+   "俘",
+   "巡",
+   "延",
+   "彶"
+  ],
+  "image": "semantics/radical_images/R025.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R026",
+  "radical": "田",
+  "codepoint": "U+7530",
+  "kind": "character",
+  "gloss": "阡陌纵横的农耕之地",
+  "role": "表示阡陌纵横的农耕之地，与田地、耕作和农事相关。",
+  "visual_form": "甲骨文字形像田亩外廓内有纵横交叉的田埂分出方格，早期可见较繁的多格形，简化后常作外框中一纵一横。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 32,
+  "n_instances": 34,
+  "examples": [
+   "㽙",
+   "畯",
+   "卑",
+   "博",
+   "叔",
+   "周",
+   "囿",
+   "婢"
+  ],
+  "image": "semantics/radical_images/R026.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R027",
+  "radical": "丁",
+  "codepoint": "U+4E01",
+  "kind": "character",
+  "gloss": "竹木或金属制成的顶宽足尖的契子",
+  "role": "表示钉楔之物，与竹木或金属制成、顶宽足尖的契子相关。",
+  "visual_form": "甲骨文字形多像一枚平放或竖立的楔钉，常写成上端较宽或呈方顶、下接一竖的形状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 30,
+  "n_instances": 34,
+  "examples": [
+   "丁",
+   "公",
+   "厷",
+   "肱",
+   "叔",
+   "吕",
+   "呂",
+   "啚"
+  ],
+  "image": "semantics/radical_images/R027.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R028",
+  "radical": "子",
+  "codepoint": "U+5B50",
+  "kind": "character",
+  "gloss": "挥动两臂、尚不能独立活动的幼儿",
+  "role": "表示幼儿、孩子，与包裹在襁褓中、挥动两臂、尚不能独立活动的婴幼儿相关。",
+  "visual_form": "甲骨文像幼儿的线描形，画出脑袋、头发、两臂和两脚，有的字形作两脚裹在襁褓中而露头挥臂之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 28,
+  "n_instances": 30,
+  "examples": [
+   "乳",
+   "侑",
+   "俘",
+   "保",
+   "呈",
+   "好",
+   "子",
+   "孕"
+  ],
+  "image": "semantics/radical_images/R028.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R029",
+  "radical": "皿",
+  "codepoint": "U+76BF",
+  "kind": "character",
+  "gloss": "/ 祭皿 器皿 皿，饭器之用器也。——《说文》 于文，皿虫为蛊。谷之飞亦",
+  "role": "表示与敞口无盖的高脚盛器、饭食祭祀所用器皿相关。",
+  "visual_form": "甲骨文像一个敞口的高脚器皿，器身呈开口盆形，下有承足，有的两侧还画出提耳。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 30,
+  "n_instances": 30,
+  "examples": [
+   "孟",
+   "寍",
+   "寧",
+   "寜",
+   "寕",
+   "易",
+   "櫑",
+   "沬"
+  ],
+  "image": "semantics/radical_images/R029.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R030",
+  "radical": "亼",
+  "codepoint": "U+4EBC",
+  "kind": "character",
+  "gloss": "注：古籍中“亼”未见独立使用，只做为字件存在。",
+  "role": "表示嘴向下张开而低吟、发话或进食的状态，与言说、饮食等口部动作相关。",
+  "visual_form": "甲骨文字形像一个上下颠倒的“口”，整体呈开口朝下的倒置口形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 29,
+  "n_instances": 29,
+  "examples": [
+   "䢔",
+   "令",
+   "余",
+   "侖",
+   "俞",
+   "倉",
+   "冠",
+   "匬"
+  ],
+  "image": "semantics/radical_images/R030.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R031",
+  "radical": "豕",
+  "codepoint": "U+8C55",
+  "kind": "character",
+  "gloss": "豕牢 豕首 豕突 / 狼奔豕突 豕，彘也。——《说文 • 豕部》 有豕白",
+  "role": "表示与猪、豕类牲畜及其圈养、居处等意义相关。",
+  "visual_form": "甲骨文中像一只长嘴、圆腹、短尾、劲蹄的猪，简体形常省去前后蹄。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 24,
+  "n_instances": 26,
+  "examples": [
+   "㒸",
+   "䧘",
+   "圂",
+   "家",
+   "彖",
+   "彘",
+   "敢",
+   "𠭖"
+  ],
+  "image": "semantics/radical_images/R031.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R032",
+  "radical": "羊",
+  "codepoint": "U+7F8A",
+  "kind": "character",
+  "gloss": "两角弯曲、性情温顺的食草动物",
+  "role": "表示/与羊及其温顺、安详等意义相关，常作为构字部件提示字义范畴。",
+  "visual_form": "甲骨文像一只羊的正面形象，突出两角弯曲，鼻尖两孔呈“V”形，有的在弯角与鼻尖之间加一短横。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 24,
+  "n_instances": 25,
+  "examples": [
+   "匡",
+   "岳",
+   "嶽",
+   "徉",
+   "恙",
+   "敦",
+   "濯",
+   "盖"
+  ],
+  "image": "semantics/radical_images/R032.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R033",
+  "radical": "辛",
+  "codepoint": "U+8F9B",
+  "kind": "character",
+  "gloss": "用刀斧劈开原木，备作柴薪",
+  "role": "表示以刀斧砍劈原木、备作柴薪之义。",
+  "visual_form": "甲骨文字形像刀斧的锋刃与木形相配，有时木形省作半木的“屮”，刃上还会加一短横作指事。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 24,
+  "n_instances": 25,
+  "examples": [
+   "䄆",
+   "亲",
+   "僕",
+   "厗",
+   "商",
+   "宰",
+   "新",
+   "滳"
+  ],
+  "image": "semantics/radical_images/R033.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R034",
+  "radical": "丂",
+  "codepoint": "U+4E02",
+  "kind": "character",
+  "gloss": "丂，气欲舒出，勹上凝于一也。丂，古文以为亏字，又以为巧字。——《说文解字",
+  "role": "表示吹号、呼唤或气息舒出的动作，与有握柄的吹管或号角相关。",
+  "visual_form": "甲骨文中该部件像一件下有握柄、上端弯出并开口的吹管或号角。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 23,
+  "n_instances": 25,
+  "examples": [
+   "䨊",
+   "䶬",
+   "丂",
+   "乎",
+   "兮",
+   "可",
+   "妍",
+   "姸"
+  ],
+  "image": "semantics/radical_images/R034.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R035",
+  "radical": "肉",
+  "codepoint": "U+8089",
+  "kind": "character",
+  "gloss": "主要由脂肪构成的可食用的动物软组织",
+  "role": "表示可食用的禽兽软组织，或与切分、祭祀肉食相关。",
+  "visual_form": "甲骨文中像在“刀”的刀刃和刀背之间加一短竖，有的字形省去“刀”形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 22,
+  "n_instances": 25,
+  "examples": [
+   "䵼",
+   "侑",
+   "多",
+   "宜",
+   "宐",
+   "旡",
+   "朊",
+   "眢"
+  ],
+  "image": "semantics/radical_images/R035.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R036",
+  "radical": "犬",
+  "codepoint": "U+72AC",
+  "kind": "character",
+  "gloss": "犬吠 犬马 犬儒 犬牙 犬牙交错 / 警犬 猎犬 牧犬 丧家犬 犬，狗之",
+  "role": "表示/与狗、犬类及其吠叫等行为相关。",
+  "visual_form": "甲骨文像一只腹瘦尾长的狗，常以长而上翘、带弯圈感的尾部区别于“豕”的短垂尾。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 21,
+  "n_instances": 23,
+  "examples": [
+   "㹜",
+   "犾",
+   "㹞",
+   "㺇",
+   "吠",
+   "尨",
+   "戾",
+   "犬"
+  ],
+  "image": "semantics/radical_images/R036.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R037",
+  "radical": "耳",
+  "codepoint": "U+8033",
+  "kind": "character",
+  "gloss": "割下死敌的耳朵，以示战功",
+  "role": "表示割取的耳朵，或与耳朵、割耳记功及刵耳刑相关",
+  "visual_form": "甲骨文中像被切下的人耳外廓，整体呈蘑菇状轮廓",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 21,
+  "n_instances": 22,
+  "examples": [
+   "㝡",
+   "㝪",
+   "䋙",
+   "刵",
+   "取",
+   "娶",
+   "庭",
+   "掫"
+  ],
+  "image": "semantics/radical_images/R037.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R038",
+  "radical": "殳",
+  "codepoint": "U+6BB3",
+  "kind": "character",
+  "gloss": "手持长柄大锤击杀敌人",
+  "role": "表示手持长柄打击器进行击打、击杀，或与这类武器及其动作相关。",
+  "visual_form": "甲骨文字形像一只手抓持圆头长柄的打击器，器头浑圆、柄身细长，有的字形还可见缨饰。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 21,
+  "n_instances": 21,
+  "examples": [
+   "㱿",
+   "伇",
+   "役",
+   "杸",
+   "槃",
+   "樴",
+   "歿",
+   "殁"
+  ],
+  "image": "semantics/radical_images/R038.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R039",
+  "radical": "凵",
+  "codepoint": "U+51F5",
+  "kind": "character",
+  "gloss": "凵，象坎陷之形，乃坎之初文。——杨树达《积微居小学述林》",
+  "role": "表示/与坎陷、凹坑之义相关，作构字部件时常提示下陷、坑坎一类的空间意象。",
+  "visual_form": "甲骨文中该部件字形像一个开口向上的凹框，笔画简短，呈坎陷下凹之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 20,
+  "n_instances": 21,
+  "examples": [
+   "丞",
+   "兇",
+   "出",
+   "坎",
+   "央",
+   "爭",
+   "争",
+   "臽"
+  ],
+  "image": "semantics/radical_images/R039.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R040",
+  "radical": "心",
+  "codepoint": "U+5FC3",
+  "kind": "character",
+  "gloss": "人体中央位置的泵血器官，维持血液在全身循环流动",
+  "role": "表示心脏以及内心、思念、忠诚安宁等心理状态或活动相关。",
+  "visual_form": "甲骨文字形像一个囊袋状的包形内脏器官，整体轮廓圆曲而收拢。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 20,
+  "n_instances": 20,
+  "examples": [
+   "吢",
+   "寍",
+   "心",
+   "忒",
+   "念",
+   "忻",
+   "怀",
+   "恙"
+  ],
+  "image": "semantics/radical_images/R040.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R041",
+  "radical": "土",
+  "codepoint": "U+571F",
+  "kind": "character",
+  "gloss": "耸立在地面的人工建筑泥墩或泥台",
+  "role": "表示人工筑成的泥堆、泥台，与地面土筑之物相关。",
+  "visual_form": "甲骨文中像地平线的一横上竖起一个尖堆或高耸立墩，有时作棱形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 20,
+  "n_instances": 20,
+  "examples": [
+   "土",
+   "垂",
+   "𠂹",
+   "埜",
+   "埶",
+   "基",
+   "堯",
+   "娃"
+  ],
+  "image": "semantics/radical_images/R041.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R042",
+  "radical": "牛",
+  "codepoint": "U+725B",
+  "kind": "character",
+  "gloss": "头部长角、体型粗壮的力畜",
+  "role": "表示牛或牛类牲畜，也与役用牲力、祭牲等相关。",
+  "visual_form": "甲骨文字形像牛头正面，中间突出鼻部作“V”形或讹变为“十”，上方左右伸出一对弧形尖角。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 20,
+  "n_instances": 19,
+  "examples": [
+   "侵",
+   "吽",
+   "沉",
+   "沈",
+   "牛",
+   "牝",
+   "牟",
+   "牡"
+  ],
+  "image": "semantics/radical_images/R042.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R043",
+  "radical": "八",
+  "codepoint": "U+516B",
+  "kind": "character",
+  "gloss": "数至极限而加切分",
+  "role": "表示切分、分离之义，与把整体分成两部分相关。",
+  "visual_form": "甲骨文中写作两条相背分开的弧线，像物体向两侧分离的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 17,
+  "n_instances": 19,
+  "examples": [
+   "㒸",
+   "㕣",
+   "兌",
+   "兑",
+   "八",
+   "公",
+   "兮",
+   "分"
+  ],
+  "image": "semantics/radical_images/R043.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R044",
+  "radical": "戶",
+  "codepoint": "U+6236",
+  "kind": "character",
+  "gloss": "单扇门扉之形，带横档的长方门板，\"門\"之半",
+  "role": "表示门户、门扇一类事物，或与开闭、出入、防守等行为相关。",
+  "visual_form": "甲骨文中的「戶」多像单扇门板之形，常见一侧作竖框，内外伸出短横或斜笔，整体近似半开的门。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 16,
+  "n_instances": 19,
+  "examples": [
+   "倉",
+   "启",
+   "啟",
+   "啓",
+   "戶",
+   "户",
+   "戾",
+   "旐"
+  ],
+  "image": "semantics/radical_images/R044.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R045",
+  "radical": "斤",
+  "codepoint": "U+65A4",
+  "kind": "character",
+  "gloss": "柄端装有尖锐锋刃的砍凿工具",
+  "role": "表示砍斫、斧斤类金属工具或与持斧用斧动作相关。",
+  "visual_form": "甲骨文像一件曲柄顶端带尖锐刀锋的工具，柄身弯曲，前端出刃。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 19,
+  "n_instances": 19,
+  "examples": [
+   "兵",
+   "忻",
+   "折",
+   "㪿",
+   "斤",
+   "斧",
+   "斫",
+   "砍"
+  ],
+  "image": "semantics/radical_images/R045.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R046",
+  "radical": "示",
+  "codepoint": "U+793A",
+  "kind": "character",
+  "gloss": "献牲祭天，祈求上苍显明奥秘和降福",
+  "role": "表示与献牲祭天、向上天祝祷求告并祈求显明奥秘和降福的神事活动相关。",
+  "visual_form": "甲骨文中常写作上方一横或两横表示天宇，下接一竖向上指示人间的祝祷，部分字形旁边还加血滴状小点。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 18,
+  "n_instances": 18,
+  "examples": [
+   "䄆",
+   "主",
+   "宗",
+   "禦",
+   "示",
+   "祀",
+   "禩",
+   "祉"
+  ],
+  "image": "semantics/radical_images/R046.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R047",
+  "radical": "爪",
+  "codepoint": "U+722A",
+  "kind": "character",
+  "gloss": "用手抓持 zhuǎ",
+  "role": "表示手部抓持、执取的动作，或与用手取物、攫捕等意义相关。",
+  "visual_form": "甲骨文像一只方向朝下的手，整体近似下垂的“又”形，显出手指向下抓持的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 18,
+  "n_instances": 18,
+  "examples": [
+   "亂",
+   "俘",
+   "偁",
+   "𢑏",
+   "受",
+   "夢",
+   "㝱",
+   "奚"
+  ],
+  "image": "semantics/radical_images/R047.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R048",
+  "radical": "貝",
+  "codepoint": "U+8C9D",
+  "kind": "character",
+  "gloss": "海贝之形，尖顶两瓣、内有横刺纹，古代的货币与珍宝",
+  "role": "表示贝壳，并常与货财、珍宝、价值或获取财富等意义相关。",
+  "visual_form": "甲骨文中多作一枚贝壳的象形，外廓近椭圆或上窄下宽，壳身常见一两道分隔纹以示贝甲。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 17,
+  "n_instances": 17,
+  "examples": [
+   "㕢",
+   "㛝",
+   "䝭",
+   "寶",
+   "得",
+   "㝵",
+   "䙷",
+   "敗"
+  ],
+  "image": "semantics/radical_images/R048.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R049",
+  "radical": "石",
+  "codepoint": "U+77F3",
+  "kind": "character",
+  "gloss": "坚硬的矿物质，山岩，岩块 shí",
+  "role": "表示山岩、岩块等坚硬矿物质，或与崖岩、石壁、岩体环境相关。",
+  "visual_form": "甲骨文像崖岩之形下加一碎块，整体呈上部似山崖、下部似石块的象形特征。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 17,
+  "n_instances": 17,
+  "examples": [
+   "䂫",
+   "厗",
+   "厚",
+   "厤",
+   "妬",
+   "宕",
+   "度",
+   "庶"
+  ],
+  "image": "semantics/radical_images/R049.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R050",
+  "radical": "䇂",
+  "codepoint": "U+41C2",
+  "kind": "character",
+  "gloss": "注：古籍多以“薛”代替“䇂”。 䇂，辠也。——《说文 • 䇂部》 䇂，罪",
+  "role": "表示罪罚、刑罚处置之义，与犯罪受罚或失德相关。",
+  "visual_form": "甲骨文中它多写作刀斧形的刑具，整体像刀刃朝上的器物。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 17,
+  "n_instances": 17,
+  "examples": [
+   "䇂",
+   "刈",
+   "妾",
+   "孽",
+   "嶭",
+   "璧",
+   "瓒",
+   "瓚"
+  ],
+  "image": "semantics/radical_images/R050.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R051",
+  "radical": "虫",
+  "codepoint": "U+866B",
+  "kind": "character",
+  "gloss": "蛇",
+  "role": "表示蛇以及虫类、爬行小动物等意义范畴。",
+  "visual_form": "甲骨文像一条头尖身长的蛇形爬行动物，蛇头常写成箭头形或棱形，整体呈蜿长之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 15,
+  "n_instances": 17,
+  "examples": [
+   "䖵",
+   "拕",
+   "柁",
+   "檀",
+   "殺",
+   "舝",
+   "虫",
+   "蚤"
+  ],
+  "image": "semantics/radical_images/R051.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R052",
+  "radical": "爿",
+  "codepoint": "U+723F",
+  "kind": "character",
+  "gloss": "注：古籍多以“牀”代替“爿”、“”、“𤴷”和“床”现代汉语多以“床”代替",
+  "role": "表示与卧具、睡卧起居相关，常由木床之本义引申到睡眠、梦寐、卧室器用等意义领域。",
+  "visual_form": "甲骨文中像一张架在两排脚架上的木床，见横置床板与下方支撑结构，整体近似侧视的床架轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 17,
+  "n_instances": 17,
+  "examples": [
+   "䵼",
+   "夢",
+   "㝱",
+   "妝",
+   "寐",
+   "寤",
+   "將",
+   "𢪇"
+  ],
+  "image": "semantics/radical_images/R052.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R053",
+  "radical": "阜",
+  "codepoint": "U+961C",
+  "kind": "character",
+  "gloss": "拾级而上的盘山石阶",
+  "role": "表示与盘山石阶、沿山道拾级而上相关。",
+  "visual_form": "甲骨文像多级绵延的登山石阶，层层上递，顶部有所指示。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 16,
+  "n_instances": 16,
+  "examples": [
+   "䧅",
+   "䧘",
+   "鄏",
+   "阜",
+   "𨸏",
+   "阩",
+   "降",
+   "陟"
+  ],
+  "image": "semantics/radical_images/R053.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R054",
+  "radical": "月",
+  "codepoint": "U+6708",
+  "kind": "character",
+  "gloss": "反射日光而在地球的夜空发亮、周期性圆缺变化的星球",
+  "role": "表示月亮、夜间发光的天体，或与夜晚、月色时段相关。",
+  "visual_form": "甲骨文多像一个残缺的圆形或半圆形天体，并在“夕”形基础上加一点作区别。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 16,
+  "n_instances": 16,
+  "examples": [
+   "名",
+   "夜",
+   "孽",
+   "宵",
+   "恒",
+   "恆",
+   "月",
+   "夕"
+  ],
+  "image": "semantics/radical_images/R054.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R055",
+  "radical": "雨",
+  "codepoint": "U+96E8",
+  "kind": "character",
+  "gloss": "天空降水 yù",
+  "role": "表示天空降水及求雨、雪等与降水天气相关的事物或行为。",
+  "visual_form": "甲骨文字形像上方一横指天、下方垂下水帘，落水部分常写成倒“山”或“巾”状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 15,
+  "n_instances": 15,
+  "examples": [
+   "䨣",
+   "雨",
+   "雩",
+   "𩁹",
+   "雪",
+   "䨮",
+   "雹",
+   "霋"
+  ],
+  "image": "semantics/radical_images/R055.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R056",
+  "radical": "弓",
+  "codepoint": "U+5F13",
+  "kind": "character",
+  "gloss": "弯拱和丝弦构成的有弹性的射击武器",
+  "role": "表示弓这种有弹性的射击武器，并与拉弓、射箭等行为相关。",
+  "visual_form": "甲骨文字形像一张弯拱的弓，弓身外弯，中间绷着丝弦，上端常见挂钩，也有省去丝弦的写法。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 14,
+  "n_instances": 15,
+  "examples": [
+   "射",
+   "䠶",
+   "弓",
+   "引",
+   "弘",
+   "弜",
+   "弦",
+   "彈"
+  ],
+  "image": "semantics/radical_images/R056.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R057",
+  "radical": "网",
+  "codepoint": "U+7F51",
+  "kind": "character",
+  "gloss": "用绳线结成的捕鱼罩具",
+  "role": "表示与网具、张网捕取相关。",
+  "visual_form": "甲骨文字形像两根立柱之间绳线交织成格状的网，常见作两纵两横，或格线上下再加横线。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 14,
+  "n_instances": 14,
+  "examples": [
+   "䍜",
+   "罩",
+   "䍡",
+   "剛",
+   "犅",
+   "网",
+   "罝",
+   "羅"
+  ],
+  "image": "semantics/radical_images/R057.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R058",
+  "radical": "糸",
+  "codepoint": "U+7CF8",
+  "kind": "character",
+  "gloss": "注：“糸”成为单纯字件后，另造“系”和“丝”代替。 糸，细丝也。象束丝之",
+  "role": "表示与丝线、束丝、连缀及丝织品相关。",
+  "visual_form": "甲骨文中像一根卷曲细丝的两端加上结头，整体呈束丝或长丝连缀的形状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 14,
+  "examples": [
+   "係",
+   "割",
+   "牽",
+   "率",
+   "糸",
+   "系",
+   "糿",
+   "紊"
+  ],
+  "image": "semantics/radical_images/R058.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R059",
+  "radical": "玉",
+  "codepoint": "U+7389",
+  "kind": "character",
+  "gloss": "用丝绳串连起来的珍玩宝石",
+  "role": "表示美玉、宝石、珍玩及玉串一类的意义。",
+  "visual_form": "甲骨文像一根竖直丝绳串连几片薄片状宝石，上端常见绳结，简化后字形近似“丰”。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 14,
+  "examples": [
+   "倗",
+   "寶",
+   "弄",
+   "朋",
+   "玉",
+   "玨",
+   "珏",
+   "璞"
+  ],
+  "image": "semantics/radical_images/R059.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R060",
+  "radical": "虎",
+  "codepoint": "U+864E",
+  "kind": "character",
+  "gloss": "山中兽王",
+  "role": "表示与老虎、猛兽及其吼啸、伤人等特性相关。",
+  "visual_form": "甲骨文像一只张开大口露出獠牙、长足利爪、身躯瘦长并带尾巴的猛兽，简体常把身躯和尾巴省作一条弯钩曲线。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 13,
+  "n_instances": 14,
+  "examples": [
+   "唬",
+   "暴",
+   "虣",
+   "椃",
+   "櫓",
+   "瀑",
+   "虎",
+   "虐"
+  ],
+  "image": "semantics/radical_images/R060.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R061",
+  "radical": "工",
+  "codepoint": "U+5DE5",
+  "kind": "character",
+  "gloss": "古代一种巧妙多用 金属器具",
+  "role": "表示与匠师所用巧妙多用的金属器具及其施作、加工行为相关。",
+  "visual_form": "甲骨文中像一件器具的轮廓，一头作“丁”形，另一头带可握可箍的圈，整体笔画较简。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 13,
+  "examples": [
+   "㠭",
+   "展",
+   "塞",
+   "𡫳",
+   "工",
+   "旁",
+   "鴻",
+   "𨾊"
+  ],
+  "image": "semantics/radical_images/R061.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R062",
+  "radical": "東",
+  "codepoint": "U+6771",
+  "kind": "character",
+  "gloss": "两端束扎的橐囊之形，借为东方之东",
+  "role": "表示与囊袋、包裹或旅途携行之物相关，也可引申关联行旅途中相遇、会合一类意义。",
+  "visual_form": "甲骨文中该部件多像中部束扎、两端外展的包裹之形，整体近于囊橐被系缚后的轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 10,
+  "n_instances": 13,
+  "examples": [
+   "㯥",
+   "曹",
+   "𣍘",
+   "東",
+   "橐",
+   "涷",
+   "煮",
+   "紳"
+  ],
+  "image": "semantics/radical_images/R062.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R063",
+  "radical": "辰",
+  "codepoint": "U+8FB0",
+  "kind": "character",
+  "gloss": "手持石器伐木锄草，垦田耕作",
+  "role": "表示原始劳作、垦田耕作等活动，与手持石器伐木锄草的生产行为相关。",
+  "visual_form": "甲骨文中像手持工具作业的形状，一侧为石器的简写，另一侧为手形抓持之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 13,
+  "n_instances": 13,
+  "examples": [
+   "䟴",
+   "䢅",
+   "農",
+   "娠",
+   "振",
+   "蓐",
+   "辰",
+   "辱"
+  ],
+  "image": "semantics/radical_images/R063.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R064",
+  "radical": "馬",
+  "codepoint": "U+99AC",
+  "kind": "character",
+  "gloss": "马的侧视形，长首、鬃毛与足尾俱全",
+  "role": "表示/与马、乘骑、驾驭或车马活动相关",
+  "visual_form": "甲骨文中该部件多像马的侧身形，常见突出的头颈、起伏的背身，并以尾与腿足作收笔",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 13,
+  "n_instances": 13,
+  "examples": [
+   "䮯",
+   "羈",
+   "鎷",
+   "馬",
+   "駁",
+   "駛",
+   "駜",
+   "騎"
+  ],
+  "image": "semantics/radical_images/R064.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R065",
+  "radical": "衣",
+  "codepoint": "U+8863",
+  "kind": "character",
+  "gloss": "两臂插入两袖、穿起上装 yì",
+  "role": "表示与衣物、穿着行为相关，常由“两臂插入两袖、穿起上装”的本义引申出衣着义。",
+  "visual_form": "甲骨文像一件有两袖、两襟互掩的上装，中间带有“入”形，像双臂正插入衣袖。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 13,
+  "n_instances": 13,
+  "examples": [
+   "依",
+   "初",
+   "勞",
+   "庇",
+   "衣",
+   "卒",
+   "衰",
+   "袁"
+  ],
+  "image": "semantics/radical_images/R065.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R066",
+  "radical": "小",
+  "codepoint": "U+5C0F",
+  "kind": "character",
+  "gloss": "细微的沙粒",
+  "role": "表示细微、微小，或与细沙、数量不多相关。",
+  "visual_form": "甲骨文中该部件像三颗细小沙粒，常写作中间一点或短竖居中、左右各一点分列两侧。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 13,
+  "n_instances": 13,
+  "examples": [
+   "僕",
+   "小",
+   "少",
+   "尗",
+   "汊",
+   "沙",
+   "沚",
+   "雀"
+  ],
+  "image": "semantics/radical_images/R066.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R067",
+  "radical": "皀",
+  "codepoint": "U+7680",
+  "kind": "character",
+  "gloss": "香喷喷的豆装米饭",
+  "role": "表示盛在豆器中的熟米饭、谷物馨香及开饭进食相关。",
+  "visual_form": "甲骨文字形像豆器中盛满一堆尖锥状白米饭，上部高起、下有器皿轮廓，繁体外侧还加包围状笔形表示热气。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 13,
+  "n_instances": 13,
+  "examples": [
+   "冟",
+   "廄",
+   "既",
+   "櫛",
+   "皀",
+   "㿝",
+   "鄉",
+   "饗"
+  ],
+  "image": "semantics/radical_images/R067.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R068",
+  "radical": "酉",
+  "codepoint": "U+9149",
+  "kind": "character",
+  "gloss": "酿在大缸里的酒",
+  "role": "表示与酒、酒器及以酒祭祀相关的意义。",
+  "visual_form": "甲骨文像一个大缸的轮廓，中间加一横作指事符号，表示缸中有液体酒汁。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 13,
+  "n_instances": 13,
+  "examples": [
+   "奠",
+   "尊",
+   "猶",
+   "祼",
+   "福",
+   "酉",
+   "酌",
+   "配"
+  ],
+  "image": "semantics/radical_images/R068.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R069",
+  "radical": "丙",
+  "codepoint": "U+4E19",
+  "kind": "character",
+  "gloss": "装在石器孔洞里的手柄",
+  "role": "表示插入孔洞之柄，并引申与孔穴、内部空间或入内相关。",
+  "visual_form": "甲骨文字形像一个中空的孔洞形框廓，有的在上方再加一横，像木棍穿过石器孔洞。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 12,
+  "n_instances": 12,
+  "examples": [
+   "㕯",
+   "丙",
+   "內",
+   "内",
+   "商",
+   "巂",
+   "更",
+   "柄"
+  ],
+  "image": "semantics/radical_images/R069.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R070",
+  "radical": "囗",
+  "codepoint": "U+56D7",
+  "kind": "character",
+  "gloss": "注：古籍多以“郭”或“國”代替“囗”。 囗，古作国字。《商子》：“有道之",
+  "role": "表示四周有环护和出入口的围合空间、城邑或圈栏，与包围、圈围之义相关。",
+  "visual_form": "甲骨文中可据其字源理解为近乎封闭的方框形，四边围合，有时留一开口，也可作完全封闭的方圈。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 12,
+  "n_instances": 12,
+  "examples": [
+   "㘝",
+   "占",
+   "囚",
+   "困",
+   "圂",
+   "圅",
+   "函",
+   "圉"
+  ],
+  "image": "semantics/radical_images/R070.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R071",
+  "radical": "自",
+  "codepoint": "U+81EA",
+  "kind": "character",
+  "gloss": "鼻子，脸部中央突出的呼吸器官",
+  "role": "表示鼻子，或与呼吸、嗅闻等鼻部功能相关。",
+  "visual_form": "甲骨文字形像人的鼻子，中间竖出鼻梁，两侧分张如鼻翼，部分字形还强调鼻骨与鼻弯。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 12,
+  "n_instances": 12,
+  "examples": [
+   "㴪",
+   "㓷",
+   "媳",
+   "息",
+   "洎",
+   "濞",
+   "自",
+   "臬"
+  ],
+  "image": "semantics/radical_images/R071.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R072",
+  "radical": "龍",
+  "codepoint": "U+9F8D",
+  "kind": "character",
+  "gloss": "龙形神兽，首戴辛形冠、躯尾向下卷曲",
+  "role": "表示/与龙这一神异长形动物及其引申的威盛、蜿蜒之象相关。",
+  "visual_form": "甲骨文中该部件多作长身曲折、首部较突出的动物形，身躯盘绕并带尾部伸展之态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 12,
+  "examples": [
+   "䶬",
+   "嚨",
+   "瀧",
+   "聾",
+   "隴",
+   "龍",
+   "龏",
+   "龐"
+  ],
+  "image": "semantics/radical_images/R072.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R073",
+  "radical": "舟",
+  "codepoint": "U+821F",
+  "kind": "character",
+  "gloss": "舟车 舟船 舟辑 / 兰舟 轻舟 小舟 一叶扁舟 舟，船也。古者共鼓货狄",
+  "role": "表示舟船、水上交通及行舟渡河等意义。",
+  "visual_form": "甲骨文像一只狭长的木船，字形勾出船身轮廓，并能看出船舷、船头和船尾。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 12,
+  "n_instances": 12,
+  "examples": [
+   "侜",
+   "俞",
+   "受",
+   "媵",
+   "朕",
+   "歬",
+   "洀",
+   "湔"
+  ],
+  "image": "semantics/radical_images/R073.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R074",
+  "radical": "帚",
+  "codepoint": "U+5E1A",
+  "kind": "character",
+  "gloss": "用羽毛绕棍捆扎的古代“鸡毛掸”，本义可由“箒”代替（ / 扫帚  笤帚",
+  "role": "表示羽毛扎成的长柄清扫工具，或与扫除、居室环境的整理相关。",
+  "visual_form": "甲骨文中像一束鸟羽被绳结捆扎在棍端，上部羽饰散开、下部有柄。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 12,
+  "examples": [
+   "侵",
+   "埽",
+   "婦",
+   "寖",
+   "寢",
+   "𡪢",
+   "寑",
+   "帚"
+  ],
+  "image": "semantics/radical_images/R074.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R075",
+  "radical": "匕",
+  "codepoint": "U+5315",
+  "kind": "character",
+  "gloss": "地位低下的妇女",
+  "role": "表示地位低下的妇女，后也与匕匙取食之义相关。",
+  "visual_form": "甲骨文字形像一个曲臂俯伏的人，侧身趴伏，有时省去曲臂而简化成人形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 12,
+  "examples": [
+   "匕",
+   "妣",
+   "叱",
+   "旨",
+   "此",
+   "比",
+   "煮",
+   "牝"
+  ],
+  "image": "semantics/radical_images/R075.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R076",
+  "radical": "𠁥",
+  "codepoint": "U+20065",
+  "kind": "character",
+  "gloss": "弯曲羊角之形，戴于人首之顶（羌、姜所从）",
+  "role": "与牧羊、羌姜族群及其相关事物有关，常表示羊人、牧养或西土族群语义线索。",
+  "visual_form": "甲骨文中该部件多像人形上部加分叉或角状伸出，整体近似带角的人头轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 12,
+  "n_instances": 12,
+  "examples": [
+   "姜",
+   "羌",
+   "茍",
+   "苟",
+   "萈",
+   "膳",
+   "雈",
+   "雚"
+  ],
+  "image": "semantics/radical_images/R076.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R077",
+  "radical": "冊",
+  "codepoint": "U+518A",
+  "kind": "character",
+  "gloss": "注：古籍多以“册”代替“冊”。 大梁人尉缭说秦始皇以并天下之计，始皇从其",
+  "role": "表示用绳编连的竹木简册，与文书、典籍相关。",
+  "visual_form": "甲骨文字形像几片竖直并列的竹片或木片，中间见束绳编连的形状，整体如成束书简。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 12,
+  "n_instances": 11,
+  "examples": [
+   "侖",
+   "典",
+   "冊",
+   "册",
+   "刪",
+   "删",
+   "嗣",
+   "智"
+  ],
+  "image": "semantics/radical_images/R077.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R078",
+  "radical": "彡",
+  "codepoint": "U+5F61",
+  "kind": "character",
+  "gloss": "刻在石、骨上的多道平行纹",
+  "role": "表示与平行刻纹、毛发纹饰等细密线状纹理相关。",
+  "visual_form": "甲骨文中像并列的多道刻纹，常写作三条平行斜纹。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 11,
+  "examples": [
+   "㐱",
+   "侃",
+   "尨",
+   "彡",
+   "肜",
+   "彭",
+   "易",
+   "杉"
+  ],
+  "image": "semantics/radical_images/R078.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R079",
+  "radical": "欠",
+  "codepoint": "U+6B20",
+  "kind": "character",
+  "gloss": "因倦怠而张口深深吸气和叹气",
+  "role": "表示因倦怠而张口深吸、叹气的动作，作为构字部件时常与张口呼吸、吐气等生理行为相关。",
+  "visual_form": "甲骨文中的“欠”像一个跪坐或侧身的人张大口，上部见口形，下部见人形姿态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 11,
+  "examples": [
+   "㳄",
+   "䯉",
+   "吹",
+   "噎",
+   "捪",
+   "既",
+   "欠",
+   "欶"
+  ],
+  "image": "semantics/radical_images/R079.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R080",
+  "radical": "𠂤",
+  "codepoint": "U+200A4",
+  "kind": "character",
+  "gloss": "注：古籍多以“𠂤”代替“”。古籍有时也假借“𠂤”代替“師”。",
+  "role": "表示小块、分割后的一部分，与兵符一类的权信之物相关。",
+  "visual_form": "甲骨文中像圆块物体被分出的一部分，整体呈带弧边的不规则小块状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 11,
+  "examples": [
+   "官",
+   "師",
+   "桘",
+   "次",
+   "歸",
+   "薛",
+   "踰",
+   "追"
+  ],
+  "image": "semantics/radical_images/R080.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R081",
+  "radical": "鬲",
+  "codepoint": "U+9B32",
+  "kind": "character",
+  "gloss": "注一： 古籍多以“鬲 ”代替“䰛” （ 鼎鬲 釜鬲 毁鬲） （鼎）款足者",
+  "role": "表示古代炊具鬲，或与烹煮、器具相关。",
+  "visual_form": "甲骨文字形像一件圆口鼓腹、下有三只中空锥足的三足盛器。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 11,
+  "examples": [
+   "徹",
+   "煮",
+   "獻",
+   "甗",
+   "蒚",
+   "鑄",
+   "鑊",
+   "鬲"
+  ],
+  "image": "semantics/radical_images/R081.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R082",
+  "radical": "豆",
+  "codepoint": "U+8C46",
+  "kind": "character",
+  "gloss": "盛放食物的圆腹高脚器皿",
+  "role": "表示盛放食物的圆腹高脚器皿，与饮食、献祭等所用食器相关。",
+  "visual_form": "甲骨文像一件高脚盛器，外有器身与底座，中部一横指器内食物，上部一横指盖子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 11,
+  "n_instances": 10,
+  "examples": [
+   "嘉",
+   "噎",
+   "樹",
+   "登",
+   "𤼷",
+   "豆",
+   "豐",
+   "豊"
+  ],
+  "image": "semantics/radical_images/R082.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R083",
+  "radical": "㚔",
+  "codepoint": "U+3694",
+  "kind": "character",
+  "gloss": "注：古籍多以“幸”代替“㚔”、“羍”、“𦍒”、“𡴘”。 㚔，所以惊人也。",
+  "role": "表示以颈枷、脚镣将重罪犯或死囚脚颈连锁、加以拘禁防逃的刑具与刑罚行为。",
+  "visual_form": "甲骨文中该部件像上有颈枷、下有左右分张的脚镣并彼此连缀的形状，整体呈重刑锁具束缚人身之貌。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 10,
+  "n_instances": 10,
+  "examples": [
+   "㚔",
+   "㝪",
+   "䠟",
+   "圉",
+   "執",
+   "縶",
+   "摯",
+   "擇"
+  ],
+  "image": "semantics/radical_images/R083.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R084",
+  "radical": "京",
+  "codepoint": "U+4EAC",
+  "kind": "character",
+  "gloss": "筑在城关的瞭望预警高台",
+  "role": "表示高台城楼、都邑城墙及其瞭望守卫等与高耸城台相关的意义。",
+  "visual_form": "甲骨文中像城墙上立着尖顶塔楼、下部带门拱“冂”的城楼高台之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 10,
+  "examples": [
+   "京",
+   "亳",
+   "倞",
+   "就",
+   "膏",
+   "蒿",
+   "郭",
+   "高"
+  ],
+  "image": "semantics/radical_images/R084.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R085",
+  "radical": "且",
+  "codepoint": "U+4E14",
+  "kind": "character",
+  "gloss": "祭祖杀牲，平分肉食 zǔ",
+  "role": "表示祭祖杀牲、将肉食均等切分以祭祖敬神相关的意义。",
+  "visual_form": "甲骨文字形像一块肉的轮廓上加一横指事，部分写法在中间再加短横或等分记号以强调平分。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 10,
+  "n_instances": 10,
+  "examples": [
+   "刞",
+   "宜",
+   "宐",
+   "斀",
+   "祖",
+   "且",
+   "苴",
+   "虘"
+  ],
+  "image": "semantics/radical_images/R085.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R086",
+  "radical": "力",
+  "codepoint": "U+529B",
+  "kind": "character",
+  "gloss": "富于能量的手臂",
+  "role": "表示力量、强劲的手臂，或与用力、强弱相关。",
+  "visual_form": "甲骨文像一只向下伸展的手臂，前端可见手指形迹，整体近于右手“又”的变形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 10,
+  "examples": [
+   "力",
+   "劦",
+   "協",
+   "嘉",
+   "幼",
+   "男"
+  ],
+  "image": "semantics/radical_images/R086.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R087",
+  "radical": "卣",
+  "codepoint": "U+5363",
+  "kind": "character",
+  "gloss": "凤卣 卣，器也。——《尔雅 • 释器》 用赍尔秬鬯一卣。——《书 • 文",
+  "role": "表示盛酒器或祭祀香酒器皿，与舀酒、酒液相关。",
+  "visual_form": "甲骨文像一只有提把的盛器或打酒器，器中常加一点或短横作指事，表示其中的酒液。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 10,
+  "examples": [
+   "卣",
+   "𠧪",
+   "𠧴",
+   "栗",
+   "㮚",
+   "瘥"
+  ],
+  "image": "semantics/radical_images/R087.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R088",
+  "radical": "歺",
+  "codepoint": "U+6B7A",
+  "kind": "character",
+  "gloss": "注：“歺”与“歹”同源，后分化。 歺，列骨之殘也。从半冎。——《说文解字",
+  "role": "表示被切割成零碎小块的兽骨兽肉，也与析骨剔肉、死亡相关义类有关。",
+  "visual_form": "甲骨文中形体像骨块与肉块组合的省体，笔画较简，呈分离碎块状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 9,
+  "examples": [
+   "㕢",
+   "歺",
+   "死",
+   "歿",
+   "殁",
+   "殊",
+   "皆",
+   "葬"
+  ],
+  "image": "semantics/radical_images/R088.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R089",
+  "radical": "其",
+  "codepoint": "U+5176",
+  "kind": "character",
+  "gloss": "竹篾编成的开口簸箕",
+  "role": "表示竹篾编成的开口簸箕，与竹制盛具、簸扬谷物相关。",
+  "visual_form": "甲骨文中像一只左右伸出提手、中部呈交错编织纹的开口盛具。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 9,
+  "examples": [
+   "㠱",
+   "僕",
+   "其",
+   "箕",
+   "基",
+   "棄",
+   "棋",
+   "棊"
+  ],
+  "image": "semantics/radical_images/R089.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R090",
+  "radical": "卜",
+  "codepoint": "U+535C",
+  "kind": "character",
+  "gloss": "巫师降神的“神杖” bǔ",
+  "role": "表示与占卜、卜问及巫师降神活动相关。",
+  "visual_form": "甲骨文中像一根树杈状的神杖，主干挺直并旁出短枝。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 9,
+  "examples": [
+   "乍",
+   "作",
+   "卜",
+   "占",
+   "畏",
+   "禍",
+   "逴",
+   "𠧙"
+  ],
+  "image": "semantics/radical_images/R090.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R091",
+  "radical": "單",
+  "codepoint": "U+55AE",
+  "kind": "character",
+  "gloss": "田猎兵器，丫叉两端缚环、下接网格与长柄（单之初文）",
+  "role": "与网罗、围捕或成组陈列之义相关，常表示聚拢、捕捉或被整齐组织的事物",
+  "visual_form": "甲骨文中该部件字形较繁，常见外围展开如网架或框廓，内部配列多个短笔或小点，呈对称而密集的组合形态",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 9,
+  "examples": [
+   "僤",
+   "單",
+   "撣",
+   "燀",
+   "獸",
+   "狩",
+   "祁",
+   "祈"
+  ],
+  "image": "semantics/radical_images/R091.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R092",
+  "radical": "壴",
+  "codepoint": "U+58F4",
+  "kind": "character",
+  "gloss": "注：“壴”只见于古文，不再在现代汉语中流通，本义由“鼓”代替。 壴，陈乐",
+  "role": "表示鼓、鼓乐及击鼓发声，与庆祝、歌舞和拟声意义相关。",
+  "visual_form": "甲骨文字形像立起的鼓，下部似豆形鼓座，上部为鼓身，有些写法还在两侧加手作击鼓状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 9,
+  "examples": [
+   "喜",
+   "壴",
+   "嬉",
+   "彭",
+   "澎",
+   "熹",
+   "艱",
+   "鼓"
+  ],
+  "image": "semantics/radical_images/R092.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R093",
+  "radical": "必",
+  "codepoint": "U+5FC5",
+  "kind": "character",
+  "gloss": "多层柔韧竹片构成的器械手柄",
+  "role": "表示与多层竹片缠束而成的柔韧器械手柄相关，常引申到缠束、护层与兵械柄部之义",
+  "visual_form": "甲骨金文字形可看作戈柄中轴两侧加上竖向指事短画，像手柄外侧包裹护层的样子",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 9,
+  "examples": [
+   "宓",
+   "弟",
+   "必",
+   "柲",
+   "毖",
+   "飶",
+   "駜",
+   "𠨘"
+  ],
+  "image": "semantics/radical_images/R093.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R094",
+  "radical": "鼎",
+  "codepoint": "U+9F0E",
+  "kind": "character",
+  "gloss": "王室祭祀时的三足青铜礼器",
+  "role": "表示与王室祭祀、烹煮或宴享所用青铜鼎器相关。",
+  "visual_form": "甲骨文中像一个有腹的容器，下有三足，并带提耳，有时器腹中加一横表示其中所盛之物。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 9,
+  "n_instances": 8,
+  "examples": [
+   "䵼",
+   "具",
+   "則",
+   "員",
+   "敗",
+   "甗",
+   "眞",
+   "肆"
+  ],
+  "image": "semantics/radical_images/R094.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R095",
+  "radical": "山",
+  "codepoint": "U+5C71",
+  "kind": "character",
+  "gloss": "起伏叠嶂的峰岭",
+  "role": "表示群峰、山岭，与山岳、峰岭地貌相关。",
+  "visual_form": "甲骨文像地平线上三座起伏相连的峰头线描，中间峰岭较突出，两侧峰头并列。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "㞤",
+   "呈",
+   "山",
+   "岫",
+   "岳",
+   "嶽",
+   "島",
+   "璞"
+  ],
+  "image": "semantics/radical_images/R095.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R096",
+  "radical": "己",
+  "codepoint": "U+5DF1",
+  "kind": "character",
+  "gloss": "结绳记数记事，标明所属者",
+  "role": "表示结绳打结、记数记事或标明归属，与绳索系绕和捆缚行为相关。",
+  "visual_form": "甲骨文中的「己」像一根绳子盘曲系绕、转折成圈的样子，线条呈弯曲缠结之态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "㠱",
+   "夷",
+   "妃",
+   "己",
+   "弗",
+   "弟",
+   "杞",
+   "跽"
+  ],
+  "image": "semantics/radical_images/R096.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R097",
+  "radical": "㫃",
+  "codepoint": "U+3AC3",
+  "kind": "character",
+  "gloss": "注：古籍多以“旗”代替“㫃”和“旂”。",
+  "role": "表示旗帜上的飘带或旗帜本身，并与军队行进、巡行等依旗而动的行为相关。",
+  "visual_form": "甲骨文中它像一根树杆上垂出并飞舞的飘带，中间常作简写的“木”或一竖，旁边带单游或双游的弯曲带状笔形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "㫃",
+   "奔",
+   "斿",
+   "旅",
+   "旋",
+   "族",
+   "旐",
+   "游"
+  ],
+  "image": "semantics/radical_images/R097.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R098",
+  "radical": "米",
+  "codepoint": "U+7C73",
+  "kind": "character",
+  "gloss": "粟子",
+  "role": "表示粟子、米粒，与谷物籽实相关。",
+  "visual_form": "甲骨文中像一根穗梗居中，上下左右散列多颗小点或短画，表现穗梗四周结满粟子的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "䊤",
+   "宩",
+   "宷",
+   "煮",
+   "稻",
+   "米",
+   "粯",
+   "頪"
+  ],
+  "image": "semantics/radical_images/R098.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R099",
+  "radical": "井",
+  "codepoint": "U+4E95",
+  "kind": "character",
+  "gloss": "设有方形护栏、提取地下水的深水坑",
+  "role": "表示与井坑、取水设施或矿井坑穴相关的意义，体现有方形护栏的深坑这一构形来源。",
+  "visual_form": "甲骨文像两横两纵交叉围成的方形框架，整体呈井栏式格状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "丹",
+   "井",
+   "妌",
+   "昷",
+   "殟",
+   "𥁕",
+   "汫",
+   "阱"
+  ],
+  "image": "semantics/radical_images/R099.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R100",
+  "radical": "亯",
+  "codepoint": "U+4EAF",
+  "kind": "character",
+  "gloss": "注：古籍多以“享”代替“亯”。 亯，献也。……，篆文亯。——《说文解字",
+  "role": "表示都城中建在高台上的祖庙祭台，以及在其中向祖先神灵敬献祭品的行为，与宗庙祭祀、高台建筑相关。",
+  "visual_form": "甲骨文字形像高台或祭台上立着尖顶亭子，也可写成多层亭楼或柱状高台的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "亯",
+   "城",
+   "孰",
+   "𦏧",
+   "就",
+   "敦",
+   "𬙸",
+   "𦎫"
+  ],
+  "image": "semantics/radical_images/R100.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R101",
+  "radical": "魚",
+  "codepoint": "U+9B5A",
+  "kind": "character",
+  "gloss": "鱼的侧视形，头尾鳍鳞俱全",
+  "role": "表示/与鱼类、水产及捕鱼活动相关，作为构字部件时常提示字义与鱼或渔猎水产有关。",
+  "visual_form": "甲骨文中该部件多作鱼的侧身形，常见头、身、尾分明，鱼身略长并点示鳍刺或尾叉。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 8,
+  "examples": [
+   "冓",
+   "渔",
+   "漁",
+   "魚",
+   "魯",
+   "鮏",
+   "鯀"
+  ],
+  "image": "semantics/radical_images/R101.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R102",
+  "radical": "凡",
+  "codepoint": "U+51E1",
+  "kind": "character",
+  "gloss": "多人使用的“井”形夯地桩",
+  "role": "表示与四柄夯地桩这类手持器具及多人协同用力相关。",
+  "visual_form": "甲骨文中像一块方形重物居中、四周连出四根手柄，整体呈四向伸展的夯具形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "凡",
+   "南",
+   "同",
+   "服",
+   "槃",
+   "前",
+   "汎",
+   "般"
+  ],
+  "image": "semantics/radical_images/R102.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R103",
+  "radical": "匚",
+  "codepoint": "U+531A",
+  "kind": "character",
+  "gloss": "竹制方筐盛器，容量为一斗",
+  "role": "表示竹制方筐一类的盛器，或与盛装、遮蔽、藏匿等依托筐器发生的动作相关",
+  "visual_form": "甲骨文中像用竹子揉曲成的方筐外形，整体呈开口的框状，简体写法把空心竹材简化为单线",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "匚",
+   "匡",
+   "匬",
+   "医",
+   "匿",
+   "區",
+   "埽",
+   "寖"
+  ],
+  "image": "semantics/radical_images/R103.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R104",
+  "radical": "首",
+  "codepoint": "U+9996",
+  "kind": "character",
+  "gloss": "人和动物的头部",
+  "role": "表示头部；与人或动物的头、洗头洗脸等意义相关",
+  "visual_form": "甲骨文字形像一个有发、有眼、有嘴的头部形象，部分字形还画出耳或以竖发突显头顶毛发",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 8,
+  "n_instances": 8,
+  "examples": [
+   "夒",
+   "奡",
+   "暊",
+   "沬",
+   "縣",
+   "頁",
+   "頪",
+   "首"
+  ],
+  "image": "semantics/radical_images/R104.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R105",
+  "radical": "鹿",
+  "codepoint": "U+9E7F",
+  "kind": "character",
+  "gloss": "鹿角 鹿茸 鹿寨 鹿死谁手 / 指鹿为马 鹿，山兽也。——《说文》 呦呦",
+  "role": "表示鹿及鹿类野兽，或与山林野生动物、猎捕环境相关。",
+  "visual_form": "甲骨文字形像一只大眼、头顶一对枝角、短尾四足的动物，上部突出鹿角，下部伸出四蹄。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "漉",
+   "陷",
+   "麐",
+   "麓",
+   "麤",
+   "𢿱",
+   "𪋧"
+  ],
+  "image": "semantics/radical_images/R105.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R106",
+  "radical": "㐭",
+  "codepoint": "U+342D",
+  "kind": "character",
+  "gloss": "注：古籍多以“稟”、“廩”代替“㐭”。 㐭，谷所振入。——《说文 • 㐭",
+  "role": "表示储放谷物、农具的简陋茅屋或粮仓，与收贮谷物相关",
+  "visual_form": "甲骨文中像上部一个尖顶盖子或入形屋盖、下部两个土墩并围出中间空间的屋形",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "㐭",
+   "啚",
+   "鄙",
+   "嗇",
+   "檀",
+   "牆",
+   "蟺"
+  ],
+  "image": "semantics/radical_images/R106.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R107",
+  "radical": "由",
+  "codepoint": "U+7531",
+  "kind": "character",
+  "gloss": "通过小孔将油滴入器皿",
+  "role": "表示液滴经器皿小孔滴入之意，与孔穴、注入或穿通相关。",
+  "visual_form": "甲骨文字形像一个封闭器皿的外框中见小孔或竖画，并有一点像液滴自上穿孔滴入。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "㣙",
+   "冑",
+   "妯",
+   "岫",
+   "柚",
+   "油",
+   "由"
+  ],
+  "image": "semantics/radical_images/R107.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R108",
+  "radical": "束",
+  "codepoint": "U+675F",
+  "kind": "character",
+  "gloss": "用绳带包扎行囊",
+  "role": "表示与捆扎、系束行囊相关。",
+  "visual_form": "甲骨文形体像一根木棍上捆着包囊，中间可见系扎的绳结，有时包囊写成口形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "㯱",
+   "娕",
+   "束",
+   "欶",
+   "誅",
+   "速",
+   "𩱫"
+  ],
+  "image": "semantics/radical_images/R108.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R109",
+  "radical": "申",
+  "codepoint": "U+7533",
+  "kind": "character",
+  "gloss": "雨天的闪电",
+  "role": "表示与雨天闪电、雷电神力相关。",
+  "visual_form": "甲骨文像一道向不同方向伸展开裂的闪电，中间竖势明显，旁出分叉。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "㵢",
+   "櫑",
+   "濤",
+   "申",
+   "疇",
+   "雷",
+   "靁"
+  ],
+  "image": "semantics/radical_images/R109.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R110",
+  "radical": "乃",
+  "codepoint": "U+4E43",
+  "kind": "character",
+  "gloss": "女性乳房",
+  "role": "表示与乳房、哺乳相关。",
+  "visual_form": "甲骨文像女性胸部侧视的突起乳峰，繁体作双乳并列之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "㹞",
+   "乃",
+   "扔",
+   "眢",
+   "艿",
+   "薛",
+   "訶"
+  ],
+  "image": "semantics/radical_images/R110.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R111",
+  "radical": "中",
+  "codepoint": "U+4E2D",
+  "kind": "character",
+  "gloss": "四方与他国毗邻、地处诸国之间的国家 zhōng",
+  "role": "表示居于诸国之间、处在中央或中间的事物，与中心、居间调解相关。",
+  "visual_form": "外形近方框或城郭，中间一竖贯穿上下，字势直立而突出居中的位置。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "中",
+   "仲",
+   "古",
+   "固",
+   "𰉏",
+   "沖",
+   "𦬕"
+  ],
+  "image": "semantics/radical_images/R111.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R112",
+  "radical": "丰",
+  "codepoint": "U+4E30",
+  "kind": "character",
+  "gloss": "植物长势茂盛的、茂密的",
+  "role": "表示草木长势旺盛、枝叶茂密，或与封地边界标志性植被相关。",
+  "visual_form": "甲骨文形体像一株枝叶上达、顶部繁茂的树木，下部连着土埂一类的基础形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 7,
+  "examples": [
+   "丰",
+   "夆",
+   "妦",
+   "封",
+   "豐",
+   "邦"
+  ],
+  "image": "semantics/radical_images/R112.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R113",
+  "radical": "乙",
+  "codepoint": "U+4E59",
+  "kind": "character",
+  "gloss": "用来捆绑东西的绳子",
+  "role": "表示与绳索、捆绑相关，源于用来捆绑东西的绳子，也与“己（纪）”同源相通。",
+  "visual_form": "甲骨文中的“乙”字形像一根弯曲回转的绳子，整体呈屈曲缠绕之态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "乙",
+   "刃",
+   "因",
+   "娘",
+   "良",
+   "髭",
+   "頿"
+  ],
+  "image": "semantics/radical_images/R113.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R114",
+  "radical": "于",
+  "codepoint": "U+4E8E",
+  "kind": "character",
+  "gloss": "吹奏乐音婉转起伏的竽管",
+  "role": "表示吹奏竽类管乐器及其婉转起伏的乐音相关。",
+  "visual_form": "甲骨文字形像撮口吹奏一件带吹嘴、呈L形或多折曲线、并可手持有柄的管乐器。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "于",
+   "亏",
+   "夸",
+   "盂",
+   "竽",
+   "雩",
+   "𩁹"
+  ],
+  "image": "semantics/radical_images/R114.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R115",
+  "radical": "勹",
+  "codepoint": "U+52F9",
+  "kind": "character",
+  "gloss": "注：古籍多以“抱”代替“勹”。 勹，裹也。——《说文 • 勹部》 勹，包",
+  "role": "表示抱持、包裹之义，与手臂弯曲搂抱物体的动作相关。",
+  "visual_form": "甲骨文中像一只弯曲的手臂，线条作回曲环抱之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "勹",
+   "勺",
+   "勽",
+   "苞",
+   "飽",
+   "鳧",
+   "鳬"
+  ],
+  "image": "semantics/radical_images/R115.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R116",
+  "radical": "庚",
+  "codepoint": "U+5E9A",
+  "kind": "character",
+  "gloss": "累积并封存财宝，传之家族后代",
+  "role": "表示累积、储藏并封存财物或物资，传之后代；与长期积贮、备用之需相关。",
+  "visual_form": "甲骨文形体像以绳索和绳结捆束贮宝之器，常见一器形外框中配绳结或系束状笔画。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "唐",
+   "庚",
+   "康",
+   "穅",
+   "庸",
+   "續",
+   "賡"
+  ],
+  "image": "semantics/radical_images/R116.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R117",
+  "radical": "臣",
+  "codepoint": "U+81E3",
+  "kind": "character",
+  "gloss": "俯首下视，屈服听命",
+  "role": "表示俯首下视、屈服听命，也与臣属事君相关。",
+  "visual_form": "甲骨文中像一只向下看的眼睛，外形狭长，内有眼珠状的点或短画，整体带有俯视之态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "嚚",
+   "姫",
+   "宦",
+   "栕",
+   "臣",
+   "臤",
+   "臧"
+  ],
+  "image": "semantics/radical_images/R117.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R118",
+  "radical": "才",
+  "codepoint": "U+624D",
+  "kind": "character",
+  "gloss": "立柱架梁，开始建屋",
+  "role": "表示立柱架梁、开始建屋，与房屋营建和居处家园相关。",
+  "visual_form": "甲骨文中像一根竖立的房柱上架着横木，整体近似竖干上伸短横或树杈的形状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "在",
+   "才",
+   "栽",
+   "烖",
+   "𢦏",
+   "𢦔",
+   "𢦒"
+  ],
+  "image": "semantics/radical_images/R118.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R119",
+  "radical": "夕",
+  "codepoint": "U+5915",
+  "kind": "character",
+  "gloss": "日落已尽、月亮初显的初夜，即黄昏与黑夜之间的过渡时段",
+  "role": "表示日落后月亮初显的黄昏初夜时段。",
+  "visual_form": "甲骨文字形像残缺的圆月，整体作半圆形天体之状，以弧形轮廓示其月体。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 7,
+  "examples": [
+   "夗",
+   "夙",
+   "𡖊",
+   "姼",
+   "宛",
+   "隴"
+  ],
+  "image": "semantics/radical_images/R119.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R120",
+  "radical": "爻",
+  "codepoint": "U+723B",
+  "kind": "character",
+  "gloss": "用阴阳的组合变化进行推测、计算",
+  "role": "表示用算筹交错组合来推测、计算，与阴阳变化、卜筮推算相关。",
+  "visual_form": "甲骨文字形像两两算筹斜向相交，呈多个交叉的“X”形组合。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 7,
+  "examples": [
+   "奭",
+   "學",
+   "斆",
+   "教",
+   "爻",
+   "駁"
+  ],
+  "image": "semantics/radical_images/R120.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R121",
+  "radical": "戉",
+  "codepoint": "U+6209",
+  "kind": "character",
+  "gloss": "注：古籍多以“钺”代替“戉”（斧戉） 戉，黄戉，以黄金饰斧也。又作钺。—",
+  "role": "表示与斧钺、大斧等兵器相关。",
+  "visual_form": "甲骨文中的“戉”像大斧与戈组合的长柄兵器，字形可见斧刃与长柄相配的轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "宬",
+   "戉",
+   "戚",
+   "歲",
+   "嵗",
+   "烕",
+   "盛"
+  ],
+  "image": "semantics/radical_images/R121.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R122",
+  "radical": "鳥",
+  "codepoint": "U+9CE5",
+  "kind": "character",
+  "gloss": "鸟的侧视形，喙、目、翼、足完备",
+  "role": "表示鸟类或与鸟禽相关的事物、行为。",
+  "visual_form": "甲骨文中的“鳥”多像侧立的鸟形，有头、喙、圆目、身躯、翅尾和足，尾羽常较突出。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "島",
+   "濯",
+   "鳥",
+   "鳴",
+   "䲨",
+   "雞",
+   "𪀝"
+  ],
+  "image": "semantics/radical_images/R122.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R123",
+  "radical": "川",
+  "codepoint": "U+5DDD",
+  "kind": "character",
+  "gloss": "河流",
+  "role": "表示河流、流水、水道或与川谷间溪涧汇流相关。",
+  "visual_form": "甲骨文字形像弯弯曲曲的河道中流动的水，常见为三点构成的弯曲虚线，后又简化为三道弯曲线。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "州",
+   "巡",
+   "昔",
+   "淵",
+   "災",
+   "𡿧",
+   "臨"
+  ],
+  "image": "semantics/radical_images/R123.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R124",
+  "radical": "行",
+  "codepoint": "U+884C",
+  "kind": "character",
+  "gloss": "纵横畅通的十字路口 háng",
+  "role": "表示道路通行，或与行走、路口相关。",
+  "visual_form": "甲骨文字形像四通八达的十字路口，左右分列如两条路形，中间有横向笔画贯通。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "徉",
+   "行",
+   "街",
+   "衛",
+   "辵",
+   "防",
+   "𧗿"
+  ],
+  "image": "semantics/radical_images/R124.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R125",
+  "radical": "虍",
+  "codepoint": "U+864D",
+  "kind": "character",
+  "gloss": "注：“虍”在汉语中鲜见单独使用，多作为边旁使用，借代老虎。",
+  "role": "表示与老虎、虎口或猛兽相关。",
+  "visual_form": "甲骨文像一张张开的虎口，大口中布满利齿，有的字形省去齿形而突出大口轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "皆",
+   "盧",
+   "虍",
+   "虘",
+   "鬳",
+   "𠭯",
+   "𣻐"
+  ],
+  "image": "semantics/radical_images/R125.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R126",
+  "radical": "龜",
+  "codepoint": "U+9F9C",
+  "kind": "character",
+  "gloss": "龟的俯视形，圆首、背甲、四足外伸",
+  "role": "表示龟及与龟类、甲壳隆起外形相似的动物相关的意义。",
+  "visual_form": "甲骨文中该部件多像一只龟的整体侧形或俯形，中间是圆隆的龟甲，前后伸出头尾，左右分出足爪。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 7,
+  "n_instances": 7,
+  "examples": [
+   "鬮",
+   "鳖",
+   "龜",
+   "龝",
+   "秋",
+   "𬟏",
+   "𪷾"
+  ],
+  "image": "semantics/radical_images/R126.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R127",
+  "radical": "竹",
+  "codepoint": "U+7AF9",
+  "kind": "character",
+  "gloss": "竹板 竹钉 竹块 竹编 竹简 竹篙 竹管 竹罐 竹筒 竹筏 竹排 竹林",
+  "role": "表示竹子及竹制器物、竹类植物相关。",
+  "visual_form": "甲骨文字形像两根细枝上垂下六片叶子，叶片朝下并成簇分布。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "㚩",
+   "姌",
+   "律",
+   "竹",
+   "笹",
+   "茨"
+  ],
+  "image": "semantics/radical_images/R127.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R128",
+  "radical": "豸",
+  "codepoint": "U+8C78",
+  "kind": "character",
+  "gloss": "长脊猛兽",
+  "role": "表示长脊猛兽，或与猛兽、凶暴之物相关。",
+  "visual_form": "甲骨文像一只张着大口、四足长尾的野兽，身形细长，突出长脊与尾部。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 6,
+  "examples": [
+   "㣇",
+   "㣈",
+   "豸",
+   "貔",
+   "𢑩"
+  ],
+  "image": "semantics/radical_images/R128.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R129",
+  "radical": "不",
+  "codepoint": "U+4E0D",
+  "kind": "character",
+  "gloss": "树杈上未经缔结构筑的原始巢居",
+  "role": "表示未经缔结构造而直接利用树杈形成的原始巢居，与依树杈而居的栖居空间相关",
+  "visual_form": "甲骨文字形中间一竖如树干，上部有横画并伸出斜杈，像树杈顶部的简陋巢居框架，且省去了表示系扎的构件",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "不",
+   "伓",
+   "怀",
+   "抔",
+   "炋",
+   "耑"
+  ],
+  "image": "semantics/radical_images/R129.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R130",
+  "radical": "來",
+  "codepoint": "U+4F86",
+  "kind": "character",
+  "gloss": "麦株之形，穗叶下垂、下有根须，本义为麦，借为来往之来",
+  "role": "表示/与麦类作物、收获携来之义相关，作为构字部件时常提示字义与来至、禾麦或农事处理有关。",
+  "visual_form": "甲骨文中该部件多像一株挺立的植物，中有直干，上部与两侧伸出枝叶或穗芒，下部略见根脚，整体呈对称展开之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "來",
+   "嗇",
+   "婡",
+   "徠",
+   "釐",
+   "麥"
+  ],
+  "image": "semantics/radical_images/R130.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R131",
+  "radical": "同",
+  "codepoint": "U+540C",
+  "kind": "character",
+  "gloss": "众人在兴桩夯地时齐声喊号子",
+  "role": "表示众人齐声喊号子、统一用力节奏，以及由此引申的会合一致之义。",
+  "visual_form": "甲骨文中像上部一件带多根短柄的夯具“凡”，并配一个方口形，呈现“夯具＋口”的组合轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "侗",
+   "姛",
+   "桐",
+   "瓒",
+   "瓚",
+   "興"
+  ],
+  "image": "semantics/radical_images/R131.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R132",
+  "radical": "旬",
+  "codepoint": "U+65EC",
+  "kind": "character",
+  "gloss": "将每月三等分的计日单位，十天为一旬",
+  "role": "表示计日分段，与十日为一旬、月份上中下旬的时间单位相关。",
+  "visual_form": "甲骨文中该部件可看作外有弯曲包围形、内含一‘日’形，像以曲笔包住日框。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "侚",
+   "勻",
+   "咰",
+   "旬",
+   "眴",
+   "𠣬"
+  ],
+  "image": "semantics/radical_images/R132.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R133",
+  "radical": "午",
+  "codepoint": "U+5348",
+  "kind": "character",
+  "gloss": "有横结的舂米棒",
+  "role": "表示与有横结的舂米棒、杵击舂捣相关。",
+  "visual_form": "甲骨文中像一根竖直杵棒，上有两个横结，部分写法将横结写成实心圆点以区别于“糸”。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "午",
+   "嫀",
+   "御",
+   "禦",
+   "樁",
+   "秦"
+  ],
+  "image": "semantics/radical_images/R133.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R134",
+  "radical": "王",
+  "codepoint": "U+738B",
+  "kind": "character",
+  "gloss": "所向无敌的统帅，最高统治者 wáng",
+  "role": "表示最高统治者，或引申为归往、奔赴、所向目标。",
+  "visual_form": "甲骨文字形像一把带长柄的宽刃巨斧，繁体常在斧形基础上再加一横作指事。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "鄙",
+   "往",
+   "汪",
+   "狂",
+   "王",
+   "鎷"
+  ],
+  "image": "semantics/radical_images/R134.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R135",
+  "radical": "甾",
+  "codepoint": "U+753E",
+  "kind": "character",
+  "gloss": "注：“甾”成为单纯字件后，加“水”另造“淄”代替 。 甾，东楚名缶曰甾。",
+  "role": "表示酒篓、篓器一类的容器，或与盛装、过滤酒糟相关。",
+  "visual_form": "甲骨文像一只竖立的篓器，下部近方形像篓腹，上部伸出几道竖画，像篓口与编束。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "巢",
+   "戴",
+   "漅",
+   "甾",
+   "𠷓",
+   "𧇄"
+  ],
+  "image": "semantics/radical_images/R135.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R136",
+  "radical": "立",
+  "codepoint": "U+7ACB",
+  "kind": "character",
+  "gloss": "站在地上",
+  "role": "表示站立、居住之义，与人站在地上这一动作状态相关。",
+  "visual_form": "甲骨文字形像一个人形站立在一条地面横线之上，下加一横作指事符号。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 6,
+  "examples": [
+   "替",
+   "𤾕",
+   "翌",
+   "翊"
+  ],
+  "image": "semantics/radical_images/R136.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R137",
+  "radical": "翼",
+  "codepoint": "U+7FFC",
+  "kind": "character",
+  "gloss": "背系翅膀，助跑试飞",
+  "role": "表示背系人工翅膀、助跑试飞，或与羽翼飞行装具相关。",
+  "visual_form": "甲骨文中像两侧展开的翼羽之形，突出成对张开的翅状轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 6,
+  "n_instances": 6,
+  "examples": [
+   "羽",
+   "翌",
+   "翊",
+   "昱",
+   "翣",
+   "𩙺"
+  ],
+  "image": "semantics/radical_images/R137.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R138",
+  "radical": "㐁",
+  "codepoint": "U+3401",
+  "kind": "character",
+  "gloss": "席榻之形，长方框内饰人字形编织纹（坐、宿所从）",
+  "role": "表示席榻、床炕等供人坐卧的铺设物，与就坐、歇宿相关。",
+  "visual_form": "甲骨文中该部件多作扁平展开之形，以上下横画为主，中下部常见短竖或分叉笔，像一张铺开的席榻。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "㐁",
+   "坐",
+   "𡊎",
+   "宿",
+   "尋"
+  ],
+  "image": "semantics/radical_images/R138.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R139",
+  "radical": "朿",
+  "codepoint": "U+673F",
+  "kind": "character",
+  "gloss": "注： “朿”作为姓氏时读作 là 。 朿，木芒也。象形。读若刺。——《说",
+  "role": "表示荆刺、棘刺之义，与树木或灌丛生长的尖刺相关。",
+  "visual_form": "甲骨文字形像一株树木上长满尖刺，常见中部似树干、两侧或周缘伸出芒刺。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 5,
+  "examples": [
+   "㢀",
+   "朿",
+   "棘",
+   "責"
+  ],
+  "image": "semantics/radical_images/R139.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R140",
+  "radical": "兔",
+  "codepoint": "U+5154",
+  "kind": "character",
+  "gloss": "兔唇 兔子 兔年 兔脱 兔崽子 兔死狗烹 兔死狐悲 兔子不吃窝边草 /",
+  "role": "表示兔子这种温驯的食草类哺乳动物，与兔类动物及其特征相关。",
+  "visual_form": "甲骨文中像一只张着嘴、长耳短尾而后部见尾形的小动物。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "㲋",
+   "兔",
+   "霾",
+   "鼠",
+   "𣬕"
+  ],
+  "image": "semantics/radical_images/R140.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R141",
+  "radical": "允",
+  "codepoint": "U+5141",
+  "kind": "character",
+  "gloss": "婴儿撮口吮吸母乳",
+  "role": "表示婴儿吮乳，与吮吸、哺育相关",
+  "visual_form": "甲骨文字形上部作小口形或口形变体，下部作人形，像婴儿在母亲怀里撮口吸乳",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "㽙",
+   "畯",
+   "允",
+   "夌",
+   "朘"
+  ],
+  "image": "semantics/radical_images/R141.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R142",
+  "radical": "高",
+  "codepoint": "U+9AD8",
+  "kind": "character",
+  "gloss": "城墙上瞭望预警的多层楼台",
+  "role": "表示与城门城墙上的瞭望楼台、高耸观察之所相关。",
+  "visual_form": "甲骨文字形像环形城墙上建起多层塔楼，下部一“口”似城门门拱，上部层层上收如高台楼观。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "䮯",
+   "槀",
+   "豪",
+   "𩫚",
+   "陴"
+  ],
+  "image": "semantics/radical_images/R142.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R143",
+  "radical": "五",
+  "codepoint": "U+4E94",
+  "kind": "character",
+  "gloss": "五霸 五帝 五保 五官 五采 五彩 五色 五声 五常 五经 五代 五国",
+  "role": "表示天地之间阴阳交会、万物交汇，也与五行等构成万物的要素相关。",
+  "visual_form": "甲骨文中多写作一个明显的叉形交画，部分字形又在上下两横之间加写此交叉，像天地之间相交会合。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 5,
+  "examples": [
+   "五",
+   "吾",
+   "𥇛",
+   "寤"
+  ],
+  "image": "semantics/radical_images/R143.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R144",
+  "radical": "冉",
+  "codepoint": "U+5189",
+  "kind": "character",
+  "gloss": "老人脸颊两边长满络腮胡子的样子",
+  "role": "表示络腮胡子或两颊垂须，与老人面颊两侧的须发形貌相关。",
+  "visual_form": "甲骨文字形像脸颊左右两边各有一束下垂的须发，左右对称，边缘写成似“毛”的垂挂状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "偁",
+   "冉",
+   "冄",
+   "再",
+   "爯"
+  ],
+  "image": "semantics/radical_images/R144.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R145",
+  "radical": "叀",
+  "codepoint": "U+53C0",
+  "kind": "character",
+  "gloss": "叀即古专字。《寸部》：“专，一曰纺专。”纺专所以收丝。——清 • 徐灏《",
+  "role": "表示与转动纺轮、缠绕丝线相关。",
+  "visual_form": "甲骨文中像一个绕满丝线的纺轮，中间见轮轴，一端有线结，另一端伸出转柄。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "傳",
+   "助",
+   "叀",
+   "專",
+   "轡"
+  ],
+  "image": "semantics/radical_images/R145.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R146",
+  "radical": "冃",
+  "codepoint": "U+5183",
+  "kind": "character",
+  "gloss": "注：古籍多以“冒”或“帽”代替“冃”。 冃，或作，亦从巾。——《集韵 •",
+  "role": "表示与帽子、头衣及头部覆盖物相关。",
+  "visual_form": "甲骨文中像套头帽形的外框，上部常见角饰或球结，有时内加一点指示头部所在。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "免",
+   "冃",
+   "冑",
+   "冒",
+   "冕"
+  ],
+  "image": "semantics/radical_images/R146.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R147",
+  "radical": "㿝",
+  "codepoint": "U+3FDD",
+  "kind": "character",
+  "gloss": "带圈足的食器，尖盖、器身有横线（即、食所从）",
+  "role": "表示/与进食、餐饮及食物容器中的熟食相关，常在从食义的字中提示就餐、供食或饮食行为。",
+  "visual_form": "甲骨文中该部件多像一团盛在器中的食物，下部近器形，上部作饱满聚拢的点粒或弯笔。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "即",
+   "食",
+   "飤",
+   "飶",
+   "飽"
+  ],
+  "image": "semantics/radical_images/R147.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R148",
+  "radical": "史",
+  "codepoint": "U+53F2",
+  "kind": "character",
+  "gloss": "大使出使邻国谈判，记录划定国界，撰写国际文件",
+  "role": "表示出使、执节谈判及记录国界文书等事务相关。",
+  "visual_form": "甲骨文形体像一手执持居中的旌节或旗节，上部为竖向中旗形，下部带手持之势。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "史",
+   "事",
+   "使",
+   "吏",
+   "駛"
+  ],
+  "image": "semantics/radical_images/R148.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R149",
+  "radical": "圭",
+  "codepoint": "U+572D",
+  "kind": "character",
+  "gloss": "天子与诸侯在重要仪式上显示身份与等级的玉牌",
+  "role": "表示与礼仪中所执玉圭、身份等级及祈福祥瑞相关。",
+  "visual_form": "甲骨文中像一枚竖条状玉牌，上部尖顶，下部收紧成便于执握的柄。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "吉",
+   "圭",
+   "恚",
+   "洼",
+   "街"
+  ],
+  "image": "semantics/radical_images/R149.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R150",
+  "radical": "未",
+  "codepoint": "U+672A",
+  "kind": "character",
+  "gloss": "夏季果树枝叶正茂，还没结果",
+  "role": "表示枝叶繁茂、尚未结果的树木状态，与夏季草木生长旺盛相关",
+  "visual_form": "甲骨文像一株树木，上部枝桠重叠、枝叶繁盛，下部为树干",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "妹",
+   "寐",
+   "岫",
+   "未",
+   "遭"
+  ],
+  "image": "semantics/radical_images/R150.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R151",
+  "radical": "我",
+  "codepoint": "U+6211",
+  "kind": "character",
+  "gloss": "手持大戉，呐喊示威",
+  "role": "表示手持大戉、呐喊示威，与武器、威猛示威动作相关。",
+  "visual_form": "甲骨文字形像一把带多枚利齿的大戉，主笔斜长，一侧伸出锯齿状短笔。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "娥",
+   "我",
+   "硪",
+   "義",
+   "羲"
+  ],
+  "image": "semantics/radical_images/R151.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R152",
+  "radical": "丮",
+  "codepoint": "U+4E2E",
+  "kind": "character",
+  "gloss": "注：古籍多以“执”代替“丮”。 丮，持也。——《说文 • 丮部》",
+  "role": "表示双手执持、拿取的动作，与手持取物相关。",
+  "visual_form": "甲骨文字形像一个人伸出双手，左右两手张开作有所持据之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "孰",
+   "𦏧",
+   "摯",
+   "𢦚",
+   "𩛥"
+  ],
+  "image": "semantics/radical_images/R152.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R153",
+  "radical": "白",
+  "codepoint": "U+767D",
+  "kind": "character",
+  "gloss": "新蒸的大米饭馨香迷人，明晰如雪的样子",
+  "role": "表示蒸熟白米饭以及由此引申的洁白、明晰之义。",
+  "visual_form": "甲骨文字形像豆器中隆起的一团尖圆米饭，上部尖圆外凸、下部为简化的器皿轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "帛",
+   "柏",
+   "白",
+   "百",
+   "黑"
+  ],
+  "image": "semantics/radical_images/R153.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R154",
+  "radical": "用",
+  "codepoint": "U+7528",
+  "kind": "character",
+  "gloss": "王宫禁城周围高墙夹道、出口众多的甬道",
+  "role": "表示与王宫禁城周围高墙夹道、出口众多的甬道及分段分层累筑的长墙相关。",
+  "visual_form": "甲骨文中常像两个“凡”参差或交叉重叠排列，繁体一形右侧“凡”上加“口”，呈出口增多的甬道之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "庸",
+   "洗",
+   "用",
+   "通",
+   "𤰇"
+  ],
+  "image": "semantics/radical_images/R154.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R155",
+  "radical": "彗",
+  "codepoint": "U+5F57",
+  "kind": "character",
+  "gloss": "彗光 彗尾 彗星 彗，埽竹也。——《说文》 国中以策彗卹勿驱。——《礼记",
+  "role": "表示细枝茂盛、羽状散开的草束、扫帚及长尾羽一类事物。",
+  "visual_form": "甲骨文像两丛细枝茂盛、羽状散开的干草并列而成，有时外加一圈表示捆束。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "彗",
+   "翟",
+   "雪",
+   "䨮",
+   "𦄑"
+  ],
+  "image": "semantics/radical_images/R155.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R156",
+  "radical": "甲",
+  "codepoint": "U+7532",
+  "kind": "character",
+  "gloss": "金属或皮革制成的护身铠衣",
+  "role": "表示坚硬的护身甲盾之物，或与防护、甲兵装备和支撑骨架相关。",
+  "visual_form": "甲骨文中常像一个外有方框或弧形挡牌、内见纵横交叉握柄的形状，也可省作类似“十”的交叉柄形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 5,
+  "examples": [
+   "戎",
+   "民",
+   "脊",
+   "墮",
+   "離"
+  ],
+  "image": "semantics/radical_images/R156.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R157",
+  "radical": "囧",
+  "codepoint": "U+56E7",
+  "kind": "character",
+  "gloss": "远古时代安装格栅的简易窗洞",
+  "role": "表示与窗洞、格栅通风及由窗透光而明亮相关。",
+  "visual_form": "甲骨文像一个圆形或近圆形的窗洞，中间插着三根或多根拱形短栅，部分写法像弯曲树枝。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 5,
+  "n_instances": 4,
+  "examples": [
+   "囧",
+   "朙",
+   "明",
+   "盟",
+   "𥁰"
+  ],
+  "image": "semantics/radical_images/R157.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R158",
+  "radical": "几",
+  "codepoint": "U+51E0",
+  "kind": "character",
+  "gloss": "造型简单的小凳子 jī",
+  "role": "表示与小凳一类简易木制器具相关。",
+  "visual_form": "甲骨文中像一张简化的小凳子，上部作凳面，下有短斜笔或直笔作支脚。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 4,
+  "examples": [
+   "㲹",
+   "几",
+   "尚"
+  ],
+  "image": "semantics/radical_images/R158.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R159",
+  "radical": "覃",
+  "codepoint": "U+8983",
+  "kind": "character",
+  "gloss": "浸渍腌泡食品的罈罐",
+  "role": "表示与浸渍、腌泡食物所用的罈罐等盛具相关。",
+  "visual_form": "甲骨文中该部件像一个腹大口小、带尖底的器皿，整体近罈罐之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "䊤",
+   "厚",
+   "潭",
+   "譚"
+  ],
+  "image": "semantics/radical_images/R159.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R160",
+  "radical": "万",
+  "codepoint": "U+4E07",
+  "kind": "character",
+  "gloss": "永远走不到头的旷远西域",
+  "role": "表示超越“千”的行旅极限、永远走不到头的旷远西域，与漫长西行路途相关。",
+  "visual_form": "甲骨文中像“人”形上方加一短横指事符号，短横位于头顶位置。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "万",
+   "丏",
+   "賓",
+   "嬪"
+  ],
+  "image": "semantics/radical_images/R160.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R161",
+  "radical": "丑",
+  "codepoint": "U+4E11",
+  "kind": "character",
+  "gloss": "用手指拧、扭、搓、转",
+  "role": "表示与用手指拧、扭、搓、转的动作相关。",
+  "visual_form": "甲骨文像“又”形的手，在三根手指的指端各加一短横作指事符号。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "丑",
+   "妞",
+   "𡚽",
+   "沑"
+  ],
+  "image": "semantics/radical_images/R161.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R162",
+  "radical": "乂",
+  "codepoint": "U+4E42",
+  "kind": "character",
+  "gloss": "剪梢割草，或收割庄稼",
+  "role": "表示剪割、收割等动作，与芟草除蔓、采收植物相关。",
+  "visual_form": "甲骨文中像交叉张开的剪子，后省简为两笔斜画相交的“乂”形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "乂",
+   "兇",
+   "畫",
+   "艾"
+  ],
+  "image": "semantics/radical_images/R162.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R163",
+  "radical": "亘",
+  "codepoint": "U+4E98",
+  "kind": "character",
+  "gloss": "钦差展形册子宣读帝王旨意 xuān",
+  "role": "表示宣读帝王旨意、展开卷册宣告之义，与诏令宣示相关。",
+  "visual_form": "甲骨文中像收卷的简册形状，中间或上方加一横作指事符号，表示将册展开。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "亘",
+   "宣",
+   "洹",
+   "𧻚"
+  ],
+  "image": "semantics/radical_images/R163.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R164",
+  "radical": "亞",
+  "codepoint": "U+4E9E",
+  "kind": "character",
+  "gloss": "四隅内凹的十字亚形，象墓室或建筑基址的平面",
+  "role": "表示/与等级秩序、礼制身份相关，作构字部件时常提示字义涉及地位区分、婚配称谓或宗庙祭祀等礼仪语义。",
+  "visual_form": "甲骨文中该部件多呈中轴对称的框格状或交错分隔状，像由横竖笔画构成的规整区划形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "亞",
+   "娅",
+   "婭",
+   "琮"
+  ],
+  "image": "semantics/radical_images/R164.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R165",
+  "radical": "亡",
+  "codepoint": "U+4EA1",
+  "kind": "character",
+  "gloss": "逃跑，败兵弃兵曳甲逃命 wáng",
+  "role": "表示逃亡、失去方向或难以追踪等意义相关。",
+  "visual_form": "甲骨文字形像“人”形旁在手部位置加一竖指事符号，后世又写作带短竖或折笔的形态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "亡",
+   "梁",
+   "汒",
+   "狐"
+  ],
+  "image": "semantics/radical_images/R165.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R166",
+  "radical": "厂",
+  "codepoint": "U+5382",
+  "kind": "character",
+  "gloss": "崖面前凸、崖底可供人居住的石崖 hàn",
+  "role": "表示悬崖、岩壁一类山石边厓之义，与依崖而居、攀岩翻山或凭岩隐伏等活动相关。",
+  "visual_form": "甲骨文中该部件像悬崖外凸的侧面轮廓，笔画近于“石”字省去“口”后的斜折形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "仄",
+   "侯",
+   "矦",
+   "反"
+  ],
+  "image": "semantics/radical_images/R166.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R167",
+  "radical": "壬",
+  "codepoint": "U+58EC",
+  "kind": "character",
+  "gloss": "善用巧具，胜任事务 rén",
+  "role": "表示善于使用巧具、胜任事务；与聪明能干、承担办事能力相关",
+  "visual_form": "甲骨文中多写作近似“工”的形状，像一件巧具的握柄与横向器身构成的简洁字形",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "任",
+   "壬",
+   "妊",
+   "貔"
+  ],
+  "image": "semantics/radical_images/R167.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R168",
+  "radical": "冖",
+  "codepoint": "U+5196",
+  "kind": "character",
+  "gloss": "冖，覆也。——《说文 • 冖部》",
+  "role": "表示与覆盖、遮蔽或帐棚式封闭空间相关。",
+  "visual_form": "甲骨文像一顶上方平覆、两侧下垂的帐棚或帷幕，整体呈开口向下的覆盖形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "冟",
+   "娩",
+   "冥",
+   "㝃"
+  ],
+  "image": "semantics/radical_images/R168.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R169",
+  "radical": "文",
+  "codepoint": "U+6587",
+  "kind": "character",
+  "gloss": "刻画在岩壁、甲骨上的象形字",
+  "role": "表示刻画在岩壁、甲骨上的图画性表义符号，与文字记录、图纹刻画相关。",
+  "visual_form": "甲骨文中像由多条线段交错组成的纹样，简体形体可概括为四段交错的线条。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "吝",
+   "文",
+   "紊",
+   "麐"
+  ],
+  "image": "semantics/radical_images/R169.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R170",
+  "radical": "鼄",
+  "codepoint": "U+9F04",
+  "kind": "character",
+  "gloss": "注：古籍多以“蛛”代替“鼄”。 蛛，鼄或从虫。——《说文 • 黽部》 鼄",
+  "role": "表示蜘蛛，或与吐丝结网、捕食昆虫等特征相关。",
+  "visual_form": "甲骨文字形像一只躯体很小而足爪夸张张开的昆虫，腹部常加一至三横作指事符号，表示腹内藏有可吐出的丝线。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "姝",
+   "殊",
+   "誅",
+   "鼄"
+  ],
+  "image": "semantics/radical_images/R170.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R171",
+  "radical": "至",
+  "codepoint": "U+81F3",
+  "kind": "character",
+  "gloss": "回到家中倒卧休息",
+  "role": "表示到达后倒卧休息，与归家、卧床、居室、留宿等意义相关",
+  "visual_form": "甲骨文像一个倒写的人形“交”下加一横，横画表示地板或床铺，整体呈倒地而卧之状",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "姪",
+   "室",
+   "耋",
+   "耊"
+  ],
+  "image": "semantics/radical_images/R171.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R172",
+  "radical": "身",
+  "codepoint": "U+8EAB",
+  "kind": "character",
+  "gloss": "妇女怀孕",
+  "role": "表示妇女怀胎、腹部隆起等与妊娠相关的意思",
+  "visual_form": "甲骨文字形像一名腹部圆隆的女子或人，常突出腹部，腹中有时加一点表示胎儿。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "孕",
+   "殷",
+   "腹",
+   "身"
+  ],
+  "image": "semantics/radical_images/R172.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R173",
+  "radical": "尸",
+  "codepoint": "U+5C38",
+  "kind": "character",
+  "gloss": "代替死者受人祭拜的人",
+  "role": "表示代替死者坐在祭位上受人祭拜的活人，也与祭悼礼俗相关。",
+  "visual_form": "甲骨文中的「尸」像一个人屈身静坐，头身分明，整体呈坐人之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "尸",
+   "屎",
+   "死",
+   "痍"
+  ],
+  "image": "semantics/radical_images/R173.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R174",
+  "radical": "屯",
+  "codepoint": "U+5C6F",
+  "kind": "character",
+  "gloss": "手持良种胚芽，应季栽种",
+  "role": "表示手持萌发胚芽、适时栽种，或与草木初生、萌发艰难相关",
+  "visual_form": "甲骨文像一手抓持一枚刚萌发的种籽胚芽，芽尖上冒、胚根下生，手形与胚芽上下相配",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "屯",
+   "春",
+   "萅",
+   "沌"
+  ],
+  "image": "semantics/radical_images/R174.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R175",
+  "radical": "黄",
+  "codepoint": "U+9EC4",
+  "kind": "character",
+  "gloss": "用赤褐色泥浆涂抹的醒目靶心",
+  "role": "表示箭靶上用赤褐色泥浆涂出的醒目靶心，也与黄色、黄水浸染相关。",
+  "visual_form": "甲骨文字形像一支箭对着方框或圆圈的箭靶，靶内加一短横指示目标，有的箭杆上也再加一横。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "廣",
+   "潢",
+   "黃",
+   "黄"
+  ],
+  "image": "semantics/radical_images/R175.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R176",
+  "radical": "巳",
+  "codepoint": "U+5DF3",
+  "kind": "character",
+  "gloss": "包裹在襁褓中的新生儿",
+  "role": "表示包裹在襁褓中的新生儿，与初生幼儿、生育及以幼儿为对象的教养或祭祀相关。",
+  "visual_form": "甲骨文像一个被襁褓包裹、仅露出头部的婴儿，整体为包裹之形，上部似头，下部作环抱收束。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "改",
+   "汜",
+   "祀",
+   "禩"
+  ],
+  "image": "semantics/radical_images/R176.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R177",
+  "radical": "㣇",
+  "codepoint": "U+38C7",
+  "kind": "character",
+  "gloss": "长鬃兽形，首部方折、背鬣斜出（说文：修豪兽）",
+  "role": "表示毛发、鬣刺或兽体外部竖张之物，也可引申与外露、张扬之态相关。",
+  "visual_form": "甲骨文中该部件上部近似兽首或躯体的简笔轮廓，下方常拖出一长笔，并带几道斜撇，像披散的长毛、尾鬣或刺毛。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 4,
+  "examples": [
+   "朁",
+   "豪",
+   "𩫚"
+  ],
+  "image": "semantics/radical_images/R177.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R178",
+  "radical": "角",
+  "codepoint": "U+89D2",
+  "kind": "character",
+  "gloss": "牛、兽头上弯曲坚硬的自卫器官 jiǎo",
+  "role": "表示与牛、兽头上弯曲坚硬的角及其取角、棱角等意义相关。",
+  "visual_form": "甲骨文像牛或其他大型动物头上弯曲、尖硬、带纹路的角，整体呈弯尖上挑之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "桷",
+   "角",
+   "解",
+   "觳"
+  ],
+  "image": "semantics/radical_images/R178.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R179",
+  "radical": "老",
+  "codepoint": "U+8001",
+  "kind": "character",
+  "gloss": "古代对年长大臣的尊称",
+  "role": "表示年长、衰老或老者身份相关。",
+  "visual_form": "甲骨文像一位头戴冠冕、长发、手拄杖的人形长者。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 4,
+  "n_instances": 4,
+  "examples": [
+   "老",
+   "考",
+   "耋",
+   "耊"
+  ],
+  "image": "semantics/radical_images/R179.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R180",
+  "radical": "丯",
+  "codepoint": "U+4E2F",
+  "kind": "character",
+  "gloss": "注：古籍以“契”代替“丯”和“㓞”。",
+  "role": "表示在木棒、木片等条形物上契刻多道刻痕，并与凭刻痕记数、记事相关。",
+  "visual_form": "甲骨文中该部件像一条竖直的条形载体，上加三道横画，呈现条形物上被连续刻划出多道痕迹的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "㓞",
+   "丯",
+   "𩏏"
+  ],
+  "image": "semantics/radical_images/R180.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R181",
+  "radical": "冬",
+  "codepoint": "U+51AC",
+  "kind": "character",
+  "gloss": "结束一个纪事、纪时周期",
+  "role": "表示终结、结束一个纪事或纪时周期",
+  "visual_form": "甲骨文中像在一条结绳的两端各作绳结，并加点作指事符号，有的绳结写成空心小圈",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "㚵",
+   "終",
+   "冬"
+  ],
+  "image": "semantics/radical_images/R181.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R182",
+  "radical": "㠯",
+  "codepoint": "U+382F",
+  "kind": "character",
+  "gloss": "注：由于字源不明、“厶”和“㠯”的关系混乱，古籍中“厶”和“㠯”都鲜有独",
+  "role": "表示未见天日、头部朝下的临产胎儿，或与这种胎儿形象及其引申义相关。",
+  "visual_form": "甲骨文字形像倒写的“巳”，整体呈卷曲胎体之状，头部朝下。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "㠯",
+   "以",
+   "㭒"
+  ],
+  "image": "semantics/radical_images/R182.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R183",
+  "radical": "丩",
+  "codepoint": "U+4E29",
+  "kind": "character",
+  "gloss": "注：“丩”成为单纯字件后，篆文再加“丝”另造“纠”代替。 丩，相纠缭也。",
+  "role": "表示绳线相互缠结、打结的意思，与纠缭相关。",
+  "visual_form": "甲骨文字形像两根绳头打结在一起，上部作弯曲交合之形，下部垂连成竖。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "䝭",
+   "丩",
+   "句"
+  ],
+  "image": "semantics/radical_images/R183.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R184",
+  "radical": "革",
+  "codepoint": "U+9769",
+  "kind": "character",
+  "gloss": "持刀剔除兽皮的毛",
+  "role": "表示剔除兽毛、鞣治兽皮，与兽皮加工或除去表层之义相关。",
+  "visual_form": "甲骨文中像双手持工具操作之形，整体突出两手配合剥治兽皮的姿态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "䨣",
+   "霸",
+   "革"
+  ],
+  "image": "semantics/radical_images/R184.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R185",
+  "radical": "冎",
+  "codepoint": "U+518E",
+  "kind": "character",
+  "gloss": "注：古籍多以“剐”代替“冎”。 冎，剔人肉置其骨也。——《说文 • 冎部",
+  "role": "表示与剔除筋肉后显露的骨骼、骨节或剔骨行为相关。",
+  "visual_form": "甲骨文像一块筋肉已被剔净的骨关节，整体轮廓弯曲，中部凸起如骨节。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "䯉",
+   "冎",
+   "剮"
+  ],
+  "image": "semantics/radical_images/R185.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R186",
+  "radical": "乇",
+  "codepoint": "U+4E47",
+  "kind": "character",
+  "gloss": "注：古籍多以“托”代替“乇”。 乇，借为寄乇、委乇字。别作侂，託。——《",
+  "role": "表示向上托举、承托的动作，与用手向上用力举物相关",
+  "visual_form": "甲骨文中像一只方向朝上的“力”，整体呈上举之势，表现手臂向上托起的形态",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "乇",
+   "亳",
+   "宅"
+  ],
+  "image": "semantics/radical_images/R186.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R187",
+  "radical": "交",
+  "codepoint": "U+4EA4",
+  "kind": "character",
+  "gloss": "反叉两腿而立",
+  "role": "表示反叉两腿站立，或与两腿交错、人身姿态相关。",
+  "visual_form": "甲骨文中像一个人左右两腿交叉错立，下部呈交叉分开的腿形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "交",
+   "效",
+   "烄"
+  ],
+  "image": "semantics/radical_images/R187.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R188",
+  "radical": "入",
+  "codepoint": "U+5165",
+  "kind": "character",
+  "gloss": "收存物品，加盖封藏",
+  "role": "表示收存物品、加盖封藏，与纳入、内收之义相关",
+  "visual_form": "甲骨文字形像盒盖向下，整体呈上覆下合的简略形态",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 3,
+  "examples": [
+   "仌",
+   "入"
+  ],
+  "image": "semantics/radical_images/R188.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R189",
+  "radical": "二",
+  "codepoint": "U+4E8C",
+  "kind": "character",
+  "gloss": "由混沌分化出来的天地两极",
+  "role": "表示由混沌太初分化出来的天、地两极。",
+  "visual_form": "甲骨文中该部件像上下并列的两横，上横指天、下横指地。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "兂",
+   "元",
+   "典"
+  ],
+  "image": "semantics/radical_images/R189.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R190",
+  "radical": "六",
+  "codepoint": "U+516D",
+  "kind": "character",
+  "gloss": "庐，由四壁以及屋顶和地面两面构成的立体空间 lù",
+  "role": "表示庐、房屋空间，与四壁及屋顶地面构成的居住空间相关。",
+  "visual_form": "甲骨文中像房屋外形框架，有立墙、斜顶，部分字形还突出屋脊。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 3,
+  "examples": [
+   "六",
+   "陸"
+  ],
+  "image": "semantics/radical_images/R190.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R191",
+  "radical": "晶",
+  "codepoint": "U+6676",
+  "kind": "character",
+  "gloss": "夜空中莹亮闪烁的星光",
+  "role": "表示夜幕中众多发光天体或星群闪烁的意义；与星光、星群相关。",
+  "visual_form": "甲骨文字形像三个并列的“日”形，表示多颗发光天体同现夜空。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "參",
+   "星",
+   "櫑"
+  ],
+  "image": "semantics/radical_images/R191.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R192",
+  "radical": "𠃊",
+  "codepoint": "U+200CA",
+  "kind": "character",
+  "gloss": "曲尺形折笔，隐曲遮蔽之形",
+  "role": "表示弯曲、回环或牵引的形态动作，与包裹、弯身、延伸等意义相关。",
+  "visual_form": "甲骨文中该部件多写作一笔弯折的弧线，线条短而曲，末端常略带钩势。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "叵",
+   "委",
+   "建"
+  ],
+  "image": "semantics/radical_images/R192.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R193",
+  "radical": "甶",
+  "codepoint": "U+7536",
+  "kind": "character",
+  "gloss": "鬼头之形，尖顶椭圆内有十字纹（囟、鬼所从）",
+  "role": "表示囊装、束扎成团之物，与包裹保存、收贮管理的物品相关",
+  "visual_form": "甲骨文中多作外廓封闭的椭圆或方囊状，内部加一两道纵横分画或交错纹，像袋中有物或线团缠束的样子",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "囟",
+   "甶",
+   "鹵"
+  ],
+  "image": "semantics/radical_images/R193.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R194",
+  "radical": "𠦪",
+  "codepoint": "U+209AA",
+  "kind": "character",
+  "gloss": "丛生丰草之形，茎上出斜枝（奉、奏所从）",
+  "role": "表示上端开张的杆状或枝穗状器物，与持举祭献、指挥等动作相关",
+  "visual_form": "甲骨文中多像一根直立主干，上部伸出数道短横或斜枝，整体呈枝穗或尾饰向外张开的样子",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "奉",
+   "奏",
+   "𠦪"
+  ],
+  "image": "semantics/radical_images/R194.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R195",
+  "radical": "它",
+  "codepoint": "U+5B83",
+  "kind": "character",
+  "gloss": "蛇，头尖身长的无足爬行动物",
+  "role": "表示蛇，与蛇类、蜿曲爬行之物相关。",
+  "visual_form": "甲骨文像头尖身长的无足爬行动物，前端常作箭号般尖头，身躯细长而弯曲下垂。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "它",
+   "𢻫",
+   "施"
+  ],
+  "image": "semantics/radical_images/R195.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R196",
+  "radical": "矛",
+  "codepoint": "U+77DB",
+  "kind": "character",
+  "gloss": "矛盾 矛头 / 长矛 矛，酋矛也。建于兵车，长二丈，象形。——《说文》",
+  "role": "表示与长柄尖锋兵器、刺杀作战相关。",
+  "visual_form": "甲骨文中像一件上端具尖锋、下接长柄的武器，整体呈细长直立之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "害",
+   "懋",
+   "楙"
+  ],
+  "image": "semantics/radical_images/R196.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R197",
+  "radical": "巾",
+  "codepoint": "U+5DFE",
+  "kind": "character",
+  "gloss": "远古先民用于遮羞的草裙",
+  "role": "表示与遮羞草裙、巾帛衣物相关。",
+  "visual_form": "甲骨文像倒写的“屮”，笔形下垂，像系缀后向下披垂的草茎。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "巾",
+   "帛",
+   "敝"
+  ],
+  "image": "semantics/radical_images/R197.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R198",
+  "radical": "彔",
+  "codepoint": "U+5F54",
+  "kind": "character",
+  "gloss": "注：古籍多以“录”代替“彔”。",
+  "role": "表示用辘轳、吊索和水袋从井下汲水，或与井水相关。",
+  "visual_form": "甲骨文字形像井架与吊索下悬一只水袋，部分字形还在旁边或下方加两点表示漏滴的水。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "彔",
+   "录",
+   "绿"
+  ],
+  "image": "semantics/radical_images/R198.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R199",
+  "radical": "齊",
+  "codepoint": "U+9F4A",
+  "kind": "character",
+  "gloss": "禾麦吐穗齐平之形，三穗并列",
+  "role": "表示整齐、齐平或使诸物并列一致之义。",
+  "visual_form": "甲骨文中多写成中部数笔并列、上下有横画收束的对称形，像几束穗芒齐头排列。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "櫅",
+   "穧",
+   "齊"
+  ],
+  "image": "semantics/radical_images/R199.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R200",
+  "radical": "氒",
+  "codepoint": "U+6C12",
+  "kind": "character",
+  "gloss": "木橛之形，顶横下钩（厥之初文）",
+  "role": "表示以小勺舀取、斟注液体的动作，或与酒勺一类取液工具相关。",
+  "visual_form": "甲骨文中该部件大致像上部略张、下接长柄并微弯的器形，笔画简短而轮廓清楚，近似一把小勺。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "氒",
+   "酌",
+   "𠯑"
+  ],
+  "image": "semantics/radical_images/R200.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R201",
+  "radical": "西",
+  "codepoint": "U+897F",
+  "kind": "character",
+  "gloss": "古代女性装行李的囊袋",
+  "role": "表示与囊袋、盛装行李的器物相关。",
+  "visual_form": "甲骨文中像一个用绳带纵横缠绕、束扎成形的囊袋，有时将交错绳带简化作“乂”。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "洒",
+   "西",
+   "覃"
+  ],
+  "image": "semantics/radical_images/R201.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R202",
+  "radical": "寅",
+  "codepoint": "U+5BC5",
+  "kind": "character",
+  "gloss": "对着箭靶射箭练兵",
+  "role": "表示对着箭靶射箭练兵，以及由此引申的军事操练、瞄靶等活动相关。",
+  "visual_form": "甲骨文中像“矢”的箭形上加一个表示靶心的圆圈，圈内有时再加一横，显出箭竿穿射靶心的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "演",
+   "瞚",
+   "縯"
+  ],
+  "image": "semantics/radical_images/R202.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R203",
+  "radical": "萬",
+  "codepoint": "U+842C",
+  "kind": "character",
+  "gloss": "数量巨大的蝎子",
+  "role": "表示蝎子，或与数量巨大、繁多之义相关。",
+  "visual_form": "甲骨文形体像一只尖头、双螯张开、带长尾的蝎子，整体呈虫身外张的象形轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "澫",
+   "禺",
+   "萬"
+  ],
+  "image": "semantics/radical_images/R203.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R204",
+  "radical": "畀",
+  "codepoint": "U+7540",
+  "kind": "character",
+  "gloss": "畀付 畀予 / 付畀 投畀 委畀 ，举也。——《说文 • 廾部》 ，举也",
+  "role": "表示双手举物并交托、付与的动作，与托付、委托有关。",
+  "visual_form": "甲骨文上部像一个方形囊袋，下部像两手分张上举承托，整体呈上下组合之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "濞",
+   "畀",
+   "鼻"
+  ],
+  "image": "semantics/radical_images/R204.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R205",
+  "radical": "而",
+  "codepoint": "U+800C",
+  "kind": "character",
+  "gloss": "胡须",
+  "role": "表示胡须；与下巴上的须发相关。",
+  "visual_form": "甲骨文中像下唇之下垂着成束的须发，整体呈口下有多缕下垂笔画之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "而",
+   "聝",
+   "須"
+  ],
+  "image": "semantics/radical_images/R205.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R206",
+  "radical": "鹵",
+  "codepoint": "U+9E75",
+  "kind": "character",
+  "gloss": "烹调必备的天然盐",
+  "role": "表示盐、卤及腌渍加工之义，与装在囊袋中的天然盐和腌制食品相关",
+  "visual_form": "甲骨文像一个囊袋形的“西”中加几点，几点表示袋中盐粒",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "覃",
+   "迺",
+   "𠧟"
+  ],
+  "image": "semantics/radical_images/R206.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R207",
+  "radical": "麑",
+  "codepoint": "U+9E91",
+  "kind": "character",
+  "gloss": "麑鹿 麑母 / 麋麑 麑，鹿子。——《玉篇 • 鹿部》 麛，《说文》：“",
+  "role": "表示幼鹿、小鹿，或与鹿类幼体相关。",
+  "visual_form": "甲骨文字形像一只侧身的小鹿，身躯与四足分明，头部未生角，以突出其幼小特征。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "鹿",
+   "麇",
+   "麋"
+  ],
+  "image": "semantics/radical_images/R207.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R208",
+  "radical": "黽",
+  "codepoint": "U+9EFD",
+  "kind": "character",
+  "gloss": "蛙黾的正视形，圆腹、四肢外张",
+  "role": "表示/与蛙、鳖、鼉这类两栖或爬行的水生动物相关，作构字部件时多承担表义作用。",
+  "visual_form": "甲骨文中该部件多像俯视的蛙类动物，头部较宽并见双目，躯干居中，四肢向两侧或下方分张。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 3,
+  "n_instances": 3,
+  "examples": [
+   "黽",
+   "黿",
+   "鼉"
+  ],
+  "image": "semantics/radical_images/R208.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R209",
+  "radical": "幸",
+  "codepoint": "U+5E78",
+  "kind": "character",
+  "gloss": "将重罪犯或死囚脚颈连锁",
+  "role": "表示将重罪犯或死囚脚颈连锁，与拘束、防逃的刑具或束缚行为相关。",
+  "visual_form": "甲骨文中像由颈枷与左右脚镣组合成的重锁刑具，下部两足形常作“夂”“止”的变形，也有简写成半“竹”形或“屮”形者。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "幸",
+   "逸"
+  ],
+  "image": "semantics/radical_images/R209.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R210",
+  "radical": "缶",
+  "codepoint": "U+7F36",
+  "kind": "character",
+  "gloss": "用杵棒在泥池里捣拌制陶的粘土",
+  "role": "表示捣泥制陶，与用杵棒在泥池中搅捣粘土以制作瓦器相关。",
+  "visual_form": "甲骨文中像一根杵棒配合泥池之形，常见上部作杵形、下部作口形池槽。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "㯱",
+   "𡜊"
+  ],
+  "image": "semantics/radical_images/R210.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R211",
+  "radical": "言",
+  "codepoint": "U+8A00",
+  "kind": "character",
+  "gloss": "鼓舌说话",
+  "role": "表示说话、言语或誓言等与口头表达相关的意义。",
+  "visual_form": "甲骨文像“舌”形上方加一短横作指事符号，有的字形还会再添一横。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "䜌",
+   "竟"
+  ],
+  "image": "semantics/radical_images/R211.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R212",
+  "radical": "丘",
+  "codepoint": "U+4E18",
+  "kind": "character",
+  "gloss": "两峰相连的山，小土山",
+  "role": "表示与山丘、高起土阜相关。",
+  "visual_form": "甲骨文形似山字而仅有两个相连峰头，峰尖突出于地平线。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "丘",
+   "疐"
+  ],
+  "image": "semantics/radical_images/R212.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R213",
+  "radical": "气",
+  "codepoint": "U+6C14",
+  "kind": "character",
+  "gloss": "自然界均匀扩散的第三态物质",
+  "role": "表示与天地间均匀扩散、飘逸的汽流或气体相关。",
+  "visual_form": "甲骨文字形像在表示天地的上下两横之间加一横指事符号，形成三横并列的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "乎",
+   "气"
+  ],
+  "image": "semantics/radical_images/R213.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R214",
+  "radical": "九",
+  "codepoint": "U+4E5D",
+  "kind": "character",
+  "gloss": "伸手掏摸探究，力求确定",
+  "role": "表示伸手掏摸、试探探究并力求确定情况。",
+  "visual_form": "甲骨文中像由大臂“厷”和手形“又”混合而成，整体呈伸臂探手、屈曲掏摸的形态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "九",
+   "宄"
+  ],
+  "image": "semantics/radical_images/R214.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R215",
+  "radical": "云",
+  "codepoint": "U+4E91",
+  "kind": "character",
+  "gloss": "龙卷风气团在天空旋转着移动",
+  "role": "表示龙卷风气团在天空旋转着移动，与旋卷气流、云气现象相关。",
+  "visual_form": "甲骨文字形像“二”表示天空，其下配回形旋卷的线条，整体如空中盘旋移动的气流。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "云",
+   "雲"
+  ],
+  "image": "semantics/radical_images/R215.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R216",
+  "radical": "亥",
+  "codepoint": "U+4EA5",
+  "kind": "character",
+  "gloss": "地支第十二位，与天干配合纪时",
+  "role": "表示呼吸不畅、喉咙受刺激而咳嗽，也与颈脖受约束、不自由的状态相关。",
+  "visual_form": "甲骨文中像由“方”字所示枷锁形体省去右半边而成，呈现颈部受限的半边枷锁式笔画形态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "亥",
+   "羲"
+  ],
+  "image": "semantics/radical_images/R216.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R217",
+  "radical": "今",
+  "codepoint": "U+4ECA",
+  "kind": "character",
+  "gloss": "低头吟语",
+  "role": "表示低头吟语、俯首发声等动作状态，与向下开口、口中出声相关",
+  "visual_form": "甲骨文字形像一个上下颠倒的“口”，下方再加一短横指事符号，整体呈朝下张嘴之状",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "今",
+   "晻"
+  ],
+  "image": "semantics/radical_images/R217.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R218",
+  "radical": "畐",
+  "codepoint": "U+7550",
+  "kind": "character",
+  "gloss": "注：古籍多以“偪”和“福”代替“畐”。 畐，满也。——《说文 • 畐部》",
+  "role": "表示富足、美满幸福；与以酒篓滤糟打酒所引申的福满之义相关",
+  "visual_form": "甲骨文中像一只酒坛及其上伸入的滤篓，整体呈器物轮廓、上部有伸入之形",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "偪",
+   "畐"
+  ],
+  "image": "semantics/radical_images/R218.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R219",
+  "radical": "兕",
+  "codepoint": "U+5155",
+  "kind": "character",
+  "gloss": "兕虎 兕觥 兕爵 / 虎兕 蛟兕 犀兕 苍兕 青兕 虎兕出柙 兕，如野牛",
+  "role": "表示与古代形体类似犀牛的野兽相关。",
+  "visual_form": "甲骨文像一头大耳巨兽，突出头部，大口，带兽足和长尾。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "兕",
+   "𤉡"
+  ],
+  "image": "semantics/radical_images/R219.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R220",
+  "radical": "卅",
+  "codepoint": "U+5345",
+  "kind": "character",
+  "gloss": "注：古籍多以“世”代替“丗”和“卋”（五卅运动） ，三十并也。古文省。—",
+  "role": "表示三十、三个“十”的累加这一数词意义。",
+  "visual_form": "甲骨文中像三根并列的竖线，形似三条用于纪事的绳子并列。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "卅",
+   "𠦃"
+  ],
+  "image": "semantics/radical_images/R220.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R221",
+  "radical": "斗",
+  "codepoint": "U+6597",
+  "kind": "character",
+  "gloss": "舀酒的勺子 dǒu",
+  "role": "表示长柄勺子、舀酒器一类的器具，或与舀取酒液相关。",
+  "visual_form": "甲骨文字形像一个开口的“凵”形盛器旁连抓持之形，整体呈带长柄的勺子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "升",
+   "斗"
+  ],
+  "image": "semantics/radical_images/R221.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R222",
+  "radical": "干",
+  "codepoint": "U+5E72",
+  "kind": "character",
+  "gloss": "狩猎、格斗的武器 ɡān",
+  "role": "表示狩猎、格斗用的手持叉形武器，与攻击、防御等行为相关。",
+  "visual_form": "甲骨文像一件下有长柄、上端分叉的树杈利器，有时在两叉端再加尖石以示其锋利。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "博",
+   "干"
+  ],
+  "image": "semantics/radical_images/R222.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R223",
+  "radical": "卯",
+  "codepoint": "U+536F",
+  "kind": "character",
+  "gloss": "穿门栓的“匚”形双头钉",
+  "role": "表示与穿门栓的“匚”形双头钉、关门固定器具相关。",
+  "visual_form": "甲骨文字形中间常作两竖像两扇门板，左右配以成对的小笔或孔形，像钉在门板上的双头钉。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "卯",
+   "柳"
+  ],
+  "image": "semantics/radical_images/R223.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R224",
+  "radical": "厃",
+  "codepoint": "U+5383",
+  "kind": "character",
+  "gloss": "厃，即危也。从人在厂上，或在山上，其义一也。——《六书故 • 地理二》",
+  "role": "表示人在高崖上悬而危险，与高处临险、危惧相关。",
+  "visual_form": "甲骨文字形像山顶或巨石边伸出一块向下钩悬的悬崖，旁见人形立于其上。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "危",
+   "厃"
+  ],
+  "image": "semantics/radical_images/R224.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R225",
+  "radical": "門",
+  "codepoint": "U+9580",
+  "kind": "character",
+  "gloss": "双扇门形，两扇带横档的门扉对立",
+  "role": "表示与门、门户、出入或内外分隔相关。",
+  "visual_form": "甲骨文中的「門」多像两扇相对的门板立于门框之内，中间留出竖向空隙，整体近于对称。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "問",
+   "焛"
+  ],
+  "image": "semantics/radical_images/R225.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R226",
+  "radical": "禺",
+  "codepoint": "U+79BA",
+  "kind": "character",
+  "gloss": "手持怪兽面具舞蹈、表演",
+  "role": "表示手持怪兽面具舞蹈、表演，与持面具使人不辨真相相关。",
+  "visual_form": "甲骨文中像上部为怪兽面具、下部带手持之形，整体呈人手操持面具的轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "喁",
+   "湡"
+  ],
+  "image": "semantics/radical_images/R226.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R227",
+  "radical": "𦰩",
+  "codepoint": "U+26C29",
+  "kind": "character",
+  "gloss": "正面人形，首作凵形、双臂交缚，象人被束于火上（堇、暵所从，旱祭之义）",
+  "role": "表示受刑受难，与绞刑、火刑一类残酷刑罚相关。",
+  "visual_form": "甲骨文中该部件多作上部横展、中间竖贯、下部外分或点画的形态，整体近似受束缚的人形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "堇",
+   "熯"
+  ],
+  "image": "semantics/radical_images/R227.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R228",
+  "radical": "𩫏",
+  "codepoint": "U+29ACF",
+  "kind": "character",
+  "gloss": "城郭之形，中央方框、上下有亭台（墉、郭之初文）",
+  "role": "表示与城墙、墙垣及夯土垒筑的防御性建筑相关。",
+  "visual_form": "甲骨文字形大致像一段竖立的墙体，外廓较整齐，内部常见并列短竖或横画，带有层层累筑的感觉。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "墉",
+   "𩫏"
+  ],
+  "image": "semantics/radical_images/R228.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R229",
+  "radical": "周",
+  "codepoint": "U+5468",
+  "kind": "character",
+  "gloss": "封地而建、筑墙划界的围墙",
+  "role": "表示封地、围墙划界形成的封闭区域，与领地分划、围合建置相关。",
+  "visual_form": "甲骨文中像一个有边界的空间，内部被纵横线反复切分成若干小块，形似分区的田畴。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "婤",
+   "稠"
+  ],
+  "image": "semantics/radical_images/R229.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R230",
+  "radical": "宁",
+  "codepoint": "U+5B81",
+  "kind": "character",
+  "gloss": "将玉贝珍藏在宝匣抽屉 zhù",
+  "role": "表示将玉贝等贵重珍宝贮藏在精致宝匣抽屉中的意义。",
+  "visual_form": "甲骨文字形像匣膛滑道中的一只抽屉，两端各有拉手，整体呈类似“中”字的结构，有时抽屉中加一点。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "宁",
+   "貯"
+  ],
+  "image": "semantics/radical_images/R230.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R231",
+  "radical": "屰",
+  "codepoint": "U+5C70",
+  "kind": "character",
+  "gloss": "注：古籍多以“逆”代替“屰”。 屰，不顺也。——《说文 • 干部》 屰，",
+  "role": "表示逆行、不顺、方向相反相关。",
+  "visual_form": "甲骨文中像一个倒写的“大”字，呈上下颠倒的人形，伸臂分腿。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "屰",
+   "逆"
+  ],
+  "image": "semantics/radical_images/R231.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R232",
+  "radical": "帝",
+  "codepoint": "U+5E1D",
+  "kind": "character",
+  "gloss": "在树杈上系枝为巢，开创巢居时代",
+  "role": "表示在树杈上系扎枝条、缔枝为巢；与树上巢居的构筑和系束加固相关。",
+  "visual_form": "甲骨文字形像“木”上端加一横，顶端又有似“才”的架木形，并配圆圈式指事符号，表现树杈上搭架并系束枝条。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "帝",
+   "禘"
+  ],
+  "image": "semantics/radical_images/R232.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R233",
+  "radical": "廌",
+  "codepoint": "U+5ECC",
+  "kind": "character",
+  "gloss": "解廌 皮廌 廌，灋也。——《广雅 • 释诂一》 廌，解廌，兽也。似山牛，",
+  "role": "表示神兽解廌，与你所辨是非、决讼执法相关",
+  "visual_form": "甲骨文像一只兽形，突出头上长角，整体呈带角的豸状轮廓",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "廌",
+   "慶"
+  ],
+  "image": "semantics/radical_images/R233.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R234",
+  "radical": "尗",
+  "codepoint": "U+5C17",
+  "kind": "character",
+  "gloss": "尊长手执干戈表演祭亡舞蹈，且舞且叹",
+  "role": "表示执干而舞、哀号叹息的祭亡仪式，与尊长持武器祭祀亡者的动作相关",
+  "visual_form": "甲骨文中像上部为干戈之形、下或旁见省作“兮”的分笔，整体呈手执兵器而有叹息意符的组合",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "忒",
+   "惄"
+  ],
+  "image": "semantics/radical_images/R234.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R235",
+  "radical": "戌",
+  "codepoint": "U+620C",
+  "kind": "character",
+  "gloss": "战斧，比戊更大的武器",
+  "role": "表示与大型战斧、武力征伐相关。",
+  "visual_form": "甲骨文像一把比“戊”更大的戈斧，斜竖如长柄，旁出短横或斜笔作刃，整体显得宽大有力。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "戌",
+   "成"
+  ],
+  "image": "semantics/radical_images/R235.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R236",
+  "radical": "禽",
+  "codepoint": "U+79BD",
+  "kind": "character",
+  "gloss": "一边吟诵鸟鸣声吸引鸟雀，一边持网捕鸟",
+  "role": "表示口中吟诵鸟鸣以引诱鸟雀、手持网罩捕鸟，与捕捉鸟雀有关。",
+  "visual_form": "甲骨文像一个开口朝上的网罩，下配变形的“又”作抓持之形，整体如手持网具。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "擒",
+   "禽"
+  ],
+  "image": "semantics/radical_images/R236.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R237",
+  "radical": "方",
+  "codepoint": "U+65B9",
+  "kind": "character",
+  "gloss": "放逐，剃发披枷，流放边疆",
+  "role": "表示放逐受刑、边疆流放之义；与罪人被披枷约束、发配荒远之地相关",
+  "visual_form": "甲骨文像一个人形上加剃发或刺字的指事横画，并配以横向枷械之形，笔画呈人形与一横或带短竖的横框组合",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "旁",
+   "防"
+  ],
+  "image": "semantics/radical_images/R237.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R238",
+  "radical": "燕",
+  "codepoint": "U+71D5",
+  "kind": "character",
+  "gloss": "一种喜欢在民居筑巢、呢喃蜜语的候鸟",
+  "role": "表示候鸟燕子；与春时飞鸟、莺歌燕舞等意象相关。",
+  "visual_form": "甲骨文像一只鸟，鸟头鸟喙明显，双翼展开，尾巴呈剪形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "曣",
+   "燕"
+  ],
+  "image": "semantics/radical_images/R238.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R239",
+  "radical": "盾",
+  "codepoint": "U+76FE",
+  "kind": "character",
+  "gloss": "盾把 盾牌 盾形 / 后盾 金盾 蓝盾 银盾 矛盾 掌五兵五盾。——《周",
+  "role": "表示盾牌、持盾防护；与护身御敌、遮蔽头目相关。",
+  "visual_form": "甲骨文像一面较大的挡牌，牌背有加固条与抓手，或像手持护牌举在头上。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "毌",
+   "盾"
+  ],
+  "image": "semantics/radical_images/R239.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R240",
+  "radical": "襄",
+  "codepoint": "U+8944",
+  "kind": "character",
+  "gloss": "利用农械的辅助或妇女的协助高效播种",
+  "role": "表示播种、耕作时借助器具或人力以提高效率的意思。",
+  "visual_form": "甲骨文像一人头顶盛器，旁边点出几粒散落的种子，呈边走边撒播之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "瀼",
+   "襄"
+  ],
+  "image": "semantics/radical_images/R240.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R241",
+  "radical": "爵",
+  "codepoint": "U+7235",
+  "kind": "character",
+  "gloss": "类似鼎的祭祀酒器",
+  "role": "表示祭祀酒器、温酒饮用相关。",
+  "visual_form": "甲骨文中像一个有修长饮嘴、伞状小铜柱、手把和三只高挑足的三足盛器。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "灂",
+   "爵"
+  ],
+  "image": "semantics/radical_images/R241.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R242",
+  "radical": "能",
+  "codepoint": "U+80FD",
+  "kind": "character",
+  "gloss": "威猛无比的熊",
+  "role": "表示与熊这类大型猛兽相关",
+  "visual_form": "甲骨文字形像猛兽张开大嘴、伸出利爪，突出兽口与爪牙的形态",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "熊",
+   "能"
+  ],
+  "image": "semantics/radical_images/R242.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R243",
+  "radical": "象",
+  "codepoint": "U+8C61",
+  "kind": "character",
+  "gloss": "鼻子超长、形体超大的动物",
+  "role": "表示大象这一鼻子超长、体形超大的动物，或与大兽形象相关。",
+  "visual_form": "甲骨文字形像一只前伸长鼻、大口、身躯肥大并带四肢尾巴的兽形，部分简体省去耳朵轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "爲",
+   "象"
+  ],
+  "image": "semantics/radical_images/R243.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R244",
+  "radical": "鬼",
+  "codepoint": "U+9B3C",
+  "kind": "character",
+  "gloss": "巫师头戴面具所扮的恶魔精怪",
+  "role": "表示与戴面具的巫师、鬼怪意象及祭祀驱邪活动相关。",
+  "visual_form": "甲骨文像一个头戴巨大面具的人形，上部突出如面具或鬼头，下部作站立的人身。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "畏",
+   "醜"
+  ],
+  "image": "semantics/radical_images/R244.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R245",
+  "radical": "𠤕",
+  "codepoint": "U+20915",
+  "kind": "character",
+  "gloss": "人仰首张口回顾之形，旁有杖笔（疑之初文）",
+  "role": "表示人在行路中停顿、徘徊，与迟疑不决相关。",
+  "visual_form": "甲骨文中该部件常以一竖为主干，旁出短斜笔，下部略呈分叉，近似侧立的人形或岔开的脚步。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "疑",
+   "𠤗"
+  ],
+  "image": "semantics/radical_images/R245.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R246",
+  "radical": "交叉环符",
+  "codepoint": null,
+  "kind": "symbol",
+  "gloss": "交叉缠结的环状笔画，象丝缕交缠之形",
+  "role": "作构件时表示丝缕、绳索交缠纠结，与缠绕、纠结义相关。",
+  "visual_form": "甲骨文中上部作一闭合的环，其下垂出两股长笔，或在环下交叉成X形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "瘥",
+   "繆"
+  ],
+  "image": "semantics/radical_images/R246.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R247",
+  "radical": "臀",
+  "codepoint": "U+81C0",
+  "kind": "character",
+  "gloss": "臀部 臀杖 / 肥臀 宽臀 美臀 丰乳肥臀 臀，尻也。——《声类》 姤臀",
+  "role": "表示与臀部、人体后侧腰腿之间隆起且坐时着力的部位相关。",
+  "visual_form": "甲骨文字形像一个人形后面加一枚半圆形指事符号，用来指示身体后侧的隆起部位。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "臀",
+   "𡱂"
+  ],
+  "image": "semantics/radical_images/R247.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R248",
+  "radical": "蝉",
+  "codepoint": "U+8749",
+  "kind": "character",
+  "gloss": "蝉蜕 蝉翼 蝉联 / 寒蝉 秋蝉 金蝉 幼蝉 蝉，以旁鸣者。——《说文》",
+  "role": "表示蝉这种会鸣叫的昆虫，也与蝉鸣、蝉蜕等意义相关。",
+  "visual_form": "甲骨文字形像一只大头、双翼展开、劲足突出的昆虫。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "蝉",
+   "蟬"
+  ],
+  "image": "semantics/radical_images/R248.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R249",
+  "radical": "車",
+  "codepoint": "U+8ECA",
+  "kind": "character",
+  "gloss": "车形，横轴两端带网纹车轮、竖辕上有弧形车衡",
+  "role": "表示车辆、车乘或运载活动相关的意义。",
+  "visual_form": "甲骨文中该部件多作中间一条竖线贯穿、上下配横画，左右伸展，整体像车轴联结车体与两侧车轮的形状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "車",
+   "輦"
+  ],
+  "image": "semantics/radical_images/R249.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R250",
+  "radical": "長",
+  "codepoint": "U+9577",
+  "kind": "character",
+  "gloss": "长发之人形，发在上、足在下，象扶杖长者",
+  "role": "表示长、延长、增长或年长一类意义。",
+  "visual_form": "甲骨文中多作人形并突出头发或发饰向后下方伸长下垂，整体有细长延展之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "長",
+   "镸"
+  ],
+  "image": "semantics/radical_images/R250.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R251",
+  "radical": "麗",
+  "codepoint": "U+9E97",
+  "kind": "character",
+  "gloss": "鹿首饰对角之形，双角网格华美（丽之初文）",
+  "role": "与成双并列、附着成文的形象相关，在「驪」中更可能主要兼表音，表义作用不够确定。",
+  "visual_form": "甲骨文中可想作左右对称的复形，上部像两组并列下垂的小点画或短竖，下部再以横画或框形承托。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "驪",
+   "麗"
+  ],
+  "image": "semantics/radical_images/R251.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R252",
+  "radical": "齒",
+  "codepoint": "U+9F52",
+  "kind": "character",
+  "gloss": "口腔正视之形，内列上下排齿",
+  "role": "表示牙齿，作为构字部件时常与口齿、咬啮或牙病等意义相关。",
+  "visual_form": "甲骨文中该部件常像口中并列显出的牙列，外有近口形轮廓，内排数个短竖或短齿状笔画。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 2,
+  "n_instances": 2,
+  "examples": [
+   "齒",
+   "齲"
+  ],
+  "image": "semantics/radical_images/R252.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R253",
+  "radical": "羍",
+  "codepoint": "U+7F8D",
+  "kind": "character",
+  "gloss": "注：古籍多以“幸”代替“㚔”、“羍”、“𦍒”、“𡴘”。",
+  "role": "表示脚颈连锁的刑具，与拘系重罪犯或死囚的刑罚相关。",
+  "visual_form": "甲骨文字形像上部为颈枷、下部连着左右分出的脚镣重锁，整体呈上横下垂并分叉的束缚之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "羍"
+  ],
+  "image": "semantics/radical_images/R253.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R254",
+  "radical": "司",
+  "codepoint": "U+53F8",
+  "kind": "character",
+  "gloss": "掌权执法，判案施刑",
+  "role": "表示掌权执法、问审判案，与权力裁断、审理案件相关。",
+  "visual_form": "甲骨文字形像上部一支近似“卜”形的权杖，下部配一个方框状“口”形，组合成问审之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "㚸"
+  ],
+  "image": "semantics/radical_images/R254.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R255",
+  "radical": "南",
+  "codepoint": "U+5357",
+  "kind": "character",
+  "gloss": "远古时期流行于闽越水域的船上吊鼓",
+  "role": "表示系吊于舟中的小鼓，与水上祭祀及击鼓伴奏相关。",
+  "visual_form": "甲骨文中像木船之中系挂一个绳结或吊物，整体呈舟形承载悬吊物的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "㱿"
+  ],
+  "image": "semantics/radical_images/R255.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R256",
+  "radical": "七",
+  "codepoint": "U+4E03",
+  "kind": "character",
+  "gloss": "切分",
+  "role": "表示切分；作为构字部件时与切割、分开之义相关。",
+  "visual_form": "甲骨文字形像在一横上加一竖，一横表示整体，一竖表示从中切分。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "七"
+  ],
+  "image": "semantics/radical_images/R256.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R257",
+  "radical": "上",
+  "codepoint": "U+4E0A",
+  "kind": "character",
+  "gloss": "名词，与地相对的天",
+  "role": "表示天、上方或朝天的方向。",
+  "visual_form": "甲骨文作上下两横，底横较长、顶横较短，以短横在上示天。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "上"
+  ],
+  "image": "semantics/radical_images/R257.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R258",
+  "radical": "下",
+  "codepoint": "U+4E0B",
+  "kind": "character",
+  "gloss": "与天相对的地",
+  "role": "表示与天相对的地、朝地方向相关。",
+  "visual_form": "甲骨文字形由上下两横构成，顶端一横较长，底端一横较短。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "下"
+  ],
+  "image": "semantics/radical_images/R258.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R259",
+  "radical": "亅",
+  "codepoint": "U+4E85",
+  "kind": "character",
+  "gloss": "纵向弧笔，下端带钩",
+  "role": "表示钩取、牵引一类动作义，或与弯钩状器物相关",
+  "visual_form": "甲骨文中该部件多作一竖下垂而末端微屈成钩的笔形，整体细长而带钩势",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "亅"
+  ],
+  "image": "semantics/radical_images/R259.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R260",
+  "radical": "尹",
+  "codepoint": "U+5C39",
+  "kind": "character",
+  "gloss": "手执权杖，管理事务",
+  "role": "表示手执权杖、治理事务，与主管官员和统治管理相关。",
+  "visual_form": "甲骨文中像一只手形的“又”抓握一根斜竖的权杖，整体呈手执器杖之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "伊"
+  ],
+  "image": "semantics/radical_images/R260.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R261",
+  "radical": "克",
+  "codepoint": "U+514B",
+  "kind": "character",
+  "gloss": "杀人祭天，以除天灾",
+  "role": "表示杀人剔肉祭天、祈求消除天灾之义。",
+  "visual_form": "甲骨文像一个张大嘴巴惨叫、身体蜷缩的人形，有时在人形上方再加血滴。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "克"
+  ],
+  "image": "semantics/radical_images/R261.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R262",
+  "radical": "囟",
+  "codepoint": "U+56DF",
+  "kind": "character",
+  "gloss": "注：古籍多以“細”代替“囟”。古籍有时也假借“囟”代替字形相近的“”（脑",
+  "role": "表示头顶囟门、脑盖等头部部位，也可泛指与头部相关的形象。",
+  "visual_form": "甲骨文字形像细丝纵横交错后缠成一团，整体近菱形或椭圆形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "兒"
+  ],
+  "image": "semantics/radical_images/R262.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R263",
+  "radical": "兩",
+  "codepoint": "U+5169",
+  "kind": "character",
+  "gloss": "开口朝下的框形内含入形（两之初文）",
+  "role": "表示成双、并列或与数量二相关的意义。",
+  "visual_form": "甲骨文中该部件多作左右对称之形，上部像横画或框形支撑，下部并列两组斜短笔，显出两物相对的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "兩"
+  ],
+  "image": "semantics/radical_images/R263.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R264",
+  "radical": "弗",
+  "codepoint": "U+5F17",
+  "kind": "character",
+  "gloss": "捆绑矛枪、干戈，休战养息",
+  "role": "表示捆绑兵械、休战养息之义，与用绳束缚箭矛干戈相关。",
+  "visual_form": "甲骨文中像中部并列竖画夹着横向束缚之形，整体呈以绳索捆扎杆状兵械的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "刜"
+  ],
+  "image": "semantics/radical_images/R264.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R265",
+  "radical": "豖",
+  "codepoint": "U+8C56",
+  "kind": "character",
+  "gloss": "豖豖 豖，豕绊足行豖豖。——《说文 • 豕部》 豖，从豕，系二足，指事。",
+  "role": "表示将猪腿捆绑、使其只能小步行走的状态，与猪被绊足而笨拙行走相关。",
+  "visual_form": "字形大体像“豕”，并在前腿位置加出短竖或系缚记号，突出两足被束联的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "剢"
+  ],
+  "image": "semantics/radical_images/R265.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R266",
+  "radical": "鼻",
+  "codepoint": "U+9F3B",
+  "kind": "character",
+  "gloss": "脸部中央突出的呼吸器官",
+  "role": "表示与鼻子、嗅觉或割鼻等鼻部行为相关。",
+  "visual_form": "甲骨文像脸部正中央突出的鼻子，其后增加似蛇信的短笔以提示感觉功能。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "劓"
+  ],
+  "image": "semantics/radical_images/R266.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R267",
+  "radical": "卌",
+  "codepoint": "U+534C",
+  "kind": "character",
+  "gloss": "四十的合书，四个\"十\"字竖笔下端相连",
+  "role": "数词，表示四十，为“四”“十”的合书，多独用。",
+  "visual_form": "甲骨文中作四道竖笔并列，下端以横向或弧形笔画相连。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "卌"
+  ],
+  "image": "semantics/radical_images/R267.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R268",
+  "radical": "畢",
+  "codepoint": "U+7562",
+  "kind": "character",
+  "gloss": "长柄田网，田猎时捕捉鸟兽的网具",
+  "role": "作构件时表示田猎用的长柄网具，与捕捉、掩取义相关。",
+  "visual_form": "甲骨文中像带长柄的网，网头在上、柄在下，柄上或有横臂。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "卓"
+  ],
+  "image": "semantics/radical_images/R268.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R269",
+  "radical": "右",
+  "codepoint": "U+53F3",
+  "kind": "character",
+  "gloss": "右手形，\"又\"的方位变体，表以手扶助、佑助之义",
+  "role": "作构件时表示以手施加动作，与扶助、开启等手部动作相关。",
+  "visual_form": "甲骨文中作侧视的手形，以三指代五指，位于字的一侧。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "启"
+  ],
+  "image": "semantics/radical_images/R269.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R270",
+  "radical": "亚",
+  "codepoint": "U+4E9A",
+  "kind": "character",
+  "gloss": "堆叠陪葬品的帝王大墓，仿照帝王生前宫殿建造的“第二宫殿”",
+  "role": "与帝王大墓、冥宫式陪葬结构相关。",
+  "visual_form": "甲骨文中像中央一处主墓室、四周对称分布配殿或小墓室的方框式构形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "噎"
+  ],
+  "image": "semantics/radical_images/R270.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R271",
+  "radical": "墨",
+  "codepoint": "U+58A8",
+  "kind": "character",
+  "gloss": "松烟灰制成的黑色泥块状颜料",
+  "role": "表示黑色颜料、黑泥之义，与书写用墨相关。",
+  "visual_form": "字形可看作上部为表黑色的“黑”、下部为“土”，整体呈上下组合。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "墨"
+  ],
+  "image": "semantics/radical_images/R271.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R272",
+  "radical": "壺",
+  "codepoint": "U+58FA",
+  "kind": "character",
+  "gloss": "壶形容器，尖盖、鼓腹带横耳、圈足",
+  "role": "表示与容器、盛装器物相关。",
+  "visual_form": "甲骨文中该部件多像一件腹部鼓起、口部较收、整体近对称的器皿形，外轮廓明显。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "壺"
+  ],
+  "image": "semantics/radical_images/R272.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R273",
+  "radical": "夭",
+  "codepoint": "U+592D",
+  "kind": "character",
+  "gloss": "女子妖娆起舞",
+  "role": "表示女子妖娆起舞，与徒手舞蹈和舞姿动作相关。",
+  "visual_form": "甲骨文字形像一个人舞动两臂而起舞的样子，整体呈人形舒展姿态。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "夭"
+  ],
+  "image": "semantics/radical_images/R273.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R274",
+  "radical": "𦣞",
+  "codepoint": "U+268DE",
+  "kind": "character",
+  "gloss": "梳篦之形，竖置、齿纹密布（姬所从）",
+  "role": "表示胸部或乳房丰隆的身体特征，与女性体貌之美相关。",
+  "visual_form": "甲骨文字形大致像胸前左右并列的两处隆起，笔画简短而成对呼应。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "姬"
+  ],
+  "image": "semantics/radical_images/R274.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R275",
+  "radical": "妾",
+  "codepoint": "U+59BE",
+  "kind": "character",
+  "gloss": "被被剥夺自由、被迫为他人服务的女子",
+  "role": "表示受罚后失去自由、被迫服事他人的女子或女奴一类意义。",
+  "visual_form": "甲骨文中该部件上部像“辛”形刑具，下部像“女”形人体，呈上下组合的字形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "婢"
+  ],
+  "image": "semantics/radical_images/R275.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R276",
+  "radical": "枼",
+  "codepoint": "U+67BC",
+  "kind": "character",
+  "gloss": "注：古籍多以“葉”代替“枼”和“楪”。 枼，楄也；枼，薄也。——《说文",
+  "role": "表示与树叶、草木叶片及薄片、轻薄之义相关。",
+  "visual_form": "甲骨文字形像一根主干上分出枝条，枝端密生叶片，整体呈树木枝叶繁茂之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "媟"
+  ],
+  "image": "semantics/radical_images/R276.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R277",
+  "radical": "戠",
+  "codepoint": "U+6220",
+  "kind": "character",
+  "gloss": "注：“戠”是“識”（识）的本字；古籍多以“識”代“戠”。 戠，职识字从此",
+  "role": "表示辨识、识别武器归属或相关标志",
+  "visual_form": "甲骨文字形由表示言说的部分与戈形武器组合，呈一侧似戈、一侧似言的合体结构",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "嬂"
+  ],
+  "image": "semantics/radical_images/R277.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R278",
+  "radical": "先",
+  "codepoint": "U+5148",
+  "kind": "character",
+  "gloss": "走在他人前面",
+  "role": "表示抢先前进、走在他人前面并先到之义，与移动、在前相关。",
+  "visual_form": "甲骨文字形上部像省写的人形，下部像“之”所示的腿脚或脚趾，整体呈人迈步向前的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "宪"
+  ],
+  "image": "semantics/radical_images/R278.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R279",
+  "radical": "丵",
+  "codepoint": "U+4E35",
+  "kind": "character",
+  "gloss": "注：古籍多以“撲”代替“菐”和“丵”。",
+  "role": "表示手持多齿勾杀武器、冲锋搏杀之义。",
+  "visual_form": "甲骨文中像上部多齿尖刃成丛并列竖出、下部似有持握之形，整体呈多齿利器的样子。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "對"
+  ],
+  "image": "semantics/radical_images/R279.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R280",
+  "radical": "毛",
+  "codepoint": "U+6BDB",
+  "kind": "character",
+  "gloss": "地上长草",
+  "role": "表示地上长草、草木丛生之义，后也常与毛发、兽毛相关。",
+  "visual_form": "甲骨文里像几簇细草或细毛自下而上分叉伸出，下部常见着地的基形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "尾"
+  ],
+  "image": "semantics/radical_images/R280.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R281",
+  "radical": "巫",
+  "codepoint": "U+5DEB",
+  "kind": "character",
+  "gloss": "通神者以奇巧法器祝祷降神",
+  "role": "表示手持巧具祝祷降神的通神者，或与巫祝、降神祭祀相关。",
+  "visual_form": "甲骨文多写作一“工”旁配一“又”作持握之形，或并列两个“工”状巧具，像祭祀时手持法器施术。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "巫"
+  ],
+  "image": "semantics/radical_images/R281.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R282",
+  "radical": "币",
+  "codepoint": "U+5E01",
+  "kind": "character",
+  "gloss": "古人作为高级赠品的小块绣帛",
+  "role": "表示小块丝帛、珍贵礼物或财货，与作为高级赠品的精致绣帛相关。",
+  "visual_form": "字形可抓住“巾”形下垂的帛布轮廓，并在上方加一短撇作指事，整体像上有记号、下有垂布的小块丝帛。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "帀"
+  ],
+  "image": "semantics/radical_images/R282.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R283",
+  "radical": "帶",
+  "codepoint": "U+5E36",
+  "kind": "character",
+  "gloss": "束带之形，中有交结、上有竖饰、下垂佩巾",
+  "role": "表示束系、佩带之物，与腰带、缠束或系连相关。",
+  "visual_form": "甲骨文中该部件多像一条居中的带身，两侧或下方伸出短画或垂饰，整体有系带悬垂之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "帶"
+  ],
+  "image": "semantics/radical_images/R283.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R284",
+  "radical": "廿",
+  "codepoint": "U+5EFF",
+  "kind": "character",
+  "gloss": "注：“廿”只见于古文；现代汉语多以词组“二十”代替单字的“廿”。 廿二日",
+  "role": "表示二十、两个十累加的数义",
+  "visual_form": "甲骨文中像两根并列的纪事绳子，呈两条竖线并列的笔画形态",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "廿"
+  ],
+  "image": "semantics/radical_images/R284.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R285",
+  "radical": "弋",
+  "codepoint": "U+5F0B",
+  "kind": "character",
+  "gloss": "尾端系绳的木制短箭",
+  "role": "表示与尾端系绳、带倒钩短箭一类捕猎工具相关。",
+  "visual_form": "甲骨文中像一支带倒钩的短箭，下端加圆圈或简化符号表示系束之绳。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "弋"
+  ],
+  "image": "semantics/radical_images/R285.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R286",
+  "radical": "缠绕符",
+  "codepoint": null,
+  "kind": "symbol",
+  "gloss": "螺旋缠绕笔画，象绳索缠绕于主体之形（如弔象人身缠矰缴）",
+  "role": "作构件时表示绳索、矰缴缠绕于主体之上，与缠绕、系缚义相关，不单独成字。",
+  "visual_form": "甲骨文中作8字形的双环曲笔，绕于主体构件的中下部，尾端向外曳出。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "弔"
+  ],
+  "image": "semantics/radical_images/R286.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R287",
+  "radical": "穴室符",
+  "codepoint": null,
+  "kind": "symbol",
+  "gloss": "有出入口的穴室、通道之形（如复象城邑通道，往来出入）",
+  "role": "作构件时表示有出入口的居室或通道，与往来、出入义相关。",
+  "visual_form": "甲骨文中作纵置的长方形室形，两端各有出口，或中间分为数室。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "复"
+  ],
+  "image": "semantics/radical_images/R287.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R288",
+  "radical": "齿刀",
+  "codepoint": null,
+  "kind": "symbol",
+  "gloss": "带齿刃的刀具之形，纵置、上端有环形曲首（徵所从）",
+  "role": "作构件时表示带齿刃的刀类器具，不单独成字。",
+  "visual_form": "甲骨文中作纵置的刀形，刃部带齿，上端有环形或弯曲的刀首。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "徵"
+  ],
+  "image": "semantics/radical_images/R288.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R289",
+  "radical": "戊",
+  "codepoint": "U+620A",
+  "kind": "character",
+  "gloss": "戈、斧组合的长柄武器",
+  "role": "表示长柄武器，与戈、斧组合的威猛兵器相关。",
+  "visual_form": "甲骨文字形像一件长柄兵器，一侧见戈形斜刃，另一侧配有战斧形部件。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "戊"
+  ],
+  "image": "semantics/radical_images/R289.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R290",
+  "radical": "或",
+  "codepoint": "U+6216",
+  "kind": "character",
+  "gloss": "军队守卫的一方疆域",
+  "role": "表示军队守卫的一方疆域，与武力守城、邦域边防相关",
+  "visual_form": "甲骨文中像城郭形的围框内配一戈，呈现以武器守卫城邑的字形特征",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "或"
+  ],
+  "image": "semantics/radical_images/R290.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R291",
+  "radical": "倒三角符",
+  "codepoint": null,
+  "kind": "symbol",
+  "gloss": "倒置三角形笔画单元，尖端朝下的楔形符号",
+  "role": "作构件时为附加的标识性符号，不单独成字，所表意义待考。",
+  "visual_form": "甲骨文中作尖端朝下的倒置三角形，上接一横画。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "戠"
+  ],
+  "image": "semantics/radical_images/R291.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R292",
+  "radical": "拘",
+  "codepoint": "U+62D8",
+  "kind": "character",
+  "gloss": "逮捕，捆绑嫌犯，看押",
+  "role": "表示逮捕、捆绑、看押等意义相关。",
+  "visual_form": "字形由“手”与“句”组合，呈手部抓取并加以纠结缠束的形态特征。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "拘"
+  ],
+  "image": "semantics/radical_images/R292.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R293",
+  "radical": "斝",
+  "codepoint": "U+659D",
+  "kind": "character",
+  "gloss": "斝耳 斝彝 / 彝斝 玉斝 樽斝 翠斝 走斝传觞 走斝飞觞 飞觥献斝 飞",
+  "role": "表示与斝这种用于温酒的一耳两柱三足青铜爵、酒器有关。",
+  "visual_form": "甲骨文字形像一个鼎状圆口盛器，口沿上竖着两根小柱，柱顶微鼓，器内常加一点指示酒液。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "斝"
+  ],
+  "image": "semantics/radical_images/R293.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R294",
+  "radical": "每",
+  "codepoint": "U+6BCF",
+  "kind": "character",
+  "gloss": "欣赏、崇拜生育率高的妇女",
+  "role": "表示多产而受欣赏、崇拜的妇女，并与生育、繁盛相关。",
+  "visual_form": "上部像“美”省写后的一枝花枝，后又可讹简为“屮”或“十”，下部像“母”形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "晦"
+  ],
+  "image": "semantics/radical_images/R294.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R295",
+  "radical": "曲",
+  "codepoint": "U+66F2",
+  "kind": "character",
+  "gloss": "将烧软的竹子揉折变弯，制造弧形结构 qū",
+  "role": "表示弯曲、揉折成弧形；与将竹子烧软后折弯成形相关。",
+  "visual_form": "甲骨文字形像一截竹子被揉折成直角，呈明显转折的弯曲轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "曲"
+  ],
+  "image": "semantics/radical_images/R295.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R296",
+  "radical": "元",
+  "codepoint": "U+5143",
+  "kind": "character",
+  "gloss": "天地之始，混沌太初",
+  "role": "表示天地之始、混沌太初，与你象的、时间性的、整体性的起始相关。",
+  "visual_form": "甲骨文中像人的上方加一表示“上”或“天”的符号，呈现人处于上方天空之下的字形特征。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "朊"
+  ],
+  "image": "semantics/radical_images/R296.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R297",
+  "radical": "夊",
+  "codepoint": "U+590A",
+  "kind": "character",
+  "gloss": "注：“夊”（suī）只作为构字边旁存在，鲜见作为单独字形流通。 夊，行迟",
+  "role": "表示缓慢行走、反向后退以及恭敬顺服、安定等意义相关。",
+  "visual_form": "甲骨文字形近倒写的“止”，像一只反向而行的脚，作“夊”时捺笔上端另有小出头以区别于“夂”。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "朘"
+  ],
+  "image": "semantics/radical_images/R297.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R298",
+  "radical": "比",
+  "codepoint": "U+6BD4",
+  "kind": "character",
+  "gloss": "两人并肩挨着",
+  "role": "表示两人并肩相挨、关系密近相关。",
+  "visual_form": "甲骨文像两个人并列而立，左右并排，形体与“从”相似但作相向并肩之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "毖"
+  ],
+  "image": "semantics/radical_images/R298.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R299",
+  "radical": "氏",
+  "codepoint": "U+6C0F",
+  "kind": "character",
+  "gloss": "远古相同血缘的宗族标记符号，以免同族通婚",
+  "role": "表示同父系血缘的宗族标记，与辨识同族、避免同族通婚相关。",
+  "visual_form": "字形与“以”同源而更简化，整体像一条弯曲下垂的主笔带回折之势。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "氏"
+  ],
+  "image": "semantics/radical_images/R299.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R300",
+  "radical": "求",
+  "codepoint": "U+6C42",
+  "kind": "character",
+  "gloss": "穿上毛皮外衣",
+  "role": "表示穿上毛皮外衣，与毛皮衣着、御寒生存相关。",
+  "visual_form": "甲骨文像一只手抓着倒写的“毛”，以手揪持毛皮大衣的形态示意其义。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "求"
+  ],
+  "image": "semantics/radical_images/R300.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R301",
+  "radical": "罙",
+  "codepoint": "U+7F59",
+  "kind": "character",
+  "gloss": "注：作为动词时，古籍多以“探”代替“𥥍”、“𢲘”、“穼”、“罙”；作为形",
+  "role": "表示深入洞穴探察、追索暗流，并由此引申为幽深、深远之义。",
+  "visual_form": "像上有穴口、下部附着探求之形并带点画表示小水的复合字形，整体呈入穴探察之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "深"
+  ],
+  "image": "semantics/radical_images/R301.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R302",
+  "radical": "粦",
+  "codepoint": "U+7CA6",
+  "kind": "character",
+  "gloss": "注：“粦”作为单纯字件后，加“火”另造“燐”代替。 燐，今作“粦”。——",
+  "role": "表示磷火、鬼火一类在夜间闪烁游动的微光。",
+  "visual_form": "甲骨文字形像一个张臂分腿的人形，身旁缀有几笔细小火点，呈火星微闪之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "潾"
+  ],
+  "image": "semantics/radical_images/R302.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R303",
+  "radical": "爾",
+  "codepoint": "U+723E",
+  "kind": "character",
+  "gloss": "丝络交织之形，尖首朝上、横档居中、丝缕下垂",
+  "role": "表示细密分列之状，或与近称指示、繁缛陈设相关",
+  "visual_form": "甲骨文中该部件多像中心一竖或主体两侧分出多条短画，呈左右对称、细笔散列的形态",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "爾"
+  ],
+  "image": "semantics/radical_images/R303.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R304",
+  "radical": "橐",
+  "codepoint": "U+6A50",
+  "kind": "character",
+  "gloss": "古代可以束口的装行的大袋子",
+  "role": "表示与囊袋、装载行李的器物相关。",
+  "visual_form": "甲骨文字形像一个装有物品、可束口的大袋子，底端露出半截木形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "狼"
+  ],
+  "image": "semantics/radical_images/R304.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R305",
+  "radical": "󿴙",
+  "codepoint": "U+FFD19",
+  "kind": "private-use",
+  "gloss": "琴瑟弦轸之形，横笔端部卷曲（瑟所从；形义存疑，待考）",
+  "role": "表示/与弦乐器或拨弦发声相关，作为构字部件时大概提示字义与乐器形制、琴瑟一类器物有关。",
+  "visual_form": "甲骨文中该部件可低置信地理解为由数条较平行的细长笔画配合横向构件组成，略像并列的弦与其所依附的器身。",
+  "uncertain": true,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "瑟"
+  ],
+  "image": "semantics/radical_images/R305.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R306",
+  "radical": "十",
+  "codepoint": "U+5341",
+  "kind": "character",
+  "gloss": "打满了结的纪事绳子",
+  "role": "表示满数、全数，或与结绳纪事、计数相关。",
+  "visual_form": "甲骨文像一根垂悬的绳子，线上以圆点或短横表示绳结。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "甲"
+  ],
+  "image": "semantics/radical_images/R306.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R307",
+  "radical": "囿",
+  "codepoint": "U+56FF",
+  "kind": "character",
+  "gloss": "古代帝王游猎的庄园",
+  "role": "表示有围垣的苑园或帝王游猎庄园，与围栏、园囿、蓄养活动相关",
+  "visual_form": "甲骨文中像封闭式墙垣之内配以草木或成丛林木，呈现四周围合、内部繁茂的形态",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "畜"
+  ],
+  "image": "semantics/radical_images/R307.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R308",
+  "radical": "癸",
+  "codepoint": "U+7678",
+  "kind": "character",
+  "gloss": "用仪器手工测量精确方位",
+  "role": "表示用仪器手工测量精确方位。",
+  "visual_form": "甲骨文字形像纵横交错的“乂”形，中间交叉，四个方位常加短横指事符号。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "癸"
+  ],
+  "image": "semantics/radical_images/R308.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R309",
+  "radical": "皃",
+  "codepoint": "U+7683",
+  "kind": "character",
+  "gloss": "/ 才皃 体皃 状皃颜皃 皃，颂仪也。貌，籀文皃。——《说文 • 皃部》",
+  "role": "表示与人的头部形貌、外貌特征相关，源于老人头部长而白的须发表意。",
+  "visual_form": "甲骨文字形像“白”与“人”组合，上部示白色须发，下部示人体，突出老人头部长而白的形象。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "皃"
+  ],
+  "image": "semantics/radical_images/R309.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R310",
+  "radical": "皇",
+  "codepoint": "U+7687",
+  "kind": "character",
+  "gloss": "头戴金制闪光冠冕的帝王",
+  "role": "表示帝王、王冠或至尊荣耀相关的意义。",
+  "visual_form": "甲骨文中它像一顶上部向外散发光芒的冠帽，帽下有明显垂饰，部分字形还加一横写的“王”。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "皇"
+  ],
+  "image": "semantics/radical_images/R310.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R311",
+  "radical": "祗",
+  "codepoint": "U+7957",
+  "kind": "character",
+  "gloss": "双膝双手着地，低头祭拜地神",
+  "role": "表示祭拜地神、恭敬致拜的动作，与跪地俯首敬拜相关",
+  "visual_form": "甲骨文中像一个低头的人形，双膝着地，双手前撑，呈俯伏致敬之状",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "祗"
+  ],
+  "image": "semantics/radical_images/R311.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R312",
+  "radical": "兄",
+  "codepoint": "U+5144",
+  "kind": "character",
+  "gloss": "祭祀时祝祷的族长",
+  "role": "表示祭祀时祝祷的主祝者，与祝祷、祭祀相关。",
+  "visual_form": "甲骨文像上部一“口”配下部人形，人作挥手舞动之状，后简写成带“口”的人形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "稷"
+  ],
+  "image": "semantics/radical_images/R312.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R313",
+  "radical": "舀",
+  "codepoint": "U+8200",
+  "kind": "character",
+  "gloss": "用盛器将臼中舂好的谷物掏出来",
+  "role": "表示从石臼中掏取舂好谷物的动作，与舂捣后取出谷米相关。",
+  "visual_form": "甲骨文中该部件可理解为上部像爪手、下部像臼形器，组合成把手伸入器中掏取之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "稻"
+  ],
+  "image": "semantics/radical_images/R313.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R314",
+  "radical": "稻穗符",
+  "codepoint": null,
+  "kind": "symbol",
+  "gloss": "稻穗形状",
+  "role": "作构件时表示禾稻成熟下垂的穗，与禾谷、成熟义相关。",
+  "visual_form": "甲骨文中作顶端弯曲下垂的穗形，带短小的穗粒笔画。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "穆"
+  ],
+  "image": "semantics/radical_images/R314.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R315",
+  "radical": "乍",
+  "codepoint": "U+4E4D",
+  "kind": "character",
+  "gloss": "用刀斧削砍木头，制作器物",
+  "role": "表示制作器物、以刀斧砍斫削刻木材的动作；与人为加工创制相关",
+  "visual_form": "甲骨文中像刀形匠具配合纵横刻纹，有的刀形上方另加一个缺口以示砍斫",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "笮"
+  ],
+  "image": "semantics/radical_images/R315.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R316",
+  "radical": "熊",
+  "codepoint": "U+718A",
+  "kind": "character",
+  "gloss": "善于爬树泅水和直立行走的全能型冬眠性大型食肉猛兽，古人常以火攻围猎",
+  "role": "表示熊这种善爬树、能泅水、会冬眠的大型食肉猛兽，也与熊类猛兽之义相关。",
+  "visual_form": "甲骨文字形像一只张着大嘴的猛兽，上部突出兽口，下部以三个爪形和一个止形写出利爪。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "羆"
+  ],
+  "image": "semantics/radical_images/R316.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R317",
+  "radical": "羽",
+  "codepoint": "U+7FBD",
+  "kind": "character",
+  "gloss": "覆盖鸟类体表轻韧防水、护身保温的翎毛",
+  "role": "表示鸟的翎毛及其覆盖体表、轻韧防水并能护身保温的器官。",
+  "visual_form": "甲骨文字形像鸟羽，常画出羽轴与两侧羽枝，有的在下端加羽根，并以重复结构表现羽毛繁多。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "習"
+  ],
+  "image": "semantics/radical_images/R317.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R318",
+  "radical": "耒",
+  "codepoint": "U+8012",
+  "kind": "character",
+  "gloss": "手扶犁耙，翻土耕地",
+  "role": "表示手扶犁耙翻土耕地，与耕作、整地等农事活动相关。",
+  "visual_form": "字形像一件下接长柄、前端并列伸出数个短齿的木制耙子，整体呈多齿农具的轮廓。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "耤"
+  ],
+  "image": "semantics/radical_images/R318.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R319",
+  "radical": "肩",
+  "codepoint": "U+80A9",
+  "kind": "character",
+  "gloss": "由大块骨骼和大块肌群构成的、富于战斗力的身体器官",
+  "role": "表示肩部这一由大块骨骼和大块肌群构成的身体器官，与肩背、骨肉和持械击打所体现的力量相关。",
+  "visual_form": "甲骨文字形像一块有分杈的大骨头，有的还画出大块胛骨及其上杈生的骨骼。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "肩"
+  ],
+  "image": "semantics/radical_images/R319.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R320",
+  "radical": "复",
+  "codepoint": "U+590D",
+  "kind": "character",
+  "gloss": "往返于城门",
+  "role": "表示往返、回返或出入城门这一类意义。",
+  "visual_form": "甲骨文字形像中间是城邑，南北两端各有瓮城，旁边加一个倒写的“止”形“夂”表示前来往返。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "腹"
+  ],
+  "image": "semantics/radical_images/R320.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R321",
+  "radical": "余",
+  "codepoint": "U+4F59",
+  "kind": "character",
+  "gloss": "单柱、无壁的尖顶茅屋",
+  "role": "表示单柱无壁的尖顶茅屋一类简易建筑，也常与棚舍、居舍等建筑意义相关。",
+  "visual_form": "甲骨文字形上部像尖圆屋顶，下部像一根房柱和横梁，整体如单柱支起的尖顶棚屋，有时屋顶写作“宀”。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "舍"
+  ],
+  "image": "semantics/radical_images/R321.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R322",
+  "radical": "虹",
+  "codepoint": "U+8679",
+  "kind": "character",
+  "gloss": "虹弧 虹霓 虹圈 虹吸现象 / 彩虹 飞虹 天虹 虹，螮蝀也，状似虫。—",
+  "role": "表示与雨后天空出现的虹霓、彩虹等天象相关，并带有巨大虫龙的神异意味。",
+  "visual_form": "甲骨文字形像腰腹拱起的双头神龙，整体呈弧拱状，两端各有张口。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "虹"
+  ],
+  "image": "semantics/radical_images/R322.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R323",
+  "radical": "蝠",
+  "codepoint": "U+8760",
+  "kind": "character",
+  "gloss": "蝠蛇 / 蝙蝠 果蝠 狐蝠 血蝠 蝙蝠扇 蝙蝠衫 红蝙蝠 蝠，蝙蝠。服翼",
+  "role": "表示蝙蝠、飞鼠一类宽翼夜行的翼手动物；与展翼飞行的哺乳动物相关。",
+  "visual_form": "甲骨文字形像一只大目、宽翼张开、下有两足的动物，整体呈展翼而立之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "蝠"
+  ],
+  "image": "semantics/radical_images/R323.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R324",
+  "radical": "豰",
+  "codepoint": "U+8C70",
+  "kind": "character",
+  "gloss": "小豕类兽形，上有分叉竖笔、尖顶框状躯体、下接足笔（形义存疑，待考）",
+  "role": "表示与谷壳、外皮包裹之类意义相关，常可引申为外壳或包裹层一类表义线索",
+  "visual_form": "甲骨文中该部件字形大致像外部包围而内含实形的构造，笔画较收束，带有壳体包裹感",
+  "uncertain": true,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "豰"
+  ],
+  "image": "semantics/radical_images/R324.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R325",
+  "radical": "貞",
+  "codepoint": "U+8C9E",
+  "kind": "character",
+  "gloss": "方鼎之形，卜辞借鼎为贞，表卜问求定之义",
+  "role": "多独用，卜辞中借鼎形表示卜问、贞问。",
+  "visual_form": "甲骨文中像方鼎之形，上有两耳，中为方腹，下有足。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "貞"
+  ],
+  "image": "semantics/radical_images/R325.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R326",
+  "radical": "襾",
+  "codepoint": "U+897E",
+  "kind": "character",
+  "gloss": "襾，覆也。——《说文 • 襾部》",
+  "role": "表示覆盖、罩盖之义，与覆蔽或上覆之物相关。",
+  "visual_form": "甲骨文中该部件像一个上覆的罩盖，外形近横向展开的盖体，上有可提拿的提手。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "賈"
+  ],
+  "image": "semantics/radical_images/R326.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R327",
+  "radical": "夂",
+  "codepoint": "U+5902",
+  "kind": "character",
+  "gloss": "夂，从后至也。——《说文 • 夂部》",
+  "role": "表示与反向行进、恭敬后退相关。",
+  "visual_form": "甲骨文像倒写的“止”字，呈反向足形，末笔下捺而上端不出头。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "踊"
+  ],
+  "image": "semantics/radical_images/R327.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R328",
+  "radical": "甫",
+  "codepoint": "U+752B",
+  "kind": "character",
+  "gloss": "盆栽花草，观赏盆景",
+  "role": "表示盆栽的单株花草、盆景，与栽植观赏植物相关",
+  "visual_form": "甲骨文像盆中栽一株植物，常见下部为有提耳或盛土的陶盆，上部为屮形草木，有时加止表示可移动",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "逋"
+  ],
+  "image": "semantics/radical_images/R328.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R329",
+  "radical": "冓",
+  "codepoint": "U+5193",
+  "kind": "character",
+  "gloss": "注：当“冓”作为单纯字件后，篆文再加“水”另造“溝”代替。 古籍有时假借",
+  "role": "表示交接、交会或两相对置相关。",
+  "visual_form": "甲骨文像两个方向相反、相对并列的鱼笼，呈对交连接之形。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "遘"
+  ],
+  "image": "semantics/radical_images/R329.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R330",
+  "radical": "釆",
+  "codepoint": "U+91C6",
+  "kind": "character",
+  "gloss": "兽蹄爪印之形，四点象爪瓣分张，表辨别之义",
+  "role": "表示兽类足迹，引申为辨别、分辨之义。",
+  "visual_form": "甲骨文中作十字交叉的笔画，四角各有一点，像兽爪的掌与爪瓣。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "釆"
+  ],
+  "image": "semantics/radical_images/R330.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R331",
+  "radical": "妻",
+  "codepoint": "U+59BB",
+  "kind": "character",
+  "gloss": "男子抢掠女子，强婚生育",
+  "role": "表示抢掠女子、强婚婚育之义，与婚配、生育相关。",
+  "visual_form": "甲骨文中像一侧为女子生育形、另一侧为手抓取之形的左右组合。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "霋"
+  ],
+  "image": "semantics/radical_images/R331.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R332",
+  "radical": "非",
+  "codepoint": "U+975E",
+  "kind": "character",
+  "gloss": "责难、诋毁",
+  "role": "表示相背、排斥、责难之义，与观念冲突、互相诋毁相关",
+  "visual_form": "甲骨文字形像两个相背的人形，其头上各加一横作指事符号",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "非"
+  ],
+  "image": "semantics/radical_images/R332.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R333",
+  "radical": "包围圆",
+  "codepoint": null,
+  "kind": "symbol",
+  "gloss": "不规则圆形外廓，象面部轮廓等圆形包围结构（面所从）",
+  "role": "作构件时表示包围在外的圆形轮廓，如面部外廓，不单独成字。",
+  "visual_form": "甲骨文中作不规则的圆形或椭圆形外框，将其他构件包在其中。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "supplemented",
+   "visual_form": "supplemented"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "面"
+  ],
+  "image": "semantics/radical_images/R333.png",
+  "image_kind": "symbol"
+ },
+ {
+  "id": "R334",
+  "radical": "馘",
+  "codepoint": "U+9998",
+  "kind": "character",
+  "gloss": "割下死敌的耳朵或头颅以表战功 guó",
+  "role": "表示斩获敌首或割取敌耳以记战功，与战争俘获和军功凭证相关。",
+  "visual_form": "甲骨文中像以武器配合耳形的组合，整体呈一侧为戈形、一侧为耳形的构件特征。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "馘"
+  ],
+  "image": "semantics/radical_images/R334.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R335",
+  "radical": "習",
+  "codepoint": "U+7FD2",
+  "kind": "character",
+  "gloss": "羽翎纹之形（习之初文，象鸟数飞振羽）",
+  "role": "表示与鸟羽反复振动、练习之义相关，也可引申为驯习、熟习一类意义",
+  "visual_form": "甲骨文中该部件多像上下分列的羽翅之形，笔画短斜而对称，呈羽饰反复叠置的样貌",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "騽"
+  ],
+  "image": "semantics/radical_images/R335.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R336",
+  "radical": "鬯",
+  "codepoint": "U+9B2F",
+  "kind": "character",
+  "gloss": "古代用香料调制的高级美酒",
+  "role": "表示用香料调制的酒，作为构字部件时与芳香祭酒、香酒之义相关",
+  "visual_form": "甲骨文像一个高脚酒杯中置小香囊，有的字形还加系绳悬吊之状",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "鬯"
+  ],
+  "image": "semantics/radical_images/R336.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R337",
+  "radical": "黹",
+  "codepoint": "U+9EF9",
+  "kind": "character",
+  "gloss": "古代装饰流苏、带有挂扣的精致腰带",
+  "role": "表示与装饰流苏、带有挂扣的精致腰带相关。",
+  "visual_form": "甲骨文字形像一条下垂且弯曲的腰带，两端各有钩形挂扣，并见流苏下垂之状。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "黹"
+  ],
+  "image": "semantics/radical_images/R337.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R338",
+  "radical": "𠑹",
+  "codepoint": "U+20479",
+  "kind": "character",
+  "gloss": "方折框形，开口朝下、右上出长横（形义存疑，待考）",
+  "role": "表示人或人形，与人的动作、身份一类的意义相关。",
+  "visual_form": "甲骨文中该部件大致像一个侧立而微屈的人形，上部较紧，下部以分叉的笔画写出两腿。",
+  "uncertain": true,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𠑹"
+  ],
+  "image": "semantics/radical_images/R338.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R339",
+  "radical": "兮",
+  "codepoint": "U+516E",
+  "kind": "character",
+  "gloss": "吹号“嘘嘘”无力",
+  "role": "表示呼气无力、声音亏弱，与吹号气流不足相关",
+  "visual_form": "甲骨文中像号角形的“于”上方有两点指事符号，表示比“乎”少一点的气流标记",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𠣬"
+  ],
+  "image": "semantics/radical_images/R339.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R340",
+  "radical": "𡴘",
+  "codepoint": "U+21D18",
+  "kind": "character",
+  "gloss": "注：古籍多以“幸”代替“㚔”、“羍”、“𦍒”、“𡴘”。 𡴘，吉而免凶也。",
+  "role": "表示以颈枷、脚镣连锁囚犯的拘束刑具之义，与刑罚、防止死囚逃脱相关。",
+  "visual_form": "甲骨文字形上部像套于颈部的枷，中下部连出左右分张的脚镣形短笔，整体如脚颈相连的重锁。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𡴘"
+  ],
+  "image": "semantics/radical_images/R340.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R341",
+  "radical": "𡿪",
+  "codepoint": "U+21FEA",
+  "kind": "character",
+  "gloss": "凵形框上出三短竖，象水流壅出（川灾类）",
+  "role": "表示河川、水流或分条延展之物的意义，常与水道、流动相关。",
+  "visual_form": "甲骨文中多见为几笔并列的竖向曲线，线条细长而微弯，整体像分流的水道或丝缕。",
+  "uncertain": false,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𡿪"
+  ],
+  "image": "semantics/radical_images/R341.png",
+  "image_kind": "font"
+ },
+ {
+  "id": "R342",
+  "radical": "𣎴",
+  "codepoint": "U+233B4",
+  "kind": "character",
+  "gloss": "注：古籍多以“蘖”代替“”、“㮆”和“枿”。 ，古文。从木无头。——《说",
+  "role": "表示树木被截去顶梢后的余木、木桩及嫁接改木一类意义。",
+  "visual_form": "甲骨文字形像一株“木”的树梢被切除，树干直立、两侧伸枝而顶部平断无头。",
+  "uncertain": false,
+  "source": {
+   "gloss": "reference",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𣡌"
+  ],
+  "image": "semantics/radical_images/R342.png",
+  "image_kind": "drawn"
+ },
+ {
+  "id": "R343",
+  "radical": "𦟀",
+  "codepoint": "U+267C0",
+  "kind": "character",
+  "gloss": "弧形外廓内含曲笔（形义存疑，待考）",
+  "role": "与人体、肌肉或内脏一类意义相关，可能用来提示肉体性的类别特征。",
+  "visual_form": "甲骨文中该部件大概呈团块状或囊状外形，外围有包裹轮廓，内部带少量弯折或分叉笔画。",
+  "uncertain": true,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𦟀"
+  ],
+  "image": "semantics/radical_images/R343.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R344",
+  "radical": "𣎆",
+  "codepoint": "U+23386",
+  "kind": "character",
+  "gloss": "弧形外廓内含曲笔，与𦟀同形类（形义存疑，待考）",
+  "role": "表示/与某种具体器物或独体形象相关，但因仅见单例且缺乏现成材料，暂难确指其稳定表义功能",
+  "visual_form": "甲骨文中该部件字形应为相对独立的象形轮廓，笔画较简，呈凝缩的单体结构特征",
+  "uncertain": true,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𣎆"
+  ],
+  "image": "semantics/radical_images/R344.png",
+  "image_kind": "curated"
+ },
+ {
+  "id": "R345",
+  "radical": "𨪐",
+  "codepoint": "U+28A90",
+  "kind": "character",
+  "gloss": "器物之形，上两角上翘、中为横匣、下有圈足（形义存疑，待考）",
+  "role": "表示与金属器物或铸造加工相关的意义，具体所指待考。",
+  "visual_form": "甲骨文中该部件字形较繁，常见一条中轴竖笔贯穿，左右配以短横、点画和斜笔，整体近似古“金”类构形的繁化形态。",
+  "uncertain": true,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𨪐"
+  ],
+  "image": "semantics/radical_images/R345.png",
+  "image_kind": "rubbing"
+ },
+ {
+  "id": "R346",
+  "radical": "㠩",
+  "codepoint": "U+3829",
+  "kind": "character",
+  "gloss": "带足的凳形器（巟、荒所从字形；形义存疑，待考）",
+  "role": "表示与亡失、昏暗或荒忽一类意义相关，作构字部件时常偏向表义作用。",
+  "visual_form": "甲骨文中该部件常见为上部略张展、下部承接的简略轮廓，整体笔画不多而形态有散开下垂之感。",
+  "uncertain": true,
+  "source": {
+   "gloss": "supplemented",
+   "role": "reference-derived",
+   "visual_form": "reference-derived"
+  },
+  "n_characters": 1,
+  "n_instances": 1,
+  "examples": [
+   "𩢯"
+  ],
+  "image": "semantics/radical_images/R346.png",
+  "image_kind": "curated"
+ }
+]
