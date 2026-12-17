@@ -1,0 +1,347 @@
+﻿id,radical,codepoint,kind,gloss,role,visual_form,uncertain,n_characters,n_instances,examples,image,image_kind
+R001,又,U+53C8,character,右手，正面朝南时位于身体西侧的那只手,表示/与右手、手部动作相关，常由“右手”本义引申到持握、操作或劳作等意义。,甲骨文中像一只五指朝左的手，以三指代五指，整体呈右手之形。,False,255,320,㕢㘝㝡䢅農丞丮亂,semantics/radical_images/R001.png,font
+R002,口,U+53E3,character,嘴巴，人类进食、呼吸、发音的器官,表示嘴巴以及与进食、呼吸、发音相关的意义。,甲骨文中像人张开的嘴巴，常由几笔围出一个中间留空的口形轮廓。,False,162,187,㕣㕯㗊㠭展㴩㵢㺇,semantics/radical_images/R002.png,curated
+R003,丶,U+4E36,character,点画，短横点状指事符号，标示位置或加以强调,表示点示、标识或特定部位，与局部强调、物点标记相关。,甲骨文中该部件通常写作短小的一点或短促斜点，附着或点置于主体笔画旁。,False,84,176,丹亦介值助勞勺勿,semantics/radical_images/R003.png,drawn
+R004,人,U+4EBA,character,躬身垂臂的劳作者，会创造符号、自觉进化的动物,表示人及其劳作、行动等相关意义。,甲骨文像一个侧立的人形，身躯微弯，垂臂直立，显出臂与腿的轮廓。,False,132,147,㐱㦰亟人介从仲任,semantics/radical_images/R004.png,curated
+R005,屮,U+5C6E,character,注：古籍多以“艸”代替“屮”。 屮，古文或以为艸字。——《说文 • 屮部,表示草木初生，与植物、萌芽的草木相关。,甲骨文中像一根竖直嫩茎向上伸出，顶端左右对称叉生两片小叶。,False,85,139,㭉余刈匿南博告哭,semantics/radical_images/R005.png,curated
+R006,木,U+6728,character,扎根于土地的树,表示树木、木本植物，或与木材、伐木耕作等相关。,甲骨文像一棵树，上部伸出枝干，下部露出根系。,False,111,139,㭉㭒㴪䆁䢅農䮯乘,semantics/radical_images/R006.png,curated
+R007,止,U+6B62,character,张开五趾的脚掌,表示/与脚掌、脚趾及行止活动相关。,甲骨文像张开脚趾的脚掌剪影，常以三趾代五趾，趾端叉开。,False,110,127,㢟䂫䟴䠟䢔之企先,semantics/radical_images/R007.png,curated
+R008,水,U+6C34,character,峭壁上飞溅而下的山泉,表示水、液体或流涎等与水流相关的意义。,甲骨文像峭壁或山涧两侧凹凸，中间与两边有液滴或水流向下飞溅流泻的形状。,False,82,87,㳄㴪㵢兆尿溺㲻川,semantics/radical_images/R008.png,curated
+R009,女,U+5973,character,妇人，能生育、哺乳的人类中雌性,表示妇人、女性，或与女子身份、体貌相关。,甲骨文像一个屈膝跪坐、双手交叠于身前的人形，少数在头部加一短横作发簪标记。,False,82,82,㚤㚩姌㚵㚸㛝䋣乳,semantics/radical_images/R009.png,curated
+R010,卩,U+5369,character,注：在汉字字形中，“㔾”、“卩”、“卪”鲜见独立使用，多以字件形式出现在,表示受训领命者，也可与广义的“人”相关，常见于会义字中并引申出肃敬恭从、承命行事的意味。,甲骨文中像由“人”形分化出的跪坐或屈身人形，整体呈弯身垂臂、姿态恭顺的简化轮廓。,False,70,72,䀠丞丮令俔光免冕,semantics/radical_images/R010.png,curated
+R011,大,U+5927,character,顶天立地的成年人 dà,表示成年人，或与成人身体、人的动作相关。,甲骨文中像一个正立的人形，双臂左右张开、双腿分开，呈顶天立地之状。,False,66,69,䆁罩乘亢亦仄刖去,semantics/radical_images/R011.png,curated
+R012,宀,U+5B80,character,由墙体、屋顶、地板门面构成的房屋,表示与房屋、居处、覆盖空间相关。,甲骨文中像侧视房屋之形，两面立墙之上覆两坡斜顶，有时屋顶加一短竖表示烟囱。,False,67,67,㝡㝪㞤㢀冗宂叟叜,semantics/radical_images/R012.png,curated
+R013,隹,U+96B9,character,/ 斑隹 山隹 注：“隹”后来成为单纯字件，作为边旁，与“鸟字边”同义。,表示与鸟类、猛禽或驯养猎鸟相关。,甲骨文中的「隹」像一只喙尖翼长的鸟，字形常突出鸟的长翼、短尾和足爪，有的还特别强调利爪。,False,54,58,䍜䨊唯寉巂截𢧵椎,semantics/radical_images/R013.png,curated
+R014,一,U+4E00,character,最小原始单位，最小正整数,表示最初、单一和数之始，与原始单位、浑沌整体及最小正整数相关。,甲骨文中写作一条平直的横画，字形极简，呈单横线状的抽象符号。,False,45,57,㡭㲹一三主之二亟,semantics/radical_images/R014.png,curated
+R015,目,U+76EE,character,人的眼睛,表示眼睛、视觉、注视等相关意义。,甲骨文像人的眼睛外廓，整体呈眼形，中间以圆圈或圆点表示聚焦的黑瞳。,False,54,54,䀠䍡俔值冒勻夏夢,semantics/radical_images/R015.png,curated
+R016,幺,U+5E7A,character,单根的蚕丝,表示细小、丝缕之义，与单根蚕丝、纤细卷曲之物相关。,甲骨文字形像“丝”的一半，整体如一根卷曲的细丝线，笔画细长而回绕。,False,38,50,㡭䋙䋣䜌亂𤔔奚孫,semantics/radical_images/R016.png,drawn
+R017,丨,U+4E28,character,竖画，纵贯上下的指事笔画,表示竖立的线状物，与插立、贯穿或居中支撑的意义相关。,甲骨文中该部件通常写作一笔自上而下的竖直长画，线条简直而挺立。,False,49,50,兂十君吾城婢寇尹,semantics/radical_images/R017.png,curated
+R018,圆圈符,,symbol,环形圈状笔画符号，表器物的圆形部件、环状物或圆形轮廓,作构件时表示环状物、器物的圆形部分或被圈指的部位，多为象物或指示性的附加符号，不单独成字。,甲骨文中作一个闭合的小圆圈或椭圆圈，常附着于其他构件的顶端、中部或腹部。,False,30,42,㴩侜俞厀夬州弦徒,semantics/radical_images/R018.png,symbol
+R019,火,U+706B,character,物体燃烧而生的光焰,表示火焰、燃烧、照明或施刑等与火及其作用相关。,甲骨文中像下有圆洞状土坑、上有腾起热焰的象形，简体形常将热焰简化成人形。,False,35,42,光勞叟叜堇幽庶潦,semantics/radical_images/R019.png,curated
+R020,日,U+65E5,character,天宇中发光的天体，太阳,表示太阳、白昼发光天体及其运行状态，与天明、日出、日斜、季节时令等相关。,甲骨文字形多像一个圈形天体，或在圈内加一点、短横，亦有内外双圈以示发光光晕。,False,38,40,夏妟日旦昃昌昏昔,semantics/radical_images/R020.png,curated
+R021,戈,U+6208,character,戈矛 戈甲 / 干戈 止戈为武 化干戈为玉帛 戈，平头戟也。从弋、一，横,表示与兵器、武力征伐相关。,甲骨文中像一件长柄带横刃或钩刃的兵器，常见为直柄前端出刃的象形。,False,37,39,㚤㦰伐何咸城尗戈,semantics/radical_images/R021.png,curated
+R022,禾,U+79BE,character,结穗的谷类作物的总称,表示结穗的谷类作物，或与庄稼、生长、农时收获相关。,甲骨文中像一株庄稼，“木”形为植株，顶端或末稍有下垂的穗子，有时穗形简化为一曲笔。,False,33,39,䆁利剌厤姀委嫀季,semantics/radical_images/R022.png,curated
+R023,刀,U+5200,character,有锋刃的切割器具,表示与刀具及切割、砍斫、削刻等行为相关。,甲骨文字形像一把有锋刃的长柄刀具或兵器，锋刃与握柄分明，有的还画出握柄上的带扣。,False,38,38,㓞乍作刀刃分刖刜,semantics/radical_images/R023.png,curated
+R024,矢,U+77E2,character,尾部有双羽平衡的箭只,表示箭只，也与射猎、守候等用箭活动相关。,甲骨文字形像一支箭，前端尖锋明显，中间为直杆，尾部有燕尾状双羽，有的在箭杆中间加一短横。,False,33,38,䧅侯矦備医圅函夷,semantics/radical_images/R024.png,curated
+R025,彳,U+5F73,character,彳亍 蹇兮宕往；彳兮中辄。——汉 • 张衡《舞赋》 彳亍中辍。——潘岳《,表示供人行走的通道，也与小步缓行、往来行进相关。,字形大体像“行”字的左半边，笔画简短连属，近似人胫三节相连。,False,35,35,㢟㣙䢔侃俘巡延彶,semantics/radical_images/R025.png,curated
+R026,田,U+7530,character,阡陌纵横的农耕之地,表示阡陌纵横的农耕之地，与田地、耕作和农事相关。,甲骨文字形像田亩外廓内有纵横交叉的田埂分出方格，早期可见较繁的多格形，简化后常作外框中一纵一横。,False,32,34,㽙畯卑博叔周囿婢,semantics/radical_images/R026.png,curated
+R027,丁,U+4E01,character,竹木或金属制成的顶宽足尖的契子,表示钉楔之物，与竹木或金属制成、顶宽足尖的契子相关。,甲骨文字形多像一枚平放或竖立的楔钉，常写成上端较宽或呈方顶、下接一竖的形状。,False,30,34,丁公厷肱叔吕呂啚,semantics/radical_images/R027.png,curated
+R028,子,U+5B50,character,挥动两臂、尚不能独立活动的幼儿,表示幼儿、孩子，与包裹在襁褓中、挥动两臂、尚不能独立活动的婴幼儿相关。,甲骨文像幼儿的线描形，画出脑袋、头发、两臂和两脚，有的字形作两脚裹在襁褓中而露头挥臂之状。,False,28,30,乳侑俘保呈好子孕,semantics/radical_images/R028.png,curated
+R029,皿,U+76BF,character,/ 祭皿 器皿 皿，饭器之用器也。——《说文》 于文，皿虫为蛊。谷之飞亦,表示与敞口无盖的高脚盛器、饭食祭祀所用器皿相关。,甲骨文像一个敞口的高脚器皿，器身呈开口盆形，下有承足，有的两侧还画出提耳。,False,30,30,孟寍寧寜寕易櫑沬,semantics/radical_images/R029.png,curated
+R030,亼,U+4EBC,character,注：古籍中“亼”未见独立使用，只做为字件存在。,表示嘴向下张开而低吟、发话或进食的状态，与言说、饮食等口部动作相关。,甲骨文字形像一个上下颠倒的“口”，整体呈开口朝下的倒置口形。,False,29,29,䢔令余侖俞倉冠匬,semantics/radical_images/R030.png,curated
+R031,豕,U+8C55,character,豕牢 豕首 豕突 / 狼奔豕突 豕，彘也。——《说文 • 豕部》 有豕白,表示与猪、豕类牲畜及其圈养、居处等意义相关。,甲骨文中像一只长嘴、圆腹、短尾、劲蹄的猪，简体形常省去前后蹄。,False,24,26,㒸䧘圂家彖彘敢𠭖,semantics/radical_images/R031.png,curated
+R032,羊,U+7F8A,character,两角弯曲、性情温顺的食草动物,表示/与羊及其温顺、安详等意义相关，常作为构字部件提示字义范畴。,甲骨文像一只羊的正面形象，突出两角弯曲，鼻尖两孔呈“V”形，有的在弯角与鼻尖之间加一短横。,False,24,25,匡岳嶽徉恙敦濯盖,semantics/radical_images/R032.png,curated
+R033,辛,U+8F9B,character,用刀斧劈开原木，备作柴薪,表示以刀斧砍劈原木、备作柴薪之义。,甲骨文字形像刀斧的锋刃与木形相配，有时木形省作半木的“屮”，刃上还会加一短横作指事。,False,24,25,䄆亲僕厗商宰新滳,semantics/radical_images/R033.png,curated
+R034,丂,U+4E02,character,丂，气欲舒出，勹上凝于一也。丂，古文以为亏字，又以为巧字。——《说文解字,表示吹号、呼唤或气息舒出的动作，与有握柄的吹管或号角相关。,甲骨文中该部件像一件下有握柄、上端弯出并开口的吹管或号角。,False,23,25,䨊䶬丂乎兮可妍姸,semantics/radical_images/R034.png,curated
+R035,肉,U+8089,character,主要由脂肪构成的可食用的动物软组织,表示可食用的禽兽软组织，或与切分、祭祀肉食相关。,甲骨文中像在“刀”的刀刃和刀背之间加一短竖，有的字形省去“刀”形。,False,22,25,䵼侑多宜宐旡朊眢,semantics/radical_images/R035.png,curated
+R036,犬,U+72AC,character,犬吠 犬马 犬儒 犬牙 犬牙交错 / 警犬 猎犬 牧犬 丧家犬 犬，狗之,表示/与狗、犬类及其吠叫等行为相关。,甲骨文像一只腹瘦尾长的狗，常以长而上翘、带弯圈感的尾部区别于“豕”的短垂尾。,False,21,23,㹜犾㹞㺇吠尨戾犬,semantics/radical_images/R036.png,curated
+R037,耳,U+8033,character,割下死敌的耳朵，以示战功,表示割取的耳朵，或与耳朵、割耳记功及刵耳刑相关,甲骨文中像被切下的人耳外廓，整体呈蘑菇状轮廓,False,21,22,㝡㝪䋙刵取娶庭掫,semantics/radical_images/R037.png,curated
+R038,殳,U+6BB3,character,手持长柄大锤击杀敌人,表示手持长柄打击器进行击打、击杀，或与这类武器及其动作相关。,甲骨文字形像一只手抓持圆头长柄的打击器，器头浑圆、柄身细长，有的字形还可见缨饰。,False,21,21,㱿伇役杸槃樴歿殁,semantics/radical_images/R038.png,curated
+R039,凵,U+51F5,character,凵，象坎陷之形，乃坎之初文。——杨树达《积微居小学述林》,表示/与坎陷、凹坑之义相关，作构字部件时常提示下陷、坑坎一类的空间意象。,甲骨文中该部件字形像一个开口向上的凹框，笔画简短，呈坎陷下凹之状。,False,20,21,丞兇出坎央爭争臽,semantics/radical_images/R039.png,curated
+R040,心,U+5FC3,character,人体中央位置的泵血器官，维持血液在全身循环流动,表示心脏以及内心、思念、忠诚安宁等心理状态或活动相关。,甲骨文字形像一个囊袋状的包形内脏器官，整体轮廓圆曲而收拢。,False,20,20,吢寍心忒念忻怀恙,semantics/radical_images/R040.png,curated
+R041,土,U+571F,character,耸立在地面的人工建筑泥墩或泥台,表示人工筑成的泥堆、泥台，与地面土筑之物相关。,甲骨文中像地平线的一横上竖起一个尖堆或高耸立墩，有时作棱形。,False,20,20,土垂𠂹埜埶基堯娃,semantics/radical_images/R041.png,curated
+R042,牛,U+725B,character,头部长角、体型粗壮的力畜,表示牛或牛类牲畜，也与役用牲力、祭牲等相关。,甲骨文字形像牛头正面，中间突出鼻部作“V”形或讹变为“十”，上方左右伸出一对弧形尖角。,False,20,19,侵吽沉沈牛牝牟牡,semantics/radical_images/R042.png,curated
+R043,八,U+516B,character,数至极限而加切分,表示切分、分离之义，与把整体分成两部分相关。,甲骨文中写作两条相背分开的弧线，像物体向两侧分离的样子。,False,17,19,㒸㕣兌兑八公兮分,semantics/radical_images/R043.png,curated
+R044,戶,U+6236,character,"单扇门扉之形，带横档的长方门板，""門""之半",表示门户、门扇一类事物，或与开闭、出入、防守等行为相关。,甲骨文中的「戶」多像单扇门板之形，常见一侧作竖框，内外伸出短横或斜笔，整体近似半开的门。,False,16,19,倉启啟啓戶户戾旐,semantics/radical_images/R044.png,curated
+R045,斤,U+65A4,character,柄端装有尖锐锋刃的砍凿工具,表示砍斫、斧斤类金属工具或与持斧用斧动作相关。,甲骨文像一件曲柄顶端带尖锐刀锋的工具，柄身弯曲，前端出刃。,False,19,19,兵忻折㪿斤斧斫砍,semantics/radical_images/R045.png,curated
+R046,示,U+793A,character,献牲祭天，祈求上苍显明奥秘和降福,表示与献牲祭天、向上天祝祷求告并祈求显明奥秘和降福的神事活动相关。,甲骨文中常写作上方一横或两横表示天宇，下接一竖向上指示人间的祝祷，部分字形旁边还加血滴状小点。,False,18,18,䄆主宗禦示祀禩祉,semantics/radical_images/R046.png,curated
+R047,爪,U+722A,character,用手抓持 zhuǎ,表示手部抓持、执取的动作，或与用手取物、攫捕等意义相关。,甲骨文像一只方向朝下的手，整体近似下垂的“又”形，显出手指向下抓持的样子。,False,18,18,亂俘偁𢑏受夢㝱奚,semantics/radical_images/R047.png,drawn
+R048,貝,U+8C9D,character,海贝之形，尖顶两瓣、内有横刺纹，古代的货币与珍宝,表示贝壳，并常与货财、珍宝、价值或获取财富等意义相关。,甲骨文中多作一枚贝壳的象形，外廓近椭圆或上窄下宽，壳身常见一两道分隔纹以示贝甲。,False,17,17,㕢㛝䝭寶得㝵䙷敗,semantics/radical_images/R048.png,curated
+R049,石,U+77F3,character,坚硬的矿物质，山岩，岩块 shí,表示山岩、岩块等坚硬矿物质，或与崖岩、石壁、岩体环境相关。,甲骨文像崖岩之形下加一碎块，整体呈上部似山崖、下部似石块的象形特征。,False,17,17,䂫厗厚厤妬宕度庶,semantics/radical_images/R049.png,curated
+R050,䇂,U+41C2,character,注：古籍多以“薛”代替“䇂”。 䇂，辠也。——《说文 • 䇂部》 䇂，罪,表示罪罚、刑罚处置之义，与犯罪受罚或失德相关。,甲骨文中它多写作刀斧形的刑具，整体像刀刃朝上的器物。,False,17,17,䇂刈妾孽嶭璧瓒瓚,semantics/radical_images/R050.png,curated
+R051,虫,U+866B,character,蛇,表示蛇以及虫类、爬行小动物等意义范畴。,甲骨文像一条头尖身长的蛇形爬行动物，蛇头常写成箭头形或棱形，整体呈蜿长之状。,False,15,17,䖵拕柁檀殺舝虫蚤,semantics/radical_images/R051.png,curated
+R052,爿,U+723F,character,注：古籍多以“牀”代替“爿”、“”、“𤴷”和“床”现代汉语多以“床”代替,表示与卧具、睡卧起居相关，常由木床之本义引申到睡眠、梦寐、卧室器用等意义领域。,甲骨文中像一张架在两排脚架上的木床，见横置床板与下方支撑结构，整体近似侧视的床架轮廓。,False,17,17,䵼夢㝱妝寐寤將𢪇,semantics/radical_images/R052.png,curated
+R053,阜,U+961C,character,拾级而上的盘山石阶,表示与盘山石阶、沿山道拾级而上相关。,甲骨文像多级绵延的登山石阶，层层上递，顶部有所指示。,False,16,16,䧅䧘鄏阜𨸏阩降陟,semantics/radical_images/R053.png,curated
+R054,月,U+6708,character,反射日光而在地球的夜空发亮、周期性圆缺变化的星球,表示月亮、夜间发光的天体，或与夜晚、月色时段相关。,甲骨文多像一个残缺的圆形或半圆形天体，并在“夕”形基础上加一点作区别。,False,16,16,名夜孽宵恒恆月夕,semantics/radical_images/R054.png,curated
+R055,雨,U+96E8,character,天空降水 yù,表示天空降水及求雨、雪等与降水天气相关的事物或行为。,甲骨文字形像上方一横指天、下方垂下水帘，落水部分常写成倒“山”或“巾”状。,False,15,15,䨣雨雩𩁹雪䨮雹霋,semantics/radical_images/R055.png,curated
+R056,弓,U+5F13,character,弯拱和丝弦构成的有弹性的射击武器,表示弓这种有弹性的射击武器，并与拉弓、射箭等行为相关。,甲骨文字形像一张弯拱的弓，弓身外弯，中间绷着丝弦，上端常见挂钩，也有省去丝弦的写法。,False,14,15,射䠶弓引弘弜弦彈,semantics/radical_images/R056.png,curated
+R057,网,U+7F51,character,用绳线结成的捕鱼罩具,表示与网具、张网捕取相关。,甲骨文字形像两根立柱之间绳线交织成格状的网，常见作两纵两横，或格线上下再加横线。,False,14,14,䍜罩䍡剛犅网罝羅,semantics/radical_images/R057.png,curated
+R058,糸,U+7CF8,character,注：“糸”成为单纯字件后，另造“系”和“丝”代替。 糸，细丝也。象束丝之,表示与丝线、束丝、连缀及丝织品相关。,甲骨文中像一根卷曲细丝的两端加上结头，整体呈束丝或长丝连缀的形状。,False,11,14,係割牽率糸系糿紊,semantics/radical_images/R058.png,curated
+R059,玉,U+7389,character,用丝绳串连起来的珍玩宝石,表示美玉、宝石、珍玩及玉串一类的意义。,甲骨文像一根竖直丝绳串连几片薄片状宝石，上端常见绳结，简化后字形近似“丰”。,False,9,14,倗寶弄朋玉玨珏璞,semantics/radical_images/R059.png,curated
+R060,虎,U+864E,character,山中兽王,表示与老虎、猛兽及其吼啸、伤人等特性相关。,甲骨文像一只张开大口露出獠牙、长足利爪、身躯瘦长并带尾巴的猛兽，简体常把身躯和尾巴省作一条弯钩曲线。,False,13,14,唬暴虣椃櫓瀑虎虐,semantics/radical_images/R060.png,curated
+R061,工,U+5DE5,character,古代一种巧妙多用 金属器具,表示与匠师所用巧妙多用的金属器具及其施作、加工行为相关。,甲骨文中像一件器具的轮廓，一头作“丁”形，另一头带可握可箍的圈，整体笔画较简。,False,9,13,㠭展塞𡫳工旁鴻𨾊,semantics/radical_images/R061.png,curated
+R062,東,U+6771,character,两端束扎的橐囊之形，借为东方之东,表示与囊袋、包裹或旅途携行之物相关，也可引申关联行旅途中相遇、会合一类意义。,甲骨文中该部件多像中部束扎、两端外展的包裹之形，整体近于囊橐被系缚后的轮廓。,False,10,13,㯥曹𣍘東橐涷煮紳,semantics/radical_images/R062.png,curated
+R063,辰,U+8FB0,character,手持石器伐木锄草，垦田耕作,表示原始劳作、垦田耕作等活动，与手持石器伐木锄草的生产行为相关。,甲骨文中像手持工具作业的形状，一侧为石器的简写，另一侧为手形抓持之状。,False,13,13,䟴䢅農娠振蓐辰辱,semantics/radical_images/R063.png,curated
+R064,馬,U+99AC,character,马的侧视形，长首、鬃毛与足尾俱全,表示/与马、乘骑、驾驭或车马活动相关,甲骨文中该部件多像马的侧身形，常见突出的头颈、起伏的背身，并以尾与腿足作收笔,False,13,13,䮯羈鎷馬駁駛駜騎,semantics/radical_images/R064.png,curated
+R065,衣,U+8863,character,两臂插入两袖、穿起上装 yì,表示与衣物、穿着行为相关，常由“两臂插入两袖、穿起上装”的本义引申出衣着义。,甲骨文像一件有两袖、两襟互掩的上装，中间带有“入”形，像双臂正插入衣袖。,False,13,13,依初勞庇衣卒衰袁,semantics/radical_images/R065.png,curated
+R066,小,U+5C0F,character,细微的沙粒,表示细微、微小，或与细沙、数量不多相关。,甲骨文中该部件像三颗细小沙粒，常写作中间一点或短竖居中、左右各一点分列两侧。,False,13,13,僕小少尗汊沙沚雀,semantics/radical_images/R066.png,curated
+R067,皀,U+7680,character,香喷喷的豆装米饭,表示盛在豆器中的熟米饭、谷物馨香及开饭进食相关。,甲骨文字形像豆器中盛满一堆尖锥状白米饭，上部高起、下有器皿轮廓，繁体外侧还加包围状笔形表示热气。,False,13,13,冟廄既櫛皀㿝鄉饗,semantics/radical_images/R067.png,symbol
+R068,酉,U+9149,character,酿在大缸里的酒,表示与酒、酒器及以酒祭祀相关的意义。,甲骨文像一个大缸的轮廓，中间加一横作指事符号，表示缸中有液体酒汁。,False,13,13,奠尊猶祼福酉酌配,semantics/radical_images/R068.png,curated
+R069,丙,U+4E19,character,装在石器孔洞里的手柄,表示插入孔洞之柄，并引申与孔穴、内部空间或入内相关。,甲骨文字形像一个中空的孔洞形框廓，有的在上方再加一横，像木棍穿过石器孔洞。,False,12,12,㕯丙內内商巂更柄,semantics/radical_images/R069.png,font
+R070,囗,U+56D7,character,注：古籍多以“郭”或“國”代替“囗”。 囗，古作国字。《商子》：“有道之,表示四周有环护和出入口的围合空间、城邑或圈栏，与包围、圈围之义相关。,甲骨文中可据其字源理解为近乎封闭的方框形，四边围合，有时留一开口，也可作完全封闭的方圈。,False,12,12,㘝占囚困圂圅函圉,semantics/radical_images/R070.png,symbol
+R071,自,U+81EA,character,鼻子，脸部中央突出的呼吸器官,表示鼻子，或与呼吸、嗅闻等鼻部功能相关。,甲骨文字形像人的鼻子，中间竖出鼻梁，两侧分张如鼻翼，部分字形还强调鼻骨与鼻弯。,False,12,12,㴪㓷媳息洎濞自臬,semantics/radical_images/R071.png,curated
+R072,龍,U+9F8D,character,龙形神兽，首戴辛形冠、躯尾向下卷曲,表示/与龙这一神异长形动物及其引申的威盛、蜿蜒之象相关。,甲骨文中该部件多作长身曲折、首部较突出的动物形，身躯盘绕并带尾部伸展之态。,False,11,12,䶬嚨瀧聾隴龍龏龐,semantics/radical_images/R072.png,curated
+R073,舟,U+821F,character,舟车 舟船 舟辑 / 兰舟 轻舟 小舟 一叶扁舟 舟，船也。古者共鼓货狄,表示舟船、水上交通及行舟渡河等意义。,甲骨文像一只狭长的木船，字形勾出船身轮廓，并能看出船舷、船头和船尾。,False,12,12,侜俞受媵朕歬洀湔,semantics/radical_images/R073.png,curated
+R074,帚,U+5E1A,character,用羽毛绕棍捆扎的古代“鸡毛掸”，本义可由“箒”代替（ / 扫帚  笤帚,表示羽毛扎成的长柄清扫工具，或与扫除、居室环境的整理相关。,甲骨文中像一束鸟羽被绳结捆扎在棍端，上部羽饰散开、下部有柄。,False,11,12,侵埽婦寖寢𡪢寑帚,semantics/radical_images/R074.png,curated
+R075,匕,U+5315,character,地位低下的妇女,表示地位低下的妇女，后也与匕匙取食之义相关。,甲骨文字形像一个曲臂俯伏的人，侧身趴伏，有时省去曲臂而简化成人形。,False,11,12,匕妣叱旨此比煮牝,semantics/radical_images/R075.png,curated
+R076,𠁥,U+20065,character,弯曲羊角之形，戴于人首之顶（羌、姜所从）,与牧羊、羌姜族群及其相关事物有关，常表示羊人、牧养或西土族群语义线索。,甲骨文中该部件多像人形上部加分叉或角状伸出，整体近似带角的人头轮廓。,False,12,12,姜羌茍苟萈膳雈雚,semantics/radical_images/R076.png,curated
+R077,冊,U+518A,character,注：古籍多以“册”代替“冊”。 大梁人尉缭说秦始皇以并天下之计，始皇从其,表示用绳编连的竹木简册，与文书、典籍相关。,甲骨文字形像几片竖直并列的竹片或木片，中间见束绳编连的形状，整体如成束书简。,False,12,11,侖典冊册刪删嗣智,semantics/radical_images/R077.png,curated
+R078,彡,U+5F61,character,刻在石、骨上的多道平行纹,表示与平行刻纹、毛发纹饰等细密线状纹理相关。,甲骨文中像并列的多道刻纹，常写作三条平行斜纹。,False,11,11,㐱侃尨彡肜彭易杉,semantics/radical_images/R078.png,font
+R079,欠,U+6B20,character,因倦怠而张口深深吸气和叹气,表示因倦怠而张口深吸、叹气的动作，作为构字部件时常与张口呼吸、吐气等生理行为相关。,甲骨文中的“欠”像一个跪坐或侧身的人张大口，上部见口形，下部见人形姿态。,False,11,11,㳄䯉吹噎捪既欠欶,semantics/radical_images/R079.png,curated
+R080,𠂤,U+200A4,character,注：古籍多以“𠂤”代替“”。古籍有时也假借“𠂤”代替“師”。,表示小块、分割后的一部分，与兵符一类的权信之物相关。,甲骨文中像圆块物体被分出的一部分，整体呈带弧边的不规则小块状。,False,11,11,官師桘次歸薛踰追,semantics/radical_images/R080.png,font
+R081,鬲,U+9B32,character,注一： 古籍多以“鬲 ”代替“䰛” （ 鼎鬲 釜鬲 毁鬲） （鼎）款足者,表示古代炊具鬲，或与烹煮、器具相关。,甲骨文字形像一件圆口鼓腹、下有三只中空锥足的三足盛器。,False,11,11,徹煮獻甗蒚鑄鑊鬲,semantics/radical_images/R081.png,curated
+R082,豆,U+8C46,character,盛放食物的圆腹高脚器皿,表示盛放食物的圆腹高脚器皿，与饮食、献祭等所用食器相关。,甲骨文像一件高脚盛器，外有器身与底座，中部一横指器内食物，上部一横指盖子。,False,11,10,嘉噎樹登𤼷豆豐豊,semantics/radical_images/R082.png,curated
+R083,㚔,U+3694,character,注：古籍多以“幸”代替“㚔”、“羍”、“𦍒”、“𡴘”。 㚔，所以惊人也。,表示以颈枷、脚镣将重罪犯或死囚脚颈连锁、加以拘禁防逃的刑具与刑罚行为。,甲骨文中该部件像上有颈枷、下有左右分张的脚镣并彼此连缀的形状，整体呈重刑锁具束缚人身之貌。,False,10,10,㚔㝪䠟圉執縶摯擇,semantics/radical_images/R083.png,curated
+R084,京,U+4EAC,character,筑在城关的瞭望预警高台,表示高台城楼、都邑城墙及其瞭望守卫等与高耸城台相关的意义。,甲骨文中像城墙上立着尖顶塔楼、下部带门拱“冂”的城楼高台之形。,False,9,10,京亳倞就膏蒿郭高,semantics/radical_images/R084.png,font
+R085,且,U+4E14,character,祭祖杀牲，平分肉食 zǔ,表示祭祖杀牲、将肉食均等切分以祭祖敬神相关的意义。,甲骨文字形像一块肉的轮廓上加一横指事，部分写法在中间再加短横或等分记号以强调平分。,False,10,10,刞宜宐斀祖且苴虘,semantics/radical_images/R085.png,curated
+R086,力,U+529B,character,富于能量的手臂,表示力量、强劲的手臂，或与用力、强弱相关。,甲骨文像一只向下伸展的手臂，前端可见手指形迹，整体近于右手“又”的变形。,False,6,10,力劦協嘉幼男,semantics/radical_images/R086.png,curated
+R087,卣,U+5363,character,凤卣 卣，器也。——《尔雅 • 释器》 用赍尔秬鬯一卣。——《书 • 文,表示盛酒器或祭祀香酒器皿，与舀酒、酒液相关。,甲骨文像一只有提把的盛器或打酒器，器中常加一点或短横作指事，表示其中的酒液。,False,6,10,卣𠧪𠧴栗㮚瘥,semantics/radical_images/R087.png,drawn
+R088,歺,U+6B7A,character,注：“歺”与“歹”同源，后分化。 歺，列骨之殘也。从半冎。——《说文解字,表示被切割成零碎小块的兽骨兽肉，也与析骨剔肉、死亡相关义类有关。,甲骨文中形体像骨块与肉块组合的省体，笔画较简，呈分离碎块状。,False,9,9,㕢歺死歿殁殊皆葬,semantics/radical_images/R088.png,curated
+R089,其,U+5176,character,竹篾编成的开口簸箕,表示竹篾编成的开口簸箕，与竹制盛具、簸扬谷物相关。,甲骨文中像一只左右伸出提手、中部呈交错编织纹的开口盛具。,False,9,9,㠱僕其箕基棄棋棊,semantics/radical_images/R089.png,curated
+R090,卜,U+535C,character,巫师降神的“神杖” bǔ,表示与占卜、卜问及巫师降神活动相关。,甲骨文中像一根树杈状的神杖，主干挺直并旁出短枝。,False,9,9,乍作卜占畏禍逴𠧙,semantics/radical_images/R090.png,curated
+R091,單,U+55AE,character,田猎兵器，丫叉两端缚环、下接网格与长柄（单之初文）,与网罗、围捕或成组陈列之义相关，常表示聚拢、捕捉或被整齐组织的事物,甲骨文中该部件字形较繁，常见外围展开如网架或框廓，内部配列多个短笔或小点，呈对称而密集的组合形态,False,9,9,僤單撣燀獸狩祁祈,semantics/radical_images/R091.png,drawn
+R092,壴,U+58F4,character,注：“壴”只见于古文，不再在现代汉语中流通，本义由“鼓”代替。 壴，陈乐,表示鼓、鼓乐及击鼓发声，与庆祝、歌舞和拟声意义相关。,甲骨文字形像立起的鼓，下部似豆形鼓座，上部为鼓身，有些写法还在两侧加手作击鼓状。,False,9,9,喜壴嬉彭澎熹艱鼓,semantics/radical_images/R092.png,curated
+R093,必,U+5FC5,character,多层柔韧竹片构成的器械手柄,表示与多层竹片缠束而成的柔韧器械手柄相关，常引申到缠束、护层与兵械柄部之义,甲骨金文字形可看作戈柄中轴两侧加上竖向指事短画，像手柄外侧包裹护层的样子,False,9,9,宓弟必柲毖飶駜𠨘,semantics/radical_images/R093.png,curated
+R094,鼎,U+9F0E,character,王室祭祀时的三足青铜礼器,表示与王室祭祀、烹煮或宴享所用青铜鼎器相关。,甲骨文中像一个有腹的容器，下有三足，并带提耳，有时器腹中加一横表示其中所盛之物。,False,9,8,䵼具則員敗甗眞肆,semantics/radical_images/R094.png,curated
+R095,山,U+5C71,character,起伏叠嶂的峰岭,表示群峰、山岭，与山岳、峰岭地貌相关。,甲骨文像地平线上三座起伏相连的峰头线描，中间峰岭较突出，两侧峰头并列。,False,8,8,㞤呈山岫岳嶽島璞,semantics/radical_images/R095.png,curated
+R096,己,U+5DF1,character,结绳记数记事，标明所属者,表示结绳打结、记数记事或标明归属，与绳索系绕和捆缚行为相关。,甲骨文中的「己」像一根绳子盘曲系绕、转折成圈的样子，线条呈弯曲缠结之态。,False,8,8,㠱夷妃己弗弟杞跽,semantics/radical_images/R096.png,font
+R097,㫃,U+3AC3,character,注：古籍多以“旗”代替“㫃”和“旂”。,表示旗帜上的飘带或旗帜本身，并与军队行进、巡行等依旗而动的行为相关。,甲骨文中它像一根树杆上垂出并飞舞的飘带，中间常作简写的“木”或一竖，旁边带单游或双游的弯曲带状笔形。,False,8,8,㫃奔斿旅旋族旐游,semantics/radical_images/R097.png,curated
+R098,米,U+7C73,character,粟子,表示粟子、米粒，与谷物籽实相关。,甲骨文中像一根穗梗居中，上下左右散列多颗小点或短画，表现穗梗四周结满粟子的样子。,False,8,8,䊤宩宷煮稻米粯頪,semantics/radical_images/R098.png,curated
+R099,井,U+4E95,character,设有方形护栏、提取地下水的深水坑,表示与井坑、取水设施或矿井坑穴相关的意义，体现有方形护栏的深坑这一构形来源。,甲骨文像两横两纵交叉围成的方形框架，整体呈井栏式格状。,False,8,8,丹井妌昷殟𥁕汫阱,semantics/radical_images/R099.png,curated
+R100,亯,U+4EAF,character,注：古籍多以“享”代替“亯”。 亯，献也。……，篆文亯。——《说文解字,表示都城中建在高台上的祖庙祭台，以及在其中向祖先神灵敬献祭品的行为，与宗庙祭祀、高台建筑相关。,甲骨文字形像高台或祭台上立着尖顶亭子，也可写成多层亭楼或柱状高台的样子。,False,8,8,亯城孰𦏧就敦𬙸𦎫,semantics/radical_images/R100.png,curated
+R101,魚,U+9B5A,character,鱼的侧视形，头尾鳍鳞俱全,表示/与鱼类、水产及捕鱼活动相关，作为构字部件时常提示字义与鱼或渔猎水产有关。,甲骨文中该部件多作鱼的侧身形，常见头、身、尾分明，鱼身略长并点示鳍刺或尾叉。,False,7,8,冓渔漁魚魯鮏鯀,semantics/radical_images/R101.png,curated
+R102,凡,U+51E1,character,多人使用的“井”形夯地桩,表示与四柄夯地桩这类手持器具及多人协同用力相关。,甲骨文中像一块方形重物居中、四周连出四根手柄，整体呈四向伸展的夯具形。,False,8,8,凡南同服槃前汎般,semantics/radical_images/R102.png,curated
+R103,匚,U+531A,character,竹制方筐盛器，容量为一斗,表示竹制方筐一类的盛器，或与盛装、遮蔽、藏匿等依托筐器发生的动作相关,甲骨文中像用竹子揉曲成的方筐外形，整体呈开口的框状，简体写法把空心竹材简化为单线,False,8,8,匚匡匬医匿區埽寖,semantics/radical_images/R103.png,curated
+R104,首,U+9996,character,人和动物的头部,表示头部；与人或动物的头、洗头洗脸等意义相关,甲骨文字形像一个有发、有眼、有嘴的头部形象，部分字形还画出耳或以竖发突显头顶毛发,False,8,8,夒奡暊沬縣頁頪首,semantics/radical_images/R104.png,curated
+R105,鹿,U+9E7F,character,鹿角 鹿茸 鹿寨 鹿死谁手 / 指鹿为马 鹿，山兽也。——《说文》 呦呦,表示鹿及鹿类野兽，或与山林野生动物、猎捕环境相关。,甲骨文字形像一只大眼、头顶一对枝角、短尾四足的动物，上部突出鹿角，下部伸出四蹄。,False,7,7,漉陷麐麓麤𢿱𪋧,semantics/radical_images/R105.png,curated
+R106,㐭,U+342D,character,注：古籍多以“稟”、“廩”代替“㐭”。 㐭，谷所振入。——《说文 • 㐭,表示储放谷物、农具的简陋茅屋或粮仓，与收贮谷物相关,甲骨文中像上部一个尖顶盖子或入形屋盖、下部两个土墩并围出中间空间的屋形,False,7,7,㐭啚鄙嗇檀牆蟺,semantics/radical_images/R106.png,font
+R107,由,U+7531,character,通过小孔将油滴入器皿,表示液滴经器皿小孔滴入之意，与孔穴、注入或穿通相关。,甲骨文字形像一个封闭器皿的外框中见小孔或竖画，并有一点像液滴自上穿孔滴入。,False,7,7,㣙冑妯岫柚油由,semantics/radical_images/R107.png,font
+R108,束,U+675F,character,用绳带包扎行囊,表示与捆扎、系束行囊相关。,甲骨文形体像一根木棍上捆着包囊，中间可见系扎的绳结，有时包囊写成口形。,False,7,7,㯱娕束欶誅速𩱫,semantics/radical_images/R108.png,curated
+R109,申,U+7533,character,雨天的闪电,表示与雨天闪电、雷电神力相关。,甲骨文像一道向不同方向伸展开裂的闪电，中间竖势明显，旁出分叉。,False,7,7,㵢櫑濤申疇雷靁,semantics/radical_images/R109.png,curated
+R110,乃,U+4E43,character,女性乳房,表示与乳房、哺乳相关。,甲骨文像女性胸部侧视的突起乳峰，繁体作双乳并列之形。,False,7,7,㹞乃扔眢艿薛訶,semantics/radical_images/R110.png,curated
+R111,中,U+4E2D,character,四方与他国毗邻、地处诸国之间的国家 zhōng,表示居于诸国之间、处在中央或中间的事物，与中心、居间调解相关。,外形近方框或城郭，中间一竖贯穿上下，字势直立而突出居中的位置。,False,7,7,中仲古固𰉏沖𦬕,semantics/radical_images/R111.png,font
+R112,丰,U+4E30,character,植物长势茂盛的、茂密的,表示草木长势旺盛、枝叶茂密，或与封地边界标志性植被相关。,甲骨文形体像一株枝叶上达、顶部繁茂的树木，下部连着土埂一类的基础形。,False,6,7,丰夆妦封豐邦,semantics/radical_images/R112.png,font
+R113,乙,U+4E59,character,用来捆绑东西的绳子,表示与绳索、捆绑相关，源于用来捆绑东西的绳子，也与“己（纪）”同源相通。,甲骨文中的“乙”字形像一根弯曲回转的绳子，整体呈屈曲缠绕之态。,False,7,7,乙刃因娘良髭頿,semantics/radical_images/R113.png,curated
+R114,于,U+4E8E,character,吹奏乐音婉转起伏的竽管,表示吹奏竽类管乐器及其婉转起伏的乐音相关。,甲骨文字形像撮口吹奏一件带吹嘴、呈L形或多折曲线、并可手持有柄的管乐器。,False,7,7,于亏夸盂竽雩𩁹,semantics/radical_images/R114.png,curated
+R115,勹,U+52F9,character,注：古籍多以“抱”代替“勹”。 勹，裹也。——《说文 • 勹部》 勹，包,表示抱持、包裹之义，与手臂弯曲搂抱物体的动作相关。,甲骨文中像一只弯曲的手臂，线条作回曲环抱之形。,False,7,7,勹勺勽苞飽鳧鳬,semantics/radical_images/R115.png,curated
+R116,庚,U+5E9A,character,累积并封存财宝，传之家族后代,表示累积、储藏并封存财物或物资，传之后代；与长期积贮、备用之需相关。,甲骨文形体像以绳索和绳结捆束贮宝之器，常见一器形外框中配绳结或系束状笔画。,False,7,7,唐庚康穅庸續賡,semantics/radical_images/R116.png,curated
+R117,臣,U+81E3,character,俯首下视，屈服听命,表示俯首下视、屈服听命，也与臣属事君相关。,甲骨文中像一只向下看的眼睛，外形狭长，内有眼珠状的点或短画，整体带有俯视之态。,False,7,7,嚚姫宦栕臣臤臧,semantics/radical_images/R117.png,curated
+R118,才,U+624D,character,立柱架梁，开始建屋,表示立柱架梁、开始建屋，与房屋营建和居处家园相关。,甲骨文中像一根竖立的房柱上架着横木，整体近似竖干上伸短横或树杈的形状。,False,7,7,在才栽烖𢦏𢦔𢦒,semantics/radical_images/R118.png,font
+R119,夕,U+5915,character,日落已尽、月亮初显的初夜，即黄昏与黑夜之间的过渡时段,表示日落后月亮初显的黄昏初夜时段。,甲骨文字形像残缺的圆月，整体作半圆形天体之状，以弧形轮廓示其月体。,False,6,7,夗夙𡖊姼宛隴,semantics/radical_images/R119.png,font
+R120,爻,U+723B,character,用阴阳的组合变化进行推测、计算,表示用算筹交错组合来推测、计算，与阴阳变化、卜筮推算相关。,甲骨文字形像两两算筹斜向相交，呈多个交叉的“X”形组合。,False,6,7,奭學斆教爻駁,semantics/radical_images/R120.png,curated
+R121,戉,U+6209,character,注：古籍多以“钺”代替“戉”（斧戉） 戉，黄戉，以黄金饰斧也。又作钺。—,表示与斧钺、大斧等兵器相关。,甲骨文中的“戉”像大斧与戈组合的长柄兵器，字形可见斧刃与长柄相配的轮廓。,False,7,7,宬戉戚歲嵗烕盛,semantics/radical_images/R121.png,font
+R122,鳥,U+9CE5,character,鸟的侧视形，喙、目、翼、足完备,表示鸟类或与鸟禽相关的事物、行为。,甲骨文中的“鳥”多像侧立的鸟形，有头、喙、圆目、身躯、翅尾和足，尾羽常较突出。,False,7,7,島濯鳥鳴䲨雞𪀝,semantics/radical_images/R122.png,curated
+R123,川,U+5DDD,character,河流,表示河流、流水、水道或与川谷间溪涧汇流相关。,甲骨文字形像弯弯曲曲的河道中流动的水，常见为三点构成的弯曲虚线，后又简化为三道弯曲线。,False,7,7,州巡昔淵災𡿧臨,semantics/radical_images/R123.png,curated
+R124,行,U+884C,character,纵横畅通的十字路口 háng,表示道路通行，或与行走、路口相关。,甲骨文字形像四通八达的十字路口，左右分列如两条路形，中间有横向笔画贯通。,False,7,7,徉行街衛辵防𧗿,semantics/radical_images/R124.png,curated
+R125,虍,U+864D,character,注：“虍”在汉语中鲜见单独使用，多作为边旁使用，借代老虎。,表示与老虎、虎口或猛兽相关。,甲骨文像一张张开的虎口，大口中布满利齿，有的字形省去齿形而突出大口轮廓。,False,7,7,皆盧虍虘鬳𠭯𣻐,semantics/radical_images/R125.png,curated
+R126,龜,U+9F9C,character,龟的俯视形，圆首、背甲、四足外伸,表示龟及与龟类、甲壳隆起外形相似的动物相关的意义。,甲骨文中该部件多像一只龟的整体侧形或俯形，中间是圆隆的龟甲，前后伸出头尾，左右分出足爪。,False,7,7,鬮鳖龜龝秋𬟏𪷾,semantics/radical_images/R126.png,curated
+R127,竹,U+7AF9,character,竹板 竹钉 竹块 竹编 竹简 竹篙 竹管 竹罐 竹筒 竹筏 竹排 竹林,表示竹子及竹制器物、竹类植物相关。,甲骨文字形像两根细枝上垂下六片叶子，叶片朝下并成簇分布。,False,6,6,㚩姌律竹笹茨,semantics/radical_images/R127.png,curated
+R128,豸,U+8C78,character,长脊猛兽,表示长脊猛兽，或与猛兽、凶暴之物相关。,甲骨文像一只张着大口、四足长尾的野兽，身形细长，突出长脊与尾部。,False,5,6,㣇㣈豸貔𢑩,semantics/radical_images/R128.png,curated
+R129,不,U+4E0D,character,树杈上未经缔结构筑的原始巢居,表示未经缔结构造而直接利用树杈形成的原始巢居，与依树杈而居的栖居空间相关,甲骨文字形中间一竖如树干，上部有横画并伸出斜杈，像树杈顶部的简陋巢居框架，且省去了表示系扎的构件,False,6,6,不伓怀抔炋耑,semantics/radical_images/R129.png,curated
+R130,來,U+4F86,character,麦株之形，穗叶下垂、下有根须，本义为麦，借为来往之来,表示/与麦类作物、收获携来之义相关，作为构字部件时常提示字义与来至、禾麦或农事处理有关。,甲骨文中该部件多像一株挺立的植物，中有直干，上部与两侧伸出枝叶或穗芒，下部略见根脚，整体呈对称展开之形。,False,6,6,來嗇婡徠釐麥,semantics/radical_images/R130.png,curated
+R131,同,U+540C,character,众人在兴桩夯地时齐声喊号子,表示众人齐声喊号子、统一用力节奏，以及由此引申的会合一致之义。,甲骨文中像上部一件带多根短柄的夯具“凡”，并配一个方口形，呈现“夯具＋口”的组合轮廓。,False,6,6,侗姛桐瓒瓚興,semantics/radical_images/R131.png,curated
+R132,旬,U+65EC,character,将每月三等分的计日单位，十天为一旬,表示计日分段，与十日为一旬、月份上中下旬的时间单位相关。,甲骨文中该部件可看作外有弯曲包围形、内含一‘日’形，像以曲笔包住日框。,False,6,6,侚勻咰旬眴𠣬,semantics/radical_images/R132.png,curated
+R133,午,U+5348,character,有横结的舂米棒,表示与有横结的舂米棒、杵击舂捣相关。,甲骨文中像一根竖直杵棒，上有两个横结，部分写法将横结写成实心圆点以区别于“糸”。,False,6,6,午嫀御禦樁秦,semantics/radical_images/R133.png,curated
+R134,王,U+738B,character,所向无敌的统帅，最高统治者 wáng,表示最高统治者，或引申为归往、奔赴、所向目标。,甲骨文字形像一把带长柄的宽刃巨斧，繁体常在斧形基础上再加一横作指事。,False,6,6,鄙往汪狂王鎷,semantics/radical_images/R134.png,curated
+R135,甾,U+753E,character,注：“甾”成为单纯字件后，加“水”另造“淄”代替 。 甾，东楚名缶曰甾。,表示酒篓、篓器一类的容器，或与盛装、过滤酒糟相关。,甲骨文像一只竖立的篓器，下部近方形像篓腹，上部伸出几道竖画，像篓口与编束。,False,6,6,巢戴漅甾𠷓𧇄,semantics/radical_images/R135.png,curated
+R136,立,U+7ACB,character,站在地上,表示站立、居住之义，与人站在地上这一动作状态相关。,甲骨文字形像一个人形站立在一条地面横线之上，下加一横作指事符号。,False,4,6,替𤾕翌翊,semantics/radical_images/R136.png,font
+R137,翼,U+7FFC,character,背系翅膀，助跑试飞,表示背系人工翅膀、助跑试飞，或与羽翼飞行装具相关。,甲骨文中像两侧展开的翼羽之形，突出成对张开的翅状轮廓。,False,6,6,羽翌翊昱翣𩙺,semantics/radical_images/R137.png,drawn
+R138,㐁,U+3401,character,席榻之形，长方框内饰人字形编织纹（坐、宿所从）,表示席榻、床炕等供人坐卧的铺设物，与就坐、歇宿相关。,甲骨文中该部件多作扁平展开之形，以上下横画为主，中下部常见短竖或分叉笔，像一张铺开的席榻。,False,5,5,㐁坐𡊎宿尋,semantics/radical_images/R138.png,font
+R139,朿,U+673F,character,注： “朿”作为姓氏时读作 là 。 朿，木芒也。象形。读若刺。——《说,表示荆刺、棘刺之义，与树木或灌丛生长的尖刺相关。,甲骨文字形像一株树木上长满尖刺，常见中部似树干、两侧或周缘伸出芒刺。,False,4,5,㢀朿棘責,semantics/radical_images/R139.png,curated
+R140,兔,U+5154,character,兔唇 兔子 兔年 兔脱 兔崽子 兔死狗烹 兔死狐悲 兔子不吃窝边草 /,表示兔子这种温驯的食草类哺乳动物，与兔类动物及其特征相关。,甲骨文中像一只张着嘴、长耳短尾而后部见尾形的小动物。,False,5,5,㲋兔霾鼠𣬕,semantics/radical_images/R140.png,font
+R141,允,U+5141,character,婴儿撮口吮吸母乳,表示婴儿吮乳，与吮吸、哺育相关,甲骨文字形上部作小口形或口形变体，下部作人形，像婴儿在母亲怀里撮口吸乳,False,5,5,㽙畯允夌朘,semantics/radical_images/R141.png,curated
+R142,高,U+9AD8,character,城墙上瞭望预警的多层楼台,表示与城门城墙上的瞭望楼台、高耸观察之所相关。,甲骨文字形像环形城墙上建起多层塔楼，下部一“口”似城门门拱，上部层层上收如高台楼观。,False,5,5,䮯槀豪𩫚陴,semantics/radical_images/R142.png,curated
+R143,五,U+4E94,character,五霸 五帝 五保 五官 五采 五彩 五色 五声 五常 五经 五代 五国,表示天地之间阴阳交会、万物交汇，也与五行等构成万物的要素相关。,甲骨文中多写作一个明显的叉形交画，部分字形又在上下两横之间加写此交叉，像天地之间相交会合。,False,4,5,五吾𥇛寤,semantics/radical_images/R143.png,font
+R144,冉,U+5189,character,老人脸颊两边长满络腮胡子的样子,表示络腮胡子或两颊垂须，与老人面颊两侧的须发形貌相关。,甲骨文字形像脸颊左右两边各有一束下垂的须发，左右对称，边缘写成似“毛”的垂挂状。,False,5,5,偁冉冄再爯,semantics/radical_images/R144.png,curated
+R145,叀,U+53C0,character,叀即古专字。《寸部》：“专，一曰纺专。”纺专所以收丝。——清 • 徐灏《,表示与转动纺轮、缠绕丝线相关。,甲骨文中像一个绕满丝线的纺轮，中间见轮轴，一端有线结，另一端伸出转柄。,False,5,5,傳助叀專轡,semantics/radical_images/R145.png,curated
+R146,冃,U+5183,character,注：古籍多以“冒”或“帽”代替“冃”。 冃，或作，亦从巾。——《集韵 •,表示与帽子、头衣及头部覆盖物相关。,甲骨文中像套头帽形的外框，上部常见角饰或球结，有时内加一点指示头部所在。,False,5,5,免冃冑冒冕,semantics/radical_images/R146.png,rubbing
+R147,㿝,U+3FDD,character,带圈足的食器，尖盖、器身有横线（即、食所从）,表示/与进食、餐饮及食物容器中的熟食相关，常在从食义的字中提示就餐、供食或饮食行为。,甲骨文中该部件多像一团盛在器中的食物，下部近器形，上部作饱满聚拢的点粒或弯笔。,False,5,5,即食飤飶飽,semantics/radical_images/R147.png,curated
+R148,史,U+53F2,character,大使出使邻国谈判，记录划定国界，撰写国际文件,表示出使、执节谈判及记录国界文书等事务相关。,甲骨文形体像一手执持居中的旌节或旗节，上部为竖向中旗形，下部带手持之势。,False,5,5,史事使吏駛,semantics/radical_images/R148.png,font
+R149,圭,U+572D,character,天子与诸侯在重要仪式上显示身份与等级的玉牌,表示与礼仪中所执玉圭、身份等级及祈福祥瑞相关。,甲骨文中像一枚竖条状玉牌，上部尖顶，下部收紧成便于执握的柄。,False,5,5,吉圭恚洼街,semantics/radical_images/R149.png,curated
+R150,未,U+672A,character,夏季果树枝叶正茂，还没结果,表示枝叶繁茂、尚未结果的树木状态，与夏季草木生长旺盛相关,甲骨文像一株树木，上部枝桠重叠、枝叶繁盛，下部为树干,False,5,5,妹寐岫未遭,semantics/radical_images/R150.png,curated
+R151,我,U+6211,character,手持大戉，呐喊示威,表示手持大戉、呐喊示威，与武器、威猛示威动作相关。,甲骨文字形像一把带多枚利齿的大戉，主笔斜长，一侧伸出锯齿状短笔。,False,5,5,娥我硪義羲,semantics/radical_images/R151.png,drawn
+R152,丮,U+4E2E,character,注：古籍多以“执”代替“丮”。 丮，持也。——《说文 • 丮部》,表示双手执持、拿取的动作，与手持取物相关。,甲骨文字形像一个人伸出双手，左右两手张开作有所持据之状。,False,5,5,孰𦏧摯𢦚𩛥,semantics/radical_images/R152.png,curated
+R153,白,U+767D,character,新蒸的大米饭馨香迷人，明晰如雪的样子,表示蒸熟白米饭以及由此引申的洁白、明晰之义。,甲骨文字形像豆器中隆起的一团尖圆米饭，上部尖圆外凸、下部为简化的器皿轮廓。,False,5,5,帛柏白百黑,semantics/radical_images/R153.png,font
+R154,用,U+7528,character,王宫禁城周围高墙夹道、出口众多的甬道,表示与王宫禁城周围高墙夹道、出口众多的甬道及分段分层累筑的长墙相关。,甲骨文中常像两个“凡”参差或交叉重叠排列，繁体一形右侧“凡”上加“口”，呈出口增多的甬道之状。,False,5,5,庸洗用通𤰇,semantics/radical_images/R154.png,curated
+R155,彗,U+5F57,character,彗光 彗尾 彗星 彗，埽竹也。——《说文》 国中以策彗卹勿驱。——《礼记,表示细枝茂盛、羽状散开的草束、扫帚及长尾羽一类事物。,甲骨文像两丛细枝茂盛、羽状散开的干草并列而成，有时外加一圈表示捆束。,False,5,5,彗翟雪䨮𦄑,semantics/radical_images/R155.png,curated
+R156,甲,U+7532,character,金属或皮革制成的护身铠衣,表示坚硬的护身甲盾之物，或与防护、甲兵装备和支撑骨架相关。,甲骨文中常像一个外有方框或弧形挡牌、内见纵横交叉握柄的形状，也可省作类似“十”的交叉柄形。,False,5,5,戎民脊墮離,semantics/radical_images/R156.png,font
+R157,囧,U+56E7,character,远古时代安装格栅的简易窗洞,表示与窗洞、格栅通风及由窗透光而明亮相关。,甲骨文像一个圆形或近圆形的窗洞，中间插着三根或多根拱形短栅，部分写法像弯曲树枝。,False,5,4,囧朙明盟𥁰,semantics/radical_images/R157.png,curated
+R158,几,U+51E0,character,造型简单的小凳子 jī,表示与小凳一类简易木制器具相关。,甲骨文中像一张简化的小凳子，上部作凳面，下有短斜笔或直笔作支脚。,False,3,4,㲹几尚,semantics/radical_images/R158.png,curated
+R159,覃,U+8983,character,浸渍腌泡食品的罈罐,表示与浸渍、腌泡食物所用的罈罐等盛具相关。,甲骨文中该部件像一个腹大口小、带尖底的器皿，整体近罈罐之形。,False,4,4,䊤厚潭譚,semantics/radical_images/R159.png,curated
+R160,万,U+4E07,character,永远走不到头的旷远西域,表示超越“千”的行旅极限、永远走不到头的旷远西域，与漫长西行路途相关。,甲骨文中像“人”形上方加一短横指事符号，短横位于头顶位置。,False,4,4,万丏賓嬪,semantics/radical_images/R160.png,font
+R161,丑,U+4E11,character,用手指拧、扭、搓、转,表示与用手指拧、扭、搓、转的动作相关。,甲骨文像“又”形的手，在三根手指的指端各加一短横作指事符号。,False,4,4,丑妞𡚽沑,semantics/radical_images/R161.png,curated
+R162,乂,U+4E42,character,剪梢割草，或收割庄稼,表示剪割、收割等动作，与芟草除蔓、采收植物相关。,甲骨文中像交叉张开的剪子，后省简为两笔斜画相交的“乂”形。,False,4,4,乂兇畫艾,semantics/radical_images/R162.png,curated
+R163,亘,U+4E98,character,钦差展形册子宣读帝王旨意 xuān,表示宣读帝王旨意、展开卷册宣告之义，与诏令宣示相关。,甲骨文中像收卷的简册形状，中间或上方加一横作指事符号，表示将册展开。,False,4,4,亘宣洹𧻚,semantics/radical_images/R163.png,curated
+R164,亞,U+4E9E,character,四隅内凹的十字亚形，象墓室或建筑基址的平面,表示/与等级秩序、礼制身份相关，作构字部件时常提示字义涉及地位区分、婚配称谓或宗庙祭祀等礼仪语义。,甲骨文中该部件多呈中轴对称的框格状或交错分隔状，像由横竖笔画构成的规整区划形。,False,4,4,亞娅婭琮,semantics/radical_images/R164.png,curated
+R165,亡,U+4EA1,character,逃跑，败兵弃兵曳甲逃命 wáng,表示逃亡、失去方向或难以追踪等意义相关。,甲骨文字形像“人”形旁在手部位置加一竖指事符号，后世又写作带短竖或折笔的形态。,False,4,4,亡梁汒狐,semantics/radical_images/R165.png,curated
+R166,厂,U+5382,character,崖面前凸、崖底可供人居住的石崖 hàn,表示悬崖、岩壁一类山石边厓之义，与依崖而居、攀岩翻山或凭岩隐伏等活动相关。,甲骨文中该部件像悬崖外凸的侧面轮廓，笔画近于“石”字省去“口”后的斜折形。,False,4,4,仄侯矦反,semantics/radical_images/R166.png,curated
+R167,壬,U+58EC,character,善用巧具，胜任事务 rén,表示善于使用巧具、胜任事务；与聪明能干、承担办事能力相关,甲骨文中多写作近似“工”的形状，像一件巧具的握柄与横向器身构成的简洁字形,False,4,4,任壬妊貔,semantics/radical_images/R167.png,curated
+R168,冖,U+5196,character,冖，覆也。——《说文 • 冖部》,表示与覆盖、遮蔽或帐棚式封闭空间相关。,甲骨文像一顶上方平覆、两侧下垂的帐棚或帷幕，整体呈开口向下的覆盖形。,False,4,4,冟娩冥㝃,semantics/radical_images/R168.png,drawn
+R169,文,U+6587,character,刻画在岩壁、甲骨上的象形字,表示刻画在岩壁、甲骨上的图画性表义符号，与文字记录、图纹刻画相关。,甲骨文中像由多条线段交错组成的纹样，简体形体可概括为四段交错的线条。,False,4,4,吝文紊麐,semantics/radical_images/R169.png,curated
+R170,鼄,U+9F04,character,注：古籍多以“蛛”代替“鼄”。 蛛，鼄或从虫。——《说文 • 黽部》 鼄,表示蜘蛛，或与吐丝结网、捕食昆虫等特征相关。,甲骨文字形像一只躯体很小而足爪夸张张开的昆虫，腹部常加一至三横作指事符号，表示腹内藏有可吐出的丝线。,False,4,4,姝殊誅鼄,semantics/radical_images/R170.png,curated
+R171,至,U+81F3,character,回到家中倒卧休息,表示到达后倒卧休息，与归家、卧床、居室、留宿等意义相关,甲骨文像一个倒写的人形“交”下加一横，横画表示地板或床铺，整体呈倒地而卧之状,False,4,4,姪室耋耊,semantics/radical_images/R171.png,font
+R172,身,U+8EAB,character,妇女怀孕,表示妇女怀胎、腹部隆起等与妊娠相关的意思,甲骨文字形像一名腹部圆隆的女子或人，常突出腹部，腹中有时加一点表示胎儿。,False,4,4,孕殷腹身,semantics/radical_images/R172.png,curated
+R173,尸,U+5C38,character,代替死者受人祭拜的人,表示代替死者坐在祭位上受人祭拜的活人，也与祭悼礼俗相关。,甲骨文中的「尸」像一个人屈身静坐，头身分明，整体呈坐人之状。,False,4,4,尸屎死痍,semantics/radical_images/R173.png,curated
+R174,屯,U+5C6F,character,手持良种胚芽，应季栽种,表示手持萌发胚芽、适时栽种，或与草木初生、萌发艰难相关,甲骨文像一手抓持一枚刚萌发的种籽胚芽，芽尖上冒、胚根下生，手形与胚芽上下相配,False,4,4,屯春萅沌,semantics/radical_images/R174.png,curated
+R175,黄,U+9EC4,character,用赤褐色泥浆涂抹的醒目靶心,表示箭靶上用赤褐色泥浆涂出的醒目靶心，也与黄色、黄水浸染相关。,甲骨文字形像一支箭对着方框或圆圈的箭靶，靶内加一短横指示目标，有的箭杆上也再加一横。,False,4,4,廣潢黃黄,semantics/radical_images/R175.png,rubbing
+R176,巳,U+5DF3,character,包裹在襁褓中的新生儿,表示包裹在襁褓中的新生儿，与初生幼儿、生育及以幼儿为对象的教养或祭祀相关。,甲骨文像一个被襁褓包裹、仅露出头部的婴儿，整体为包裹之形，上部似头，下部作环抱收束。,False,4,4,改汜祀禩,semantics/radical_images/R176.png,curated
+R177,㣇,U+38C7,character,长鬃兽形，首部方折、背鬣斜出（说文：修豪兽）,表示毛发、鬣刺或兽体外部竖张之物，也可引申与外露、张扬之态相关。,甲骨文中该部件上部近似兽首或躯体的简笔轮廓，下方常拖出一长笔，并带几道斜撇，像披散的长毛、尾鬣或刺毛。,False,3,4,朁豪𩫚,semantics/radical_images/R177.png,rubbing
+R178,角,U+89D2,character,牛、兽头上弯曲坚硬的自卫器官 jiǎo,表示与牛、兽头上弯曲坚硬的角及其取角、棱角等意义相关。,甲骨文像牛或其他大型动物头上弯曲、尖硬、带纹路的角，整体呈弯尖上挑之形。,False,4,4,桷角解觳,semantics/radical_images/R178.png,curated
+R179,老,U+8001,character,古代对年长大臣的尊称,表示年长、衰老或老者身份相关。,甲骨文像一位头戴冠冕、长发、手拄杖的人形长者。,False,4,4,老考耋耊,semantics/radical_images/R179.png,curated
+R180,丯,U+4E2F,character,注：古籍以“契”代替“丯”和“㓞”。,表示在木棒、木片等条形物上契刻多道刻痕，并与凭刻痕记数、记事相关。,甲骨文中该部件像一条竖直的条形载体，上加三道横画，呈现条形物上被连续刻划出多道痕迹的样子。,False,3,3,㓞丯𩏏,semantics/radical_images/R180.png,font
+R181,冬,U+51AC,character,结束一个纪事、纪时周期,表示终结、结束一个纪事或纪时周期,甲骨文中像在一条结绳的两端各作绳结，并加点作指事符号，有的绳结写成空心小圈,False,3,3,㚵終冬,semantics/radical_images/R181.png,font
+R182,㠯,U+382F,character,注：由于字源不明、“厶”和“㠯”的关系混乱，古籍中“厶”和“㠯”都鲜有独,表示未见天日、头部朝下的临产胎儿，或与这种胎儿形象及其引申义相关。,甲骨文字形像倒写的“巳”，整体呈卷曲胎体之状，头部朝下。,False,3,3,㠯以㭒,semantics/radical_images/R182.png,font
+R183,丩,U+4E29,character,注：“丩”成为单纯字件后，篆文再加“丝”另造“纠”代替。 丩，相纠缭也。,表示绳线相互缠结、打结的意思，与纠缭相关。,甲骨文字形像两根绳头打结在一起，上部作弯曲交合之形，下部垂连成竖。,False,3,3,䝭丩句,semantics/radical_images/R183.png,font
+R184,革,U+9769,character,持刀剔除兽皮的毛,表示剔除兽毛、鞣治兽皮，与兽皮加工或除去表层之义相关。,甲骨文中像双手持工具操作之形，整体突出两手配合剥治兽皮的姿态。,False,3,3,䨣霸革,semantics/radical_images/R184.png,curated
+R185,冎,U+518E,character,注：古籍多以“剐”代替“冎”。 冎，剔人肉置其骨也。——《说文 • 冎部,表示与剔除筋肉后显露的骨骼、骨节或剔骨行为相关。,甲骨文像一块筋肉已被剔净的骨关节，整体轮廓弯曲，中部凸起如骨节。,False,3,3,䯉冎剮,semantics/radical_images/R185.png,curated
+R186,乇,U+4E47,character,注：古籍多以“托”代替“乇”。 乇，借为寄乇、委乇字。别作侂，託。——《,表示向上托举、承托的动作，与用手向上用力举物相关,甲骨文中像一只方向朝上的“力”，整体呈上举之势，表现手臂向上托起的形态,False,3,3,乇亳宅,semantics/radical_images/R186.png,curated
+R187,交,U+4EA4,character,反叉两腿而立,表示反叉两腿站立，或与两腿交错、人身姿态相关。,甲骨文中像一个人左右两腿交叉错立，下部呈交叉分开的腿形。,False,3,3,交效烄,semantics/radical_images/R187.png,rubbing
+R188,入,U+5165,character,收存物品，加盖封藏,表示收存物品、加盖封藏，与纳入、内收之义相关,甲骨文字形像盒盖向下，整体呈上覆下合的简略形态,False,2,3,仌入,semantics/radical_images/R188.png,curated
+R189,二,U+4E8C,character,由混沌分化出来的天地两极,表示由混沌太初分化出来的天、地两极。,甲骨文中该部件像上下并列的两横，上横指天、下横指地。,False,3,3,兂元典,semantics/radical_images/R189.png,font
+R190,六,U+516D,character,庐，由四壁以及屋顶和地面两面构成的立体空间 lù,表示庐、房屋空间，与四壁及屋顶地面构成的居住空间相关。,甲骨文中像房屋外形框架，有立墙、斜顶，部分字形还突出屋脊。,False,2,3,六陸,semantics/radical_images/R190.png,font
+R191,晶,U+6676,character,夜空中莹亮闪烁的星光,表示夜幕中众多发光天体或星群闪烁的意义；与星光、星群相关。,甲骨文字形像三个并列的“日”形，表示多颗发光天体同现夜空。,False,3,3,參星櫑,semantics/radical_images/R191.png,curated
+R192,𠃊,U+200CA,character,曲尺形折笔，隐曲遮蔽之形,表示弯曲、回环或牵引的形态动作，与包裹、弯身、延伸等意义相关。,甲骨文中该部件多写作一笔弯折的弧线，线条短而曲，末端常略带钩势。,False,3,3,叵委建,semantics/radical_images/R192.png,drawn
+R193,甶,U+7536,character,鬼头之形，尖顶椭圆内有十字纹（囟、鬼所从）,表示囊装、束扎成团之物，与包裹保存、收贮管理的物品相关,甲骨文中多作外廓封闭的椭圆或方囊状，内部加一两道纵横分画或交错纹，像袋中有物或线团缠束的样子,False,3,3,囟甶鹵,semantics/radical_images/R193.png,rubbing
+R194,𠦪,U+209AA,character,丛生丰草之形，茎上出斜枝（奉、奏所从）,表示上端开张的杆状或枝穗状器物，与持举祭献、指挥等动作相关,甲骨文中多像一根直立主干，上部伸出数道短横或斜枝，整体呈枝穗或尾饰向外张开的样子,False,3,3,奉奏𠦪,semantics/radical_images/R194.png,font
+R195,它,U+5B83,character,蛇，头尖身长的无足爬行动物,表示蛇，与蛇类、蜿曲爬行之物相关。,甲骨文像头尖身长的无足爬行动物，前端常作箭号般尖头，身躯细长而弯曲下垂。,False,3,3,它𢻫施,semantics/radical_images/R195.png,curated
+R196,矛,U+77DB,character,矛盾 矛头 / 长矛 矛，酋矛也。建于兵车，长二丈，象形。——《说文》,表示与长柄尖锋兵器、刺杀作战相关。,甲骨文中像一件上端具尖锋、下接长柄的武器，整体呈细长直立之形。,False,3,3,害懋楙,semantics/radical_images/R196.png,drawn
+R197,巾,U+5DFE,character,远古先民用于遮羞的草裙,表示与遮羞草裙、巾帛衣物相关。,甲骨文像倒写的“屮”，笔形下垂，像系缀后向下披垂的草茎。,False,3,3,巾帛敝,semantics/radical_images/R197.png,rubbing
+R198,彔,U+5F54,character,注：古籍多以“录”代替“彔”。,表示用辘轳、吊索和水袋从井下汲水，或与井水相关。,甲骨文字形像井架与吊索下悬一只水袋，部分字形还在旁边或下方加两点表示漏滴的水。,False,3,3,彔录绿,semantics/radical_images/R198.png,curated
+R199,齊,U+9F4A,character,禾麦吐穗齐平之形，三穗并列,表示整齐、齐平或使诸物并列一致之义。,甲骨文中多写成中部数笔并列、上下有横画收束的对称形，像几束穗芒齐头排列。,False,3,3,櫅穧齊,semantics/radical_images/R199.png,font
+R200,氒,U+6C12,character,木橛之形，顶横下钩（厥之初文）,表示以小勺舀取、斟注液体的动作，或与酒勺一类取液工具相关。,甲骨文中该部件大致像上部略张、下接长柄并微弯的器形，笔画简短而轮廓清楚，近似一把小勺。,False,3,3,氒酌𠯑,semantics/radical_images/R200.png,curated
+R201,西,U+897F,character,古代女性装行李的囊袋,表示与囊袋、盛装行李的器物相关。,甲骨文中像一个用绳带纵横缠绕、束扎成形的囊袋，有时将交错绳带简化作“乂”。,False,3,3,洒西覃,semantics/radical_images/R201.png,curated
+R202,寅,U+5BC5,character,对着箭靶射箭练兵,表示对着箭靶射箭练兵，以及由此引申的军事操练、瞄靶等活动相关。,甲骨文中像“矢”的箭形上加一个表示靶心的圆圈，圈内有时再加一横，显出箭竿穿射靶心的样子。,False,3,3,演瞚縯,semantics/radical_images/R202.png,curated
+R203,萬,U+842C,character,数量巨大的蝎子,表示蝎子，或与数量巨大、繁多之义相关。,甲骨文形体像一只尖头、双螯张开、带长尾的蝎子，整体呈虫身外张的象形轮廓。,False,3,3,澫禺萬,semantics/radical_images/R203.png,curated
+R204,畀,U+7540,character,畀付 畀予 / 付畀 投畀 委畀 ，举也。——《说文 • 廾部》 ，举也,表示双手举物并交托、付与的动作，与托付、委托有关。,甲骨文上部像一个方形囊袋，下部像两手分张上举承托，整体呈上下组合之形。,False,3,3,濞畀鼻,semantics/radical_images/R204.png,curated
+R205,而,U+800C,character,胡须,表示胡须；与下巴上的须发相关。,甲骨文中像下唇之下垂着成束的须发，整体呈口下有多缕下垂笔画之形。,False,3,3,而聝須,semantics/radical_images/R205.png,rubbing
+R206,鹵,U+9E75,character,烹调必备的天然盐,表示盐、卤及腌渍加工之义，与装在囊袋中的天然盐和腌制食品相关,甲骨文像一个囊袋形的“西”中加几点，几点表示袋中盐粒,False,3,3,覃迺𠧟,semantics/radical_images/R206.png,curated
+R207,麑,U+9E91,character,麑鹿 麑母 / 麋麑 麑，鹿子。——《玉篇 • 鹿部》 麛，《说文》：“,表示幼鹿、小鹿，或与鹿类幼体相关。,甲骨文字形像一只侧身的小鹿，身躯与四足分明，头部未生角，以突出其幼小特征。,False,3,3,鹿麇麋,semantics/radical_images/R207.png,curated
+R208,黽,U+9EFD,character,蛙黾的正视形，圆腹、四肢外张,表示/与蛙、鳖、鼉这类两栖或爬行的水生动物相关，作构字部件时多承担表义作用。,甲骨文中该部件多像俯视的蛙类动物，头部较宽并见双目，躯干居中，四肢向两侧或下方分张。,False,3,3,黽黿鼉,semantics/radical_images/R208.png,curated
+R209,幸,U+5E78,character,将重罪犯或死囚脚颈连锁,表示将重罪犯或死囚脚颈连锁，与拘束、防逃的刑具或束缚行为相关。,甲骨文中像由颈枷与左右脚镣组合成的重锁刑具，下部两足形常作“夂”“止”的变形，也有简写成半“竹”形或“屮”形者。,False,2,2,幸逸,semantics/radical_images/R209.png,rubbing
+R210,缶,U+7F36,character,用杵棒在泥池里捣拌制陶的粘土,表示捣泥制陶，与用杵棒在泥池中搅捣粘土以制作瓦器相关。,甲骨文中像一根杵棒配合泥池之形，常见上部作杵形、下部作口形池槽。,False,2,2,㯱𡜊,semantics/radical_images/R210.png,font
+R211,言,U+8A00,character,鼓舌说话,表示说话、言语或誓言等与口头表达相关的意义。,甲骨文像“舌”形上方加一短横作指事符号，有的字形还会再添一横。,False,2,2,䜌竟,semantics/radical_images/R211.png,curated
+R212,丘,U+4E18,character,两峰相连的山，小土山,表示与山丘、高起土阜相关。,甲骨文形似山字而仅有两个相连峰头，峰尖突出于地平线。,False,2,2,丘疐,semantics/radical_images/R212.png,curated
+R213,气,U+6C14,character,自然界均匀扩散的第三态物质,表示与天地间均匀扩散、飘逸的汽流或气体相关。,甲骨文字形像在表示天地的上下两横之间加一横指事符号，形成三横并列的样子。,False,2,2,乎气,semantics/radical_images/R213.png,curated
+R214,九,U+4E5D,character,伸手掏摸探究，力求确定,表示伸手掏摸、试探探究并力求确定情况。,甲骨文中像由大臂“厷”和手形“又”混合而成，整体呈伸臂探手、屈曲掏摸的形态。,False,2,2,九宄,semantics/radical_images/R214.png,curated
+R215,云,U+4E91,character,龙卷风气团在天空旋转着移动,表示龙卷风气团在天空旋转着移动，与旋卷气流、云气现象相关。,甲骨文字形像“二”表示天空，其下配回形旋卷的线条，整体如空中盘旋移动的气流。,False,2,2,云雲,semantics/radical_images/R215.png,curated
+R216,亥,U+4EA5,character,地支第十二位，与天干配合纪时,表示呼吸不畅、喉咙受刺激而咳嗽，也与颈脖受约束、不自由的状态相关。,甲骨文中像由“方”字所示枷锁形体省去右半边而成，呈现颈部受限的半边枷锁式笔画形态。,False,2,2,亥羲,semantics/radical_images/R216.png,curated
+R217,今,U+4ECA,character,低头吟语,表示低头吟语、俯首发声等动作状态，与向下开口、口中出声相关,甲骨文字形像一个上下颠倒的“口”，下方再加一短横指事符号，整体呈朝下张嘴之状,False,2,2,今晻,semantics/radical_images/R217.png,curated
+R218,畐,U+7550,character,注：古籍多以“偪”和“福”代替“畐”。 畐，满也。——《说文 • 畐部》,表示富足、美满幸福；与以酒篓滤糟打酒所引申的福满之义相关,甲骨文中像一只酒坛及其上伸入的滤篓，整体呈器物轮廓、上部有伸入之形,False,2,2,偪畐,semantics/radical_images/R218.png,curated
+R219,兕,U+5155,character,兕虎 兕觥 兕爵 / 虎兕 蛟兕 犀兕 苍兕 青兕 虎兕出柙 兕，如野牛,表示与古代形体类似犀牛的野兽相关。,甲骨文像一头大耳巨兽，突出头部，大口，带兽足和长尾。,False,2,2,兕𤉡,semantics/radical_images/R219.png,curated
+R220,卅,U+5345,character,注：古籍多以“世”代替“丗”和“卋”（五卅运动） ，三十并也。古文省。—,表示三十、三个“十”的累加这一数词意义。,甲骨文中像三根并列的竖线，形似三条用于纪事的绳子并列。,False,2,2,卅𠦃,semantics/radical_images/R220.png,font
+R221,斗,U+6597,character,舀酒的勺子 dǒu,表示长柄勺子、舀酒器一类的器具，或与舀取酒液相关。,甲骨文字形像一个开口的“凵”形盛器旁连抓持之形，整体呈带长柄的勺子。,False,2,2,升斗,semantics/radical_images/R221.png,curated
+R222,干,U+5E72,character,狩猎、格斗的武器 ɡān,表示狩猎、格斗用的手持叉形武器，与攻击、防御等行为相关。,甲骨文像一件下有长柄、上端分叉的树杈利器，有时在两叉端再加尖石以示其锋利。,False,2,2,博干,semantics/radical_images/R222.png,font
+R223,卯,U+536F,character,穿门栓的“匚”形双头钉,表示与穿门栓的“匚”形双头钉、关门固定器具相关。,甲骨文字形中间常作两竖像两扇门板，左右配以成对的小笔或孔形，像钉在门板上的双头钉。,False,2,2,卯柳,semantics/radical_images/R223.png,font
+R224,厃,U+5383,character,厃，即危也。从人在厂上，或在山上，其义一也。——《六书故 • 地理二》,表示人在高崖上悬而危险，与高处临险、危惧相关。,甲骨文字形像山顶或巨石边伸出一块向下钩悬的悬崖，旁见人形立于其上。,False,2,2,危厃,semantics/radical_images/R224.png,font
+R225,門,U+9580,character,双扇门形，两扇带横档的门扉对立,表示与门、门户、出入或内外分隔相关。,甲骨文中的「門」多像两扇相对的门板立于门框之内，中间留出竖向空隙，整体近于对称。,False,2,2,問焛,semantics/radical_images/R225.png,curated
+R226,禺,U+79BA,character,手持怪兽面具舞蹈、表演,表示手持怪兽面具舞蹈、表演，与持面具使人不辨真相相关。,甲骨文中像上部为怪兽面具、下部带手持之形，整体呈人手操持面具的轮廓。,False,2,2,喁湡,semantics/radical_images/R226.png,curated
+R227,𦰩,U+26C29,character,正面人形，首作凵形、双臂交缚，象人被束于火上（堇、暵所从，旱祭之义）,表示受刑受难，与绞刑、火刑一类残酷刑罚相关。,甲骨文中该部件多作上部横展、中间竖贯、下部外分或点画的形态，整体近似受束缚的人形。,False,2,2,堇熯,semantics/radical_images/R227.png,drawn
+R228,𩫏,U+29ACF,character,城郭之形，中央方框、上下有亭台（墉、郭之初文）,表示与城墙、墙垣及夯土垒筑的防御性建筑相关。,甲骨文字形大致像一段竖立的墙体，外廓较整齐，内部常见并列短竖或横画，带有层层累筑的感觉。,False,2,2,墉𩫏,semantics/radical_images/R228.png,font
+R229,周,U+5468,character,封地而建、筑墙划界的围墙,表示封地、围墙划界形成的封闭区域，与领地分划、围合建置相关。,甲骨文中像一个有边界的空间，内部被纵横线反复切分成若干小块，形似分区的田畴。,False,2,2,婤稠,semantics/radical_images/R229.png,curated
+R230,宁,U+5B81,character,将玉贝珍藏在宝匣抽屉 zhù,表示将玉贝等贵重珍宝贮藏在精致宝匣抽屉中的意义。,甲骨文字形像匣膛滑道中的一只抽屉，两端各有拉手，整体呈类似“中”字的结构，有时抽屉中加一点。,False,2,2,宁貯,semantics/radical_images/R230.png,curated
+R231,屰,U+5C70,character,注：古籍多以“逆”代替“屰”。 屰，不顺也。——《说文 • 干部》 屰，,表示逆行、不顺、方向相反相关。,甲骨文中像一个倒写的“大”字，呈上下颠倒的人形，伸臂分腿。,False,2,2,屰逆,semantics/radical_images/R231.png,curated
+R232,帝,U+5E1D,character,在树杈上系枝为巢，开创巢居时代,表示在树杈上系扎枝条、缔枝为巢；与树上巢居的构筑和系束加固相关。,甲骨文字形像“木”上端加一横，顶端又有似“才”的架木形，并配圆圈式指事符号，表现树杈上搭架并系束枝条。,False,2,2,帝禘,semantics/radical_images/R232.png,font
+R233,廌,U+5ECC,character,解廌 皮廌 廌，灋也。——《广雅 • 释诂一》 廌，解廌，兽也。似山牛，,表示神兽解廌，与你所辨是非、决讼执法相关,甲骨文像一只兽形，突出头上长角，整体呈带角的豸状轮廓,False,2,2,廌慶,semantics/radical_images/R233.png,curated
+R234,尗,U+5C17,character,尊长手执干戈表演祭亡舞蹈，且舞且叹,表示执干而舞、哀号叹息的祭亡仪式，与尊长持武器祭祀亡者的动作相关,甲骨文中像上部为干戈之形、下或旁见省作“兮”的分笔，整体呈手执兵器而有叹息意符的组合,False,2,2,忒惄,semantics/radical_images/R234.png,curated
+R235,戌,U+620C,character,战斧，比戊更大的武器,表示与大型战斧、武力征伐相关。,甲骨文像一把比“戊”更大的戈斧，斜竖如长柄，旁出短横或斜笔作刃，整体显得宽大有力。,False,2,2,戌成,semantics/radical_images/R235.png,curated
+R236,禽,U+79BD,character,一边吟诵鸟鸣声吸引鸟雀，一边持网捕鸟,表示口中吟诵鸟鸣以引诱鸟雀、手持网罩捕鸟，与捕捉鸟雀有关。,甲骨文像一个开口朝上的网罩，下配变形的“又”作抓持之形，整体如手持网具。,False,2,2,擒禽,semantics/radical_images/R236.png,drawn
+R237,方,U+65B9,character,放逐，剃发披枷，流放边疆,表示放逐受刑、边疆流放之义；与罪人被披枷约束、发配荒远之地相关,甲骨文像一个人形上加剃发或刺字的指事横画，并配以横向枷械之形，笔画呈人形与一横或带短竖的横框组合,False,2,2,旁防,semantics/radical_images/R237.png,curated
+R238,燕,U+71D5,character,一种喜欢在民居筑巢、呢喃蜜语的候鸟,表示候鸟燕子；与春时飞鸟、莺歌燕舞等意象相关。,甲骨文像一只鸟，鸟头鸟喙明显，双翼展开，尾巴呈剪形。,False,2,2,曣燕,semantics/radical_images/R238.png,curated
+R239,盾,U+76FE,character,盾把 盾牌 盾形 / 后盾 金盾 蓝盾 银盾 矛盾 掌五兵五盾。——《周,表示盾牌、持盾防护；与护身御敌、遮蔽头目相关。,甲骨文像一面较大的挡牌，牌背有加固条与抓手，或像手持护牌举在头上。,False,2,2,毌盾,semantics/radical_images/R239.png,font
+R240,襄,U+8944,character,利用农械的辅助或妇女的协助高效播种,表示播种、耕作时借助器具或人力以提高效率的意思。,甲骨文像一人头顶盛器，旁边点出几粒散落的种子，呈边走边撒播之状。,False,2,2,瀼襄,semantics/radical_images/R240.png,font
+R241,爵,U+7235,character,类似鼎的祭祀酒器,表示祭祀酒器、温酒饮用相关。,甲骨文中像一个有修长饮嘴、伞状小铜柱、手把和三只高挑足的三足盛器。,False,2,2,灂爵,semantics/radical_images/R241.png,curated
+R242,能,U+80FD,character,威猛无比的熊,表示与熊这类大型猛兽相关,甲骨文字形像猛兽张开大嘴、伸出利爪，突出兽口与爪牙的形态,False,2,2,熊能,semantics/radical_images/R242.png,font
+R243,象,U+8C61,character,鼻子超长、形体超大的动物,表示大象这一鼻子超长、体形超大的动物，或与大兽形象相关。,甲骨文字形像一只前伸长鼻、大口、身躯肥大并带四肢尾巴的兽形，部分简体省去耳朵轮廓。,False,2,2,爲象,semantics/radical_images/R243.png,curated
+R244,鬼,U+9B3C,character,巫师头戴面具所扮的恶魔精怪,表示与戴面具的巫师、鬼怪意象及祭祀驱邪活动相关。,甲骨文像一个头戴巨大面具的人形，上部突出如面具或鬼头，下部作站立的人身。,False,2,2,畏醜,semantics/radical_images/R244.png,curated
+R245,𠤕,U+20915,character,人仰首张口回顾之形，旁有杖笔（疑之初文）,表示人在行路中停顿、徘徊，与迟疑不决相关。,甲骨文中该部件常以一竖为主干，旁出短斜笔，下部略呈分叉，近似侧立的人形或岔开的脚步。,False,2,2,疑𠤗,semantics/radical_images/R245.png,drawn
+R246,交叉环符,,symbol,交叉缠结的环状笔画，象丝缕交缠之形,作构件时表示丝缕、绳索交缠纠结，与缠绕、纠结义相关。,甲骨文中上部作一闭合的环，其下垂出两股长笔，或在环下交叉成X形。,False,2,2,瘥繆,semantics/radical_images/R246.png,curated
+R247,臀,U+81C0,character,臀部 臀杖 / 肥臀 宽臀 美臀 丰乳肥臀 臀，尻也。——《声类》 姤臀,表示与臀部、人体后侧腰腿之间隆起且坐时着力的部位相关。,甲骨文字形像一个人形后面加一枚半圆形指事符号，用来指示身体后侧的隆起部位。,False,2,2,臀𡱂,semantics/radical_images/R247.png,font
+R248,蝉,U+8749,character,蝉蜕 蝉翼 蝉联 / 寒蝉 秋蝉 金蝉 幼蝉 蝉，以旁鸣者。——《说文》,表示蝉这种会鸣叫的昆虫，也与蝉鸣、蝉蜕等意义相关。,甲骨文字形像一只大头、双翼展开、劲足突出的昆虫。,False,2,2,蝉蟬,semantics/radical_images/R248.png,rubbing
+R249,車,U+8ECA,character,车形，横轴两端带网纹车轮、竖辕上有弧形车衡,表示车辆、车乘或运载活动相关的意义。,甲骨文中该部件多作中间一条竖线贯穿、上下配横画，左右伸展，整体像车轴联结车体与两侧车轮的形状。,False,2,2,車輦,semantics/radical_images/R249.png,curated
+R250,長,U+9577,character,长发之人形，发在上、足在下，象扶杖长者,表示长、延长、增长或年长一类意义。,甲骨文中多作人形并突出头发或发饰向后下方伸长下垂，整体有细长延展之状。,False,2,2,長镸,semantics/radical_images/R250.png,font
+R251,麗,U+9E97,character,鹿首饰对角之形，双角网格华美（丽之初文）,与成双并列、附着成文的形象相关，在「驪」中更可能主要兼表音，表义作用不够确定。,甲骨文中可想作左右对称的复形，上部像两组并列下垂的小点画或短竖，下部再以横画或框形承托。,False,2,2,驪麗,semantics/radical_images/R251.png,font
+R252,齒,U+9F52,character,口腔正视之形，内列上下排齿,表示牙齿，作为构字部件时常与口齿、咬啮或牙病等意义相关。,甲骨文中该部件常像口中并列显出的牙列，外有近口形轮廓，内排数个短竖或短齿状笔画。,False,2,2,齒齲,semantics/radical_images/R252.png,curated
+R253,羍,U+7F8D,character,注：古籍多以“幸”代替“㚔”、“羍”、“𦍒”、“𡴘”。,表示脚颈连锁的刑具，与拘系重罪犯或死囚的刑罚相关。,甲骨文字形像上部为颈枷、下部连着左右分出的脚镣重锁，整体呈上横下垂并分叉的束缚之状。,False,1,1,羍,semantics/radical_images/R253.png,rubbing
+R254,司,U+53F8,character,掌权执法，判案施刑,表示掌权执法、问审判案，与权力裁断、审理案件相关。,甲骨文字形像上部一支近似“卜”形的权杖，下部配一个方框状“口”形，组合成问审之形。,False,1,1,㚸,semantics/radical_images/R254.png,font
+R255,南,U+5357,character,远古时期流行于闽越水域的船上吊鼓,表示系吊于舟中的小鼓，与水上祭祀及击鼓伴奏相关。,甲骨文中像木船之中系挂一个绳结或吊物，整体呈舟形承载悬吊物的样子。,False,1,1,㱿,semantics/radical_images/R255.png,font
+R256,七,U+4E03,character,切分,表示切分；作为构字部件时与切割、分开之义相关。,甲骨文字形像在一横上加一竖，一横表示整体，一竖表示从中切分。,False,1,1,七,semantics/radical_images/R256.png,font
+R257,上,U+4E0A,character,名词，与地相对的天,表示天、上方或朝天的方向。,甲骨文作上下两横，底横较长、顶横较短，以短横在上示天。,False,1,1,上,semantics/radical_images/R257.png,font
+R258,下,U+4E0B,character,与天相对的地,表示与天相对的地、朝地方向相关。,甲骨文字形由上下两横构成，顶端一横较长，底端一横较短。,False,1,1,下,semantics/radical_images/R258.png,font
+R259,亅,U+4E85,character,纵向弧笔，下端带钩,表示钩取、牵引一类动作义，或与弯钩状器物相关,甲骨文中该部件多作一竖下垂而末端微屈成钩的笔形，整体细长而带钩势,False,1,1,亅,semantics/radical_images/R259.png,font
+R260,尹,U+5C39,character,手执权杖，管理事务,表示手执权杖、治理事务，与主管官员和统治管理相关。,甲骨文中像一只手形的“又”抓握一根斜竖的权杖，整体呈手执器杖之形。,False,1,1,伊,semantics/radical_images/R260.png,font
+R261,克,U+514B,character,杀人祭天，以除天灾,表示杀人剔肉祭天、祈求消除天灾之义。,甲骨文像一个张大嘴巴惨叫、身体蜷缩的人形，有时在人形上方再加血滴。,False,1,1,克,semantics/radical_images/R261.png,curated
+R262,囟,U+56DF,character,注：古籍多以“細”代替“囟”。古籍有时也假借“囟”代替字形相近的“”（脑,表示头顶囟门、脑盖等头部部位，也可泛指与头部相关的形象。,甲骨文字形像细丝纵横交错后缠成一团，整体近菱形或椭圆形。,False,1,1,兒,semantics/radical_images/R262.png,curated
+R263,兩,U+5169,character,开口朝下的框形内含入形（两之初文）,表示成双、并列或与数量二相关的意义。,甲骨文中该部件多作左右对称之形，上部像横画或框形支撑，下部并列两组斜短笔，显出两物相对的样子。,False,1,1,兩,semantics/radical_images/R263.png,font
+R264,弗,U+5F17,character,捆绑矛枪、干戈，休战养息,表示捆绑兵械、休战养息之义，与用绳束缚箭矛干戈相关。,甲骨文中像中部并列竖画夹着横向束缚之形，整体呈以绳索捆扎杆状兵械的样子。,False,1,1,刜,semantics/radical_images/R264.png,curated
+R265,豖,U+8C56,character,豖豖 豖，豕绊足行豖豖。——《说文 • 豕部》 豖，从豕，系二足，指事。,表示将猪腿捆绑、使其只能小步行走的状态，与猪被绊足而笨拙行走相关。,字形大体像“豕”，并在前腿位置加出短竖或系缚记号，突出两足被束联的样子。,False,1,1,剢,semantics/radical_images/R265.png,font
+R266,鼻,U+9F3B,character,脸部中央突出的呼吸器官,表示与鼻子、嗅觉或割鼻等鼻部行为相关。,甲骨文像脸部正中央突出的鼻子，其后增加似蛇信的短笔以提示感觉功能。,False,1,1,劓,semantics/radical_images/R266.png,font
+R267,卌,U+534C,character,"四十的合书，四个""十""字竖笔下端相连",数词，表示四十，为“四”“十”的合书，多独用。,甲骨文中作四道竖笔并列，下端以横向或弧形笔画相连。,False,1,1,卌,semantics/radical_images/R267.png,font
+R268,畢,U+7562,character,长柄田网，田猎时捕捉鸟兽的网具,作构件时表示田猎用的长柄网具，与捕捉、掩取义相关。,甲骨文中像带长柄的网，网头在上、柄在下，柄上或有横臂。,False,1,1,卓,semantics/radical_images/R268.png,font
+R269,右,U+53F3,character,"右手形，""又""的方位变体，表以手扶助、佑助之义",作构件时表示以手施加动作，与扶助、开启等手部动作相关。,甲骨文中作侧视的手形，以三指代五指，位于字的一侧。,False,1,1,启,semantics/radical_images/R269.png,font
+R270,亚,U+4E9A,character,堆叠陪葬品的帝王大墓，仿照帝王生前宫殿建造的“第二宫殿”,与帝王大墓、冥宫式陪葬结构相关。,甲骨文中像中央一处主墓室、四周对称分布配殿或小墓室的方框式构形。,False,1,1,噎,semantics/radical_images/R270.png,drawn
+R271,墨,U+58A8,character,松烟灰制成的黑色泥块状颜料,表示黑色颜料、黑泥之义，与书写用墨相关。,字形可看作上部为表黑色的“黑”、下部为“土”，整体呈上下组合。,False,1,1,墨,semantics/radical_images/R271.png,rubbing
+R272,壺,U+58FA,character,壶形容器，尖盖、鼓腹带横耳、圈足,表示与容器、盛装器物相关。,甲骨文中该部件多像一件腹部鼓起、口部较收、整体近对称的器皿形，外轮廓明显。,False,1,1,壺,semantics/radical_images/R272.png,curated
+R273,夭,U+592D,character,女子妖娆起舞,表示女子妖娆起舞，与徒手舞蹈和舞姿动作相关。,甲骨文字形像一个人舞动两臂而起舞的样子，整体呈人形舒展姿态。,False,1,1,夭,semantics/radical_images/R273.png,curated
+R274,𦣞,U+268DE,character,梳篦之形，竖置、齿纹密布（姬所从）,表示胸部或乳房丰隆的身体特征，与女性体貌之美相关。,甲骨文字形大致像胸前左右并列的两处隆起，笔画简短而成对呼应。,False,1,1,姬,semantics/radical_images/R274.png,curated
+R275,妾,U+59BE,character,被被剥夺自由、被迫为他人服务的女子,表示受罚后失去自由、被迫服事他人的女子或女奴一类意义。,甲骨文中该部件上部像“辛”形刑具，下部像“女”形人体，呈上下组合的字形。,False,1,1,婢,semantics/radical_images/R275.png,curated
+R276,枼,U+67BC,character,注：古籍多以“葉”代替“枼”和“楪”。 枼，楄也；枼，薄也。——《说文,表示与树叶、草木叶片及薄片、轻薄之义相关。,甲骨文字形像一根主干上分出枝条，枝端密生叶片，整体呈树木枝叶繁茂之状。,False,1,1,媟,semantics/radical_images/R276.png,curated
+R277,戠,U+6220,character,注：“戠”是“識”（识）的本字；古籍多以“識”代“戠”。 戠，职识字从此,表示辨识、识别武器归属或相关标志,甲骨文字形由表示言说的部分与戈形武器组合，呈一侧似戈、一侧似言的合体结构,False,1,1,嬂,semantics/radical_images/R277.png,font
+R278,先,U+5148,character,走在他人前面,表示抢先前进、走在他人前面并先到之义，与移动、在前相关。,甲骨文字形上部像省写的人形，下部像“之”所示的腿脚或脚趾，整体呈人迈步向前的样子。,False,1,1,宪,semantics/radical_images/R278.png,font
+R279,丵,U+4E35,character,注：古籍多以“撲”代替“菐”和“丵”。,表示手持多齿勾杀武器、冲锋搏杀之义。,甲骨文中像上部多齿尖刃成丛并列竖出、下部似有持握之形，整体呈多齿利器的样子。,False,1,1,對,semantics/radical_images/R279.png,drawn
+R280,毛,U+6BDB,character,地上长草,表示地上长草、草木丛生之义，后也常与毛发、兽毛相关。,甲骨文里像几簇细草或细毛自下而上分叉伸出，下部常见着地的基形。,False,1,1,尾,semantics/radical_images/R280.png,symbol
+R281,巫,U+5DEB,character,通神者以奇巧法器祝祷降神,表示手持巧具祝祷降神的通神者，或与巫祝、降神祭祀相关。,甲骨文多写作一“工”旁配一“又”作持握之形，或并列两个“工”状巧具，像祭祀时手持法器施术。,False,1,1,巫,semantics/radical_images/R281.png,font
+R282,币,U+5E01,character,古人作为高级赠品的小块绣帛,表示小块丝帛、珍贵礼物或财货，与作为高级赠品的精致绣帛相关。,字形可抓住“巾”形下垂的帛布轮廓，并在上方加一短撇作指事，整体像上有记号、下有垂布的小块丝帛。,False,1,1,帀,semantics/radical_images/R282.png,curated
+R283,帶,U+5E36,character,束带之形，中有交结、上有竖饰、下垂佩巾,表示束系、佩带之物，与腰带、缠束或系连相关。,甲骨文中该部件多像一条居中的带身，两侧或下方伸出短画或垂饰，整体有系带悬垂之形。,False,1,1,帶,semantics/radical_images/R283.png,font
+R284,廿,U+5EFF,character,注：“廿”只见于古文；现代汉语多以词组“二十”代替单字的“廿”。 廿二日,表示二十、两个十累加的数义,甲骨文中像两根并列的纪事绳子，呈两条竖线并列的笔画形态,False,1,1,廿,semantics/radical_images/R284.png,font
+R285,弋,U+5F0B,character,尾端系绳的木制短箭,表示与尾端系绳、带倒钩短箭一类捕猎工具相关。,甲骨文中像一支带倒钩的短箭，下端加圆圈或简化符号表示系束之绳。,False,1,1,弋,semantics/radical_images/R285.png,curated
+R286,缠绕符,,symbol,螺旋缠绕笔画，象绳索缠绕于主体之形（如弔象人身缠矰缴）,作构件时表示绳索、矰缴缠绕于主体之上，与缠绕、系缚义相关，不单独成字。,甲骨文中作8字形的双环曲笔，绕于主体构件的中下部，尾端向外曳出。,False,1,1,弔,semantics/radical_images/R286.png,symbol
+R287,穴室符,,symbol,有出入口的穴室、通道之形（如复象城邑通道，往来出入）,作构件时表示有出入口的居室或通道，与往来、出入义相关。,甲骨文中作纵置的长方形室形，两端各有出口，或中间分为数室。,False,1,1,复,semantics/radical_images/R287.png,symbol
+R288,齿刀,,symbol,带齿刃的刀具之形，纵置、上端有环形曲首（徵所从）,作构件时表示带齿刃的刀类器具，不单独成字。,甲骨文中作纵置的刀形，刃部带齿，上端有环形或弯曲的刀首。,False,1,1,徵,semantics/radical_images/R288.png,symbol
+R289,戊,U+620A,character,戈、斧组合的长柄武器,表示长柄武器，与戈、斧组合的威猛兵器相关。,甲骨文字形像一件长柄兵器，一侧见戈形斜刃，另一侧配有战斧形部件。,False,1,1,戊,semantics/radical_images/R289.png,font
+R290,或,U+6216,character,军队守卫的一方疆域,表示军队守卫的一方疆域，与武力守城、邦域边防相关,甲骨文中像城郭形的围框内配一戈，呈现以武器守卫城邑的字形特征,False,1,1,或,semantics/radical_images/R290.png,font
+R291,倒三角符,,symbol,倒置三角形笔画单元，尖端朝下的楔形符号,作构件时为附加的标识性符号，不单独成字，所表意义待考。,甲骨文中作尖端朝下的倒置三角形，上接一横画。,False,1,1,戠,semantics/radical_images/R291.png,symbol
+R292,拘,U+62D8,character,逮捕，捆绑嫌犯，看押,表示逮捕、捆绑、看押等意义相关。,字形由“手”与“句”组合，呈手部抓取并加以纠结缠束的形态特征。,False,1,1,拘,semantics/radical_images/R292.png,rubbing
+R293,斝,U+659D,character,斝耳 斝彝 / 彝斝 玉斝 樽斝 翠斝 走斝传觞 走斝飞觞 飞觥献斝 飞,表示与斝这种用于温酒的一耳两柱三足青铜爵、酒器有关。,甲骨文字形像一个鼎状圆口盛器，口沿上竖着两根小柱，柱顶微鼓，器内常加一点指示酒液。,False,1,1,斝,semantics/radical_images/R293.png,curated
+R294,每,U+6BCF,character,欣赏、崇拜生育率高的妇女,表示多产而受欣赏、崇拜的妇女，并与生育、繁盛相关。,上部像“美”省写后的一枝花枝，后又可讹简为“屮”或“十”，下部像“母”形。,False,1,1,晦,semantics/radical_images/R294.png,font
+R295,曲,U+66F2,character,将烧软的竹子揉折变弯，制造弧形结构 qū,表示弯曲、揉折成弧形；与将竹子烧软后折弯成形相关。,甲骨文字形像一截竹子被揉折成直角，呈明显转折的弯曲轮廓。,False,1,1,曲,semantics/radical_images/R295.png,font
+R296,元,U+5143,character,天地之始，混沌太初,表示天地之始、混沌太初，与你象的、时间性的、整体性的起始相关。,甲骨文中像人的上方加一表示“上”或“天”的符号，呈现人处于上方天空之下的字形特征。,False,1,1,朊,semantics/radical_images/R296.png,curated
+R297,夊,U+590A,character,注：“夊”（suī）只作为构字边旁存在，鲜见作为单独字形流通。 夊，行迟,表示缓慢行走、反向后退以及恭敬顺服、安定等意义相关。,甲骨文字形近倒写的“止”，像一只反向而行的脚，作“夊”时捺笔上端另有小出头以区别于“夂”。,False,1,1,朘,semantics/radical_images/R297.png,rubbing
+R298,比,U+6BD4,character,两人并肩挨着,表示两人并肩相挨、关系密近相关。,甲骨文像两个人并列而立，左右并排，形体与“从”相似但作相向并肩之状。,False,1,1,毖,semantics/radical_images/R298.png,font
+R299,氏,U+6C0F,character,远古相同血缘的宗族标记符号，以免同族通婚,表示同父系血缘的宗族标记，与辨识同族、避免同族通婚相关。,字形与“以”同源而更简化，整体像一条弯曲下垂的主笔带回折之势。,False,1,1,氏,semantics/radical_images/R299.png,curated
+R300,求,U+6C42,character,穿上毛皮外衣,表示穿上毛皮外衣，与毛皮衣着、御寒生存相关。,甲骨文像一只手抓着倒写的“毛”，以手揪持毛皮大衣的形态示意其义。,False,1,1,求,semantics/radical_images/R300.png,font
+R301,罙,U+7F59,character,注：作为动词时，古籍多以“探”代替“𥥍”、“𢲘”、“穼”、“罙”；作为形,表示深入洞穴探察、追索暗流，并由此引申为幽深、深远之义。,像上有穴口、下部附着探求之形并带点画表示小水的复合字形，整体呈入穴探察之状。,False,1,1,深,semantics/radical_images/R301.png,font
+R302,粦,U+7CA6,character,注：“粦”作为单纯字件后，加“火”另造“燐”代替。 燐，今作“粦”。——,表示磷火、鬼火一类在夜间闪烁游动的微光。,甲骨文字形像一个张臂分腿的人形，身旁缀有几笔细小火点，呈火星微闪之状。,False,1,1,潾,semantics/radical_images/R302.png,font
+R303,爾,U+723E,character,丝络交织之形，尖首朝上、横档居中、丝缕下垂,表示细密分列之状，或与近称指示、繁缛陈设相关,甲骨文中该部件多像中心一竖或主体两侧分出多条短画，呈左右对称、细笔散列的形态,False,1,1,爾,semantics/radical_images/R303.png,font
+R304,橐,U+6A50,character,古代可以束口的装行的大袋子,表示与囊袋、装载行李的器物相关。,甲骨文字形像一个装有物品、可束口的大袋子，底端露出半截木形。,False,1,1,狼,semantics/radical_images/R304.png,curated
+R305,󿴙,U+FFD19,private-use,琴瑟弦轸之形，横笔端部卷曲（瑟所从；形义存疑，待考）,表示/与弦乐器或拨弦发声相关，作为构字部件时大概提示字义与乐器形制、琴瑟一类器物有关。,甲骨文中该部件可低置信地理解为由数条较平行的细长笔画配合横向构件组成，略像并列的弦与其所依附的器身。,True,1,1,瑟,semantics/radical_images/R305.png,curated
+R306,十,U+5341,character,打满了结的纪事绳子,表示满数、全数，或与结绳纪事、计数相关。,甲骨文像一根垂悬的绳子，线上以圆点或短横表示绳结。,False,1,1,甲,semantics/radical_images/R306.png,font
+R307,囿,U+56FF,character,古代帝王游猎的庄园,表示有围垣的苑园或帝王游猎庄园，与围栏、园囿、蓄养活动相关,甲骨文中像封闭式墙垣之内配以草木或成丛林木，呈现四周围合、内部繁茂的形态,False,1,1,畜,semantics/radical_images/R307.png,font
+R308,癸,U+7678,character,用仪器手工测量精确方位,表示用仪器手工测量精确方位。,甲骨文字形像纵横交错的“乂”形，中间交叉，四个方位常加短横指事符号。,False,1,1,癸,semantics/radical_images/R308.png,curated
+R309,皃,U+7683,character,/ 才皃 体皃 状皃颜皃 皃，颂仪也。貌，籀文皃。——《说文 • 皃部》,表示与人的头部形貌、外貌特征相关，源于老人头部长而白的须发表意。,甲骨文字形像“白”与“人”组合，上部示白色须发，下部示人体，突出老人头部长而白的形象。,False,1,1,皃,semantics/radical_images/R309.png,rubbing
+R310,皇,U+7687,character,头戴金制闪光冠冕的帝王,表示帝王、王冠或至尊荣耀相关的意义。,甲骨文中它像一顶上部向外散发光芒的冠帽，帽下有明显垂饰，部分字形还加一横写的“王”。,False,1,1,皇,semantics/radical_images/R310.png,font
+R311,祗,U+7957,character,双膝双手着地，低头祭拜地神,表示祭拜地神、恭敬致拜的动作，与跪地俯首敬拜相关,甲骨文中像一个低头的人形，双膝着地，双手前撑，呈俯伏致敬之状,False,1,1,祗,semantics/radical_images/R311.png,font
+R312,兄,U+5144,character,祭祀时祝祷的族长,表示祭祀时祝祷的主祝者，与祝祷、祭祀相关。,甲骨文像上部一“口”配下部人形，人作挥手舞动之状，后简写成带“口”的人形。,False,1,1,稷,semantics/radical_images/R312.png,curated
+R313,舀,U+8200,character,用盛器将臼中舂好的谷物掏出来,表示从石臼中掏取舂好谷物的动作，与舂捣后取出谷米相关。,甲骨文中该部件可理解为上部像爪手、下部像臼形器，组合成把手伸入器中掏取之状。,False,1,1,稻,semantics/radical_images/R313.png,drawn
+R314,稻穗符,,symbol,稻穗形状,作构件时表示禾稻成熟下垂的穗，与禾谷、成熟义相关。,甲骨文中作顶端弯曲下垂的穗形，带短小的穗粒笔画。,False,1,1,穆,semantics/radical_images/R314.png,symbol
+R315,乍,U+4E4D,character,用刀斧削砍木头，制作器物,表示制作器物、以刀斧砍斫削刻木材的动作；与人为加工创制相关,甲骨文中像刀形匠具配合纵横刻纹，有的刀形上方另加一个缺口以示砍斫,False,1,1,笮,semantics/radical_images/R315.png,curated
+R316,熊,U+718A,character,善于爬树泅水和直立行走的全能型冬眠性大型食肉猛兽，古人常以火攻围猎,表示熊这种善爬树、能泅水、会冬眠的大型食肉猛兽，也与熊类猛兽之义相关。,甲骨文字形像一只张着大嘴的猛兽，上部突出兽口，下部以三个爪形和一个止形写出利爪。,False,1,1,羆,semantics/radical_images/R316.png,font
+R317,羽,U+7FBD,character,覆盖鸟类体表轻韧防水、护身保温的翎毛,表示鸟的翎毛及其覆盖体表、轻韧防水并能护身保温的器官。,甲骨文字形像鸟羽，常画出羽轴与两侧羽枝，有的在下端加羽根，并以重复结构表现羽毛繁多。,False,1,1,習,semantics/radical_images/R317.png,rubbing
+R318,耒,U+8012,character,手扶犁耙，翻土耕地,表示手扶犁耙翻土耕地，与耕作、整地等农事活动相关。,字形像一件下接长柄、前端并列伸出数个短齿的木制耙子，整体呈多齿农具的轮廓。,False,1,1,耤,semantics/radical_images/R318.png,curated
+R319,肩,U+80A9,character,由大块骨骼和大块肌群构成的、富于战斗力的身体器官,表示肩部这一由大块骨骼和大块肌群构成的身体器官，与肩背、骨肉和持械击打所体现的力量相关。,甲骨文字形像一块有分杈的大骨头，有的还画出大块胛骨及其上杈生的骨骼。,False,1,1,肩,semantics/radical_images/R319.png,curated
+R320,复,U+590D,character,往返于城门,表示往返、回返或出入城门这一类意义。,甲骨文字形像中间是城邑，南北两端各有瓮城，旁边加一个倒写的“止”形“夂”表示前来往返。,False,1,1,腹,semantics/radical_images/R320.png,font
+R321,余,U+4F59,character,单柱、无壁的尖顶茅屋,表示单柱无壁的尖顶茅屋一类简易建筑，也常与棚舍、居舍等建筑意义相关。,甲骨文字形上部像尖圆屋顶，下部像一根房柱和横梁，整体如单柱支起的尖顶棚屋，有时屋顶写作“宀”。,False,1,1,舍,semantics/radical_images/R321.png,curated
+R322,虹,U+8679,character,虹弧 虹霓 虹圈 虹吸现象 / 彩虹 飞虹 天虹 虹，螮蝀也，状似虫。—,表示与雨后天空出现的虹霓、彩虹等天象相关，并带有巨大虫龙的神异意味。,甲骨文字形像腰腹拱起的双头神龙，整体呈弧拱状，两端各有张口。,False,1,1,虹,semantics/radical_images/R322.png,font
+R323,蝠,U+8760,character,蝠蛇 / 蝙蝠 果蝠 狐蝠 血蝠 蝙蝠扇 蝙蝠衫 红蝙蝠 蝠，蝙蝠。服翼,表示蝙蝠、飞鼠一类宽翼夜行的翼手动物；与展翼飞行的哺乳动物相关。,甲骨文字形像一只大目、宽翼张开、下有两足的动物，整体呈展翼而立之状。,False,1,1,蝠,semantics/radical_images/R323.png,font
+R324,豰,U+8C70,character,小豕类兽形，上有分叉竖笔、尖顶框状躯体、下接足笔（形义存疑，待考）,表示与谷壳、外皮包裹之类意义相关，常可引申为外壳或包裹层一类表义线索,甲骨文中该部件字形大致像外部包围而内含实形的构造，笔画较收束，带有壳体包裹感,True,1,1,豰,semantics/radical_images/R324.png,rubbing
+R325,貞,U+8C9E,character,方鼎之形，卜辞借鼎为贞，表卜问求定之义,多独用，卜辞中借鼎形表示卜问、贞问。,甲骨文中像方鼎之形，上有两耳，中为方腹，下有足。,False,1,1,貞,semantics/radical_images/R325.png,font
+R326,襾,U+897E,character,襾，覆也。——《说文 • 襾部》,表示覆盖、罩盖之义，与覆蔽或上覆之物相关。,甲骨文中该部件像一个上覆的罩盖，外形近横向展开的盖体，上有可提拿的提手。,False,1,1,賈,semantics/radical_images/R326.png,drawn
+R327,夂,U+5902,character,夂，从后至也。——《说文 • 夂部》,表示与反向行进、恭敬后退相关。,甲骨文像倒写的“止”字，呈反向足形，末笔下捺而上端不出头。,False,1,1,踊,semantics/radical_images/R327.png,curated
+R328,甫,U+752B,character,盆栽花草，观赏盆景,表示盆栽的单株花草、盆景，与栽植观赏植物相关,甲骨文像盆中栽一株植物，常见下部为有提耳或盛土的陶盆，上部为屮形草木，有时加止表示可移动,False,1,1,逋,semantics/radical_images/R328.png,font
+R329,冓,U+5193,character,注：当“冓”作为单纯字件后，篆文再加“水”另造“溝”代替。 古籍有时假借,表示交接、交会或两相对置相关。,甲骨文像两个方向相反、相对并列的鱼笼，呈对交连接之形。,False,1,1,遘,semantics/radical_images/R329.png,curated
+R330,釆,U+91C6,character,兽蹄爪印之形，四点象爪瓣分张，表辨别之义,表示兽类足迹，引申为辨别、分辨之义。,甲骨文中作十字交叉的笔画，四角各有一点，像兽爪的掌与爪瓣。,False,1,1,釆,semantics/radical_images/R330.png,rubbing
+R331,妻,U+59BB,character,男子抢掠女子，强婚生育,表示抢掠女子、强婚婚育之义，与婚配、生育相关。,甲骨文中像一侧为女子生育形、另一侧为手抓取之形的左右组合。,False,1,1,霋,semantics/radical_images/R331.png,font
+R332,非,U+975E,character,责难、诋毁,表示相背、排斥、责难之义，与观念冲突、互相诋毁相关,甲骨文字形像两个相背的人形，其头上各加一横作指事符号,False,1,1,非,semantics/radical_images/R332.png,font
+R333,包围圆,,symbol,不规则圆形外廓，象面部轮廓等圆形包围结构（面所从）,作构件时表示包围在外的圆形轮廓，如面部外廓，不单独成字。,甲骨文中作不规则的圆形或椭圆形外框，将其他构件包在其中。,False,1,1,面,semantics/radical_images/R333.png,symbol
+R334,馘,U+9998,character,割下死敌的耳朵或头颅以表战功 guó,表示斩获敌首或割取敌耳以记战功，与战争俘获和军功凭证相关。,甲骨文中像以武器配合耳形的组合，整体呈一侧为戈形、一侧为耳形的构件特征。,False,1,1,馘,semantics/radical_images/R334.png,curated
+R335,習,U+7FD2,character,羽翎纹之形（习之初文，象鸟数飞振羽）,表示与鸟羽反复振动、练习之义相关，也可引申为驯习、熟习一类意义,甲骨文中该部件多像上下分列的羽翅之形，笔画短斜而对称，呈羽饰反复叠置的样貌,False,1,1,騽,semantics/radical_images/R335.png,font
+R336,鬯,U+9B2F,character,古代用香料调制的高级美酒,表示用香料调制的酒，作为构字部件时与芳香祭酒、香酒之义相关,甲骨文像一个高脚酒杯中置小香囊，有的字形还加系绳悬吊之状,False,1,1,鬯,semantics/radical_images/R336.png,curated
+R337,黹,U+9EF9,character,古代装饰流苏、带有挂扣的精致腰带,表示与装饰流苏、带有挂扣的精致腰带相关。,甲骨文字形像一条下垂且弯曲的腰带，两端各有钩形挂扣，并见流苏下垂之状。,False,1,1,黹,semantics/radical_images/R337.png,curated
+R338,𠑹,U+20479,character,方折框形，开口朝下、右上出长横（形义存疑，待考）,表示人或人形，与人的动作、身份一类的意义相关。,甲骨文中该部件大致像一个侧立而微屈的人形，上部较紧，下部以分叉的笔画写出两腿。,True,1,1,𠑹,semantics/radical_images/R338.png,font
+R339,兮,U+516E,character,吹号“嘘嘘”无力,表示呼气无力、声音亏弱，与吹号气流不足相关,甲骨文中像号角形的“于”上方有两点指事符号，表示比“乎”少一点的气流标记,False,1,1,𠣬,semantics/radical_images/R339.png,curated
+R340,𡴘,U+21D18,character,注：古籍多以“幸”代替“㚔”、“羍”、“𦍒”、“𡴘”。 𡴘，吉而免凶也。,表示以颈枷、脚镣连锁囚犯的拘束刑具之义，与刑罚、防止死囚逃脱相关。,甲骨文字形上部像套于颈部的枷，中下部连出左右分张的脚镣形短笔，整体如脚颈相连的重锁。,False,1,1,𡴘,semantics/radical_images/R340.png,rubbing
+R341,𡿪,U+21FEA,character,凵形框上出三短竖，象水流壅出（川灾类）,表示河川、水流或分条延展之物的意义，常与水道、流动相关。,甲骨文中多见为几笔并列的竖向曲线，线条细长而微弯，整体像分流的水道或丝缕。,False,1,1,𡿪,semantics/radical_images/R341.png,font
+R342,𣎴,U+233B4,character,注：古籍多以“蘖”代替“”、“㮆”和“枿”。 ，古文。从木无头。——《说,表示树木被截去顶梢后的余木、木桩及嫁接改木一类意义。,甲骨文字形像一株“木”的树梢被切除，树干直立、两侧伸枝而顶部平断无头。,False,1,1,𣡌,semantics/radical_images/R342.png,drawn
+R343,𦟀,U+267C0,character,弧形外廓内含曲笔（形义存疑，待考）,与人体、肌肉或内脏一类意义相关，可能用来提示肉体性的类别特征。,甲骨文中该部件大概呈团块状或囊状外形，外围有包裹轮廓，内部带少量弯折或分叉笔画。,True,1,1,𦟀,semantics/radical_images/R343.png,rubbing
+R344,𣎆,U+23386,character,弧形外廓内含曲笔，与𦟀同形类（形义存疑，待考）,表示/与某种具体器物或独体形象相关，但因仅见单例且缺乏现成材料，暂难确指其稳定表义功能,甲骨文中该部件字形应为相对独立的象形轮廓，笔画较简，呈凝缩的单体结构特征,True,1,1,𣎆,semantics/radical_images/R344.png,curated
+R345,𨪐,U+28A90,character,器物之形，上两角上翘、中为横匣、下有圈足（形义存疑，待考）,表示与金属器物或铸造加工相关的意义，具体所指待考。,甲骨文中该部件字形较繁，常见一条中轴竖笔贯穿，左右配以短横、点画和斜笔，整体近似古“金”类构形的繁化形态。,True,1,1,𨪐,semantics/radical_images/R345.png,rubbing
+R346,㠩,U+3829,character,带足的凳形器（巟、荒所从字形；形义存疑，待考）,表示与亡失、昏暗或荒忽一类意义相关，作构字部件时常偏向表义作用。,甲骨文中该部件常见为上部略张展、下部承接的简略轮廓，整体笔画不多而形态有散开下垂之感。,True,1,1,𩢯,semantics/radical_images/R346.png,curated

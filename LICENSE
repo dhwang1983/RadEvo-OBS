@@ -1,0 +1,52 @@
+RadEvo-OBS
+
+This repository contains a dataset and source code, which are licensed separately.
+
+
+1. Dataset
+
+The RadEvo-OBS annotations and derived files in this repository (under dataset/: structure/,
+semantics/radicals.json, semantics/radicals.csv, evolution/, splits/, stats.json) are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+    https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You may share and adapt the material for non-commercial purposes, provided that you give appropriate credit
+by citing the paper listed in README.md and indicate if changes were made.
+
+Third-party material
+
+  dataset/knowledge_base/
+                      The modern-tier decompositions derive from the cjkvi-ids database
+                      (https://github.com/cjkvi/cjkvi-ids), based on the CHISE IDS database, and are
+                      distributed under the GNU General Public License, version 2.
+  dataset/semantics/radical_images/, dataset/synthesized_glyphs/
+                      Radical exemplar glyphs and the glyphs composed from them are provided for
+                      non-commercial research only; rights in the underlying glyph forms remain with
+                      their respective holders.
+  dataset/semantics/  Glosses compiled from published paleographic references remain subject to the
+                      rights of those references.
+  HUST-OBC, EVOBC     Not redistributed here; subject to the terms of their maintainers.
+
+
+2. Source code
+
+The source code in this repository (radevo/, scripts/, run.sh, dataset/tools/) is released under the MIT License.
+
+MIT License
+
+Copyright (c) 2026 Hetao Wu and Da-Han Wang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.

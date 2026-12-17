@@ -1,0 +1,11808 @@
+[
+ {
+  "radical": "又",
+  "n_characters": 209,
+  "persistence_rate": 0.1,
+  "n_descendants": 5,
+  "entropy": 3.032,
+  "descendants": [
+   {
+    "modern": "一",
+    "count": 4
+   },
+   {
+    "modern": "𠂇",
+    "count": 3
+   },
+   {
+    "modern": "寸",
+    "count": 3
+   },
+   {
+    "modern": "扌",
+    "count": 3
+   },
+   {
+    "modern": "爫",
+    "count": 2
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "叉",
+    "count": 1
+   },
+   {
+    "modern": "攵",
+    "count": 1
+   },
+   {
+    "modern": "冫",
+    "count": 1
+   },
+   {
+    "modern": "𠂊",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 14
+   },
+   {
+    "modern": "攵",
+    "count": 14
+   },
+   {
+    "modern": "寸",
+    "count": 10
+   },
+   {
+    "modern": "扌",
+    "count": 9
+   },
+   {
+    "modern": "八",
+    "count": 5
+   },
+   {
+    "modern": "コ",
+    "count": 5
+   },
+   {
+    "modern": "廾",
+    "count": 5
+   },
+   {
+    "modern": "艹",
+    "count": 5
+   },
+   {
+    "modern": "丿",
+    "count": 4
+   },
+   {
+    "modern": "𠂇",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "radical": "口",
+  "n_characters": 125,
+  "persistence_rate": 0.32,
+  "n_descendants": 3,
+  "entropy": 2.659,
+  "descendants": [
+   {
+    "modern": "吅",
+    "count": 2
+   },
+   {
+    "modern": "厶",
+    "count": 2
+   },
+   {
+    "modern": "𢛳",
+    "count": 2
+   },
+   {
+    "modern": "犭",
+    "count": 1
+   },
+   {
+    "modern": "𦣞",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "粦",
+    "count": 1
+   },
+   {
+    "modern": "呂",
+    "count": 1
+   },
+   {
+    "modern": "吕",
+    "count": 1
+   },
+   {
+    "modern": "日",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氵",
+    "count": 7
+   },
+   {
+    "modern": "日",
+    "count": 6
+   },
+   {
+    "modern": "礻",
+    "count": 5
+   },
+   {
+    "modern": "吅",
+    "count": 4
+   },
+   {
+    "modern": "厶",
+    "count": 4
+   },
+   {
+    "modern": "言",
+    "count": 4
+   },
+   {
+    "modern": "合",
+    "count": 3
+   },
+   {
+    "modern": "兄",
+    "count": 3
+   },
+   {
+    "modern": "土",
+    "count": 3
+   },
+   {
+    "modern": "舌",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "radical": "丶",
+  "n_characters": 74,
+  "persistence_rate": 0.068,
+  "n_descendants": 1,
+  "entropy": 1.973,
+  "descendants": [
+   {
+    "modern": "丿",
+    "count": 3
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "單",
+    "count": 1
+   },
+   {
+    "modern": "囱",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "𠃜",
+    "count": 1
+   },
+   {
+    "modern": "水",
+    "count": 1
+   },
+   {
+    "modern": "賁",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氵",
+    "count": 6
+   },
+   {
+    "modern": "丿",
+    "count": 5
+   },
+   {
+    "modern": "母",
+    "count": 3
+   },
+   {
+    "modern": "尞",
+    "count": 3
+   },
+   {
+    "modern": "勹",
+    "count": 2
+   },
+   {
+    "modern": "土",
+    "count": 2
+   },
+   {
+    "modern": "眉",
+    "count": 2
+   },
+   {
+    "modern": "辶",
+    "count": 2
+   },
+   {
+    "modern": "木",
+    "count": 2
+   },
+   {
+    "modern": "⺼",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "radical": "人",
+  "n_characters": 111,
+  "persistence_rate": 0.072,
+  "n_descendants": 5,
+  "entropy": 2.096,
+  "descendants": [
+   {
+    "modern": "亻",
+    "count": 10
+   },
+   {
+    "modern": "从",
+    "count": 3
+   },
+   {
+    "modern": "儿",
+    "count": 3
+   },
+   {
+    "modern": "匕",
+    "count": 2
+   },
+   {
+    "modern": "尸",
+    "count": 2
+   },
+   {
+    "modern": "丂",
+    "count": 1
+   },
+   {
+    "modern": "叹",
+    "count": 1
+   },
+   {
+    "modern": "彳",
+    "count": 1
+   },
+   {
+    "modern": "𠂋",
+    "count": 1
+   },
+   {
+    "modern": "龰",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "亻",
+    "count": 20
+   },
+   {
+    "modern": "儿",
+    "count": 6
+   },
+   {
+    "modern": "尸",
+    "count": 4
+   },
+   {
+    "modern": "从",
+    "count": 3
+   },
+   {
+    "modern": "冖",
+    "count": 3
+   },
+   {
+    "modern": "匕",
+    "count": 3
+   },
+   {
+    "modern": "丿",
+    "count": 3
+   },
+   {
+    "modern": "罒",
+    "count": 3
+   },
+   {
+    "modern": "氵",
+    "count": 3
+   },
+   {
+    "modern": "𡈼",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "radical": "屮",
+  "n_characters": 76,
+  "persistence_rate": 0.039,
+  "n_descendants": 1,
+  "entropy": 2.488,
+  "descendants": [
+   {
+    "modern": "艹",
+    "count": 3
+   },
+   {
+    "modern": "朩",
+    "count": 1
+   },
+   {
+    "modern": "𠂒",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   },
+   {
+    "modern": "凵",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "扌",
+    "count": 1
+   },
+   {
+    "modern": "曰",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "艹",
+    "count": 12
+   },
+   {
+    "modern": "一",
+    "count": 9
+   },
+   {
+    "modern": "十",
+    "count": 5
+   },
+   {
+    "modern": "生",
+    "count": 5
+   },
+   {
+    "modern": "丿",
+    "count": 4
+   },
+   {
+    "modern": "丨",
+    "count": 4
+   },
+   {
+    "modern": "𠂉",
+    "count": 4
+   },
+   {
+    "modern": "𦘒",
+    "count": 3
+   },
+   {
+    "modern": "朩",
+    "count": 2
+   },
+   {
+    "modern": "コ",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "radical": "木",
+  "n_characters": 91,
+  "persistence_rate": 0.374,
+  "n_descendants": 2,
+  "entropy": 2.229,
+  "descendants": [
+   {
+    "modern": "林",
+    "count": 5
+   },
+   {
+    "modern": "朩",
+    "count": 4
+   },
+   {
+    "modern": "白",
+    "count": 1
+   },
+   {
+    "modern": "棥",
+    "count": 1
+   },
+   {
+    "modern": "出",
+    "count": 1
+   },
+   {
+    "modern": "此",
+    "count": 1
+   },
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "壽",
+    "count": 1
+   },
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "囟",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "朩",
+    "count": 10
+   },
+   {
+    "modern": "林",
+    "count": 7
+   },
+   {
+    "modern": "尞",
+    "count": 5
+   },
+   {
+    "modern": "艹",
+    "count": 3
+   },
+   {
+    "modern": "氵",
+    "count": 3
+   },
+   {
+    "modern": "𦥑",
+    "count": 2
+   },
+   {
+    "modern": "禾",
+    "count": 2
+   },
+   {
+    "modern": "刂",
+    "count": 2
+   },
+   {
+    "modern": "坴",
+    "count": 2
+   },
+   {
+    "modern": "棥",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "radical": "止",
+  "n_characters": 92,
+  "persistence_rate": 0.152,
+  "n_descendants": 4,
+  "entropy": 2.023,
+  "descendants": [
+   {
+    "modern": "夂",
+    "count": 2
+   },
+   {
+    "modern": "夊",
+    "count": 2
+   },
+   {
+    "modern": "㞢",
+    "count": 2
+   },
+   {
+    "modern": "辶",
+    "count": 2
+   },
+   {
+    "modern": "夅",
+    "count": 1
+   },
+   {
+    "modern": "𧾷",
+    "count": 1
+   },
+   {
+    "modern": "屮",
+    "count": 1
+   },
+   {
+    "modern": "彳",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "辶",
+    "count": 20
+   },
+   {
+    "modern": "氵",
+    "count": 6
+   },
+   {
+    "modern": "𧾷",
+    "count": 5
+   },
+   {
+    "modern": "彳",
+    "count": 4
+   },
+   {
+    "modern": "夅",
+    "count": 3
+   },
+   {
+    "modern": "夂",
+    "count": 3
+   },
+   {
+    "modern": "口",
+    "count": 3
+   },
+   {
+    "modern": "夊",
+    "count": 3
+   },
+   {
+    "modern": "正",
+    "count": 3
+   },
+   {
+    "modern": "疋",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "radical": "水",
+  "n_characters": 67,
+  "persistence_rate": 0.075,
+  "n_descendants": 1,
+  "entropy": 1.058,
+  "descendants": [
+   {
+    "modern": "氵",
+    "count": 25
+   },
+   {
+    "modern": "川",
+    "count": 1
+   },
+   {
+    "modern": "㇇",
+    "count": 1
+   },
+   {
+    "modern": "亅",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   },
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "䒑",
+    "count": 1
+   },
+   {
+    "modern": "亍",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氵",
+    "count": 56
+   },
+   {
+    "modern": "兆",
+    "count": 1
+   },
+   {
+    "modern": "弱",
+    "count": 1
+   },
+   {
+    "modern": "川",
+    "count": 1
+   },
+   {
+    "modern": "刅",
+    "count": 1
+   },
+   {
+    "modern": "朩",
+    "count": 1
+   },
+   {
+    "modern": "㇇",
+    "count": 1
+   },
+   {
+    "modern": "亅",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "女",
+  "n_characters": 65,
+  "persistence_rate": 0.785,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "每",
+    "count": 3
+   },
+   {
+    "modern": "糸",
+    "count": 2
+   },
+   {
+    "modern": "母",
+    "count": 2
+   },
+   {
+    "modern": "孚",
+    "count": 1
+   },
+   {
+    "modern": "乚",
+    "count": 1
+   },
+   {
+    "modern": "兂",
+    "count": 1
+   },
+   {
+    "modern": "糹",
+    "count": 1
+   },
+   {
+    "modern": "妥",
+    "count": 1
+   },
+   {
+    "modern": "廾",
+    "count": 1
+   },
+   {
+    "modern": "米",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "卩",
+  "n_characters": 59,
+  "persistence_rate": 0.119,
+  "n_descendants": 0,
+  "entropy": 1.946,
+  "descendants": [
+   {
+    "modern": "龴",
+    "count": 1
+   },
+   {
+    "modern": "免",
+    "count": 1
+   },
+   {
+    "modern": "㔾",
+    "count": 1
+   },
+   {
+    "modern": "辟",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "巴",
+    "count": 1
+   },
+   {
+    "modern": "己",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "見",
+    "count": 3
+   },
+   {
+    "modern": "土",
+    "count": 3
+   },
+   {
+    "modern": "一",
+    "count": 2
+   },
+   {
+    "modern": "兀",
+    "count": 2
+   },
+   {
+    "modern": "夊",
+    "count": 2
+   },
+   {
+    "modern": "辟",
+    "count": 2
+   },
+   {
+    "modern": "巴",
+    "count": 2
+   },
+   {
+    "modern": "頁",
+    "count": 2
+   },
+   {
+    "modern": "礻",
+    "count": 2
+   },
+   {
+    "modern": "儿",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "radical": "大",
+  "n_characters": 55,
+  "persistence_rate": 0.218,
+  "n_descendants": 1,
+  "entropy": 2.616,
+  "descendants": [
+   {
+    "modern": "人",
+    "count": 2
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "仄",
+    "count": 1
+   },
+   {
+    "modern": "疒",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "龰",
+    "count": 1
+   },
+   {
+    "modern": "㚘",
+    "count": 1
+   },
+   {
+    "modern": "奇",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "亠",
+    "count": 4
+   },
+   {
+    "modern": "一",
+    "count": 4
+   },
+   {
+    "modern": "人",
+    "count": 3
+   },
+   {
+    "modern": "土",
+    "count": 3
+   },
+   {
+    "modern": "丿",
+    "count": 2
+   },
+   {
+    "modern": "𠂉",
+    "count": 2
+   },
+   {
+    "modern": "卌",
+    "count": 2
+   },
+   {
+    "modern": "舛",
+    "count": 2
+   },
+   {
+    "modern": "鬯",
+    "count": 2
+   },
+   {
+    "modern": "冖",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "radical": "宀",
+  "n_characters": 51,
+  "persistence_rate": 0.588,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "广",
+    "count": 3
+   },
+   {
+    "modern": "穴",
+    "count": 3
+   },
+   {
+    "modern": "冖",
+    "count": 2
+   },
+   {
+    "modern": "攵",
+    "count": 2
+   },
+   {
+    "modern": "几",
+    "count": 1
+   },
+   {
+    "modern": "𦥔",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   },
+   {
+    "modern": "子",
+    "count": 1
+   },
+   {
+    "modern": "𦥯",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "隹",
+  "n_characters": 48,
+  "persistence_rate": 0.521,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "雔",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "鳥",
+    "count": 6
+   },
+   {
+    "modern": "几",
+    "count": 5
+   },
+   {
+    "modern": "雥",
+    "count": 3
+   },
+   {
+    "modern": "蒦",
+    "count": 3
+   },
+   {
+    "modern": "氵",
+    "count": 2
+   },
+   {
+    "modern": "䧹",
+    "count": 2
+   },
+   {
+    "modern": "𣶒",
+    "count": 1
+   },
+   {
+    "modern": "雀",
+    "count": 1
+   },
+   {
+    "modern": "維",
+    "count": 1
+   },
+   {
+    "modern": "罒",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "一",
+  "n_characters": 41,
+  "persistence_rate": 0.146,
+  "n_descendants": 0,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "囗",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "軍",
+    "count": 1
+   },
+   {
+    "modern": "册",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "生",
+    "count": 4
+   },
+   {
+    "modern": "亠",
+    "count": 3
+   },
+   {
+    "modern": "氵",
+    "count": 2
+   },
+   {
+    "modern": "土",
+    "count": 2
+   },
+   {
+    "modern": "丶",
+    "count": 2
+   },
+   {
+    "modern": "丿",
+    "count": 2
+   },
+   {
+    "modern": "忄",
+    "count": 2
+   },
+   {
+    "modern": "𢆸",
+    "count": 1
+   },
+   {
+    "modern": "几",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "目",
+  "n_characters": 47,
+  "persistence_rate": 0.298,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "罒",
+    "count": 1
+   },
+   {
+    "modern": "冃",
+    "count": 1
+   },
+   {
+    "modern": "𥆞",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "罒",
+    "count": 5
+   },
+   {
+    "modern": "鹿",
+    "count": 3
+   },
+   {
+    "modern": "見",
+    "count": 3
+   },
+   {
+    "modern": "亻",
+    "count": 2
+   },
+   {
+    "modern": "直",
+    "count": 2
+   },
+   {
+    "modern": "艹",
+    "count": 2
+   },
+   {
+    "modern": "宀",
+    "count": 2
+   },
+   {
+    "modern": "眉",
+    "count": 2
+   },
+   {
+    "modern": "𡈼",
+    "count": 2
+   },
+   {
+    "modern": "臣",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "radical": "幺",
+  "n_characters": 33,
+  "persistence_rate": 0.061,
+  "n_descendants": 2,
+  "entropy": 2.48,
+  "descendants": [
+   {
+    "modern": "糹",
+    "count": 3
+   },
+   {
+    "modern": "𢆶",
+    "count": 2
+   },
+   {
+    "modern": "糸",
+    "count": 1
+   },
+   {
+    "modern": "龴",
+    "count": 1
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   },
+   {
+    "modern": "爫",
+    "count": 1
+   },
+   {
+    "modern": "系",
+    "count": 1
+   },
+   {
+    "modern": "樂",
+    "count": 1
+   },
+   {
+    "modern": "𢇇",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "糹",
+    "count": 7
+   },
+   {
+    "modern": "𢆶",
+    "count": 3
+   },
+   {
+    "modern": "糸",
+    "count": 2
+   },
+   {
+    "modern": "𤔔",
+    "count": 2
+   },
+   {
+    "modern": "爫",
+    "count": 2
+   },
+   {
+    "modern": "系",
+    "count": 2
+   },
+   {
+    "modern": "䜌",
+    "count": 2
+   },
+   {
+    "modern": "樂",
+    "count": 2
+   },
+   {
+    "modern": "氵",
+    "count": 2
+   },
+   {
+    "modern": "𢆸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丨",
+  "n_characters": 41,
+  "persistence_rate": 0.049,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "十",
+    "count": 1
+   },
+   {
+    "modern": "⺊",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "攵",
+    "count": 9
+   },
+   {
+    "modern": "一",
+    "count": 5
+   },
+   {
+    "modern": "攴",
+    "count": 3
+   },
+   {
+    "modern": "十",
+    "count": 2
+   },
+   {
+    "modern": "爫",
+    "count": 2
+   },
+   {
+    "modern": "林",
+    "count": 2
+   },
+   {
+    "modern": "乂",
+    "count": 2
+   },
+   {
+    "modern": "月",
+    "count": 2
+   },
+   {
+    "modern": "殳",
+    "count": 2
+   },
+   {
+    "modern": "且",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "radical": "圆圈符",
+  "n_characters": 27,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "玄",
+    "count": 1
+   },
+   {
+    "modern": "包",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "土",
+    "count": 2
+   },
+   {
+    "modern": "包",
+    "count": 2
+   },
+   {
+    "modern": "雨",
+    "count": 2
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "邕",
+    "count": 1
+   },
+   {
+    "modern": "桼",
+    "count": 1
+   },
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "𠃍",
+    "count": 1
+   },
+   {
+    "modern": "州",
+    "count": 1
+   },
+   {
+    "modern": "玄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "火",
+  "n_characters": 31,
+  "persistence_rate": 0.452,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "㸚",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "尞",
+    "count": 4
+   },
+   {
+    "modern": "廿",
+    "count": 2
+   },
+   {
+    "modern": "灬",
+    "count": 2
+   },
+   {
+    "modern": "人",
+    "count": 2
+   },
+   {
+    "modern": "⺌",
+    "count": 1
+   },
+   {
+    "modern": "兀",
+    "count": 1
+   },
+   {
+    "modern": "𤇾",
+    "count": 1
+   },
+   {
+    "modern": "力",
+    "count": 1
+   },
+   {
+    "modern": "𦥔",
+    "count": 1
+   },
+   {
+    "modern": "𤆌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "日",
+  "n_characters": 36,
+  "persistence_rate": 0.583,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "白",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "艹",
+    "count": 3
+   },
+   {
+    "modern": "旦",
+    "count": 2
+   },
+   {
+    "modern": "𠦝",
+    "count": 2
+   },
+   {
+    "modern": "禾",
+    "count": 2
+   },
+   {
+    "modern": "𦣻",
+    "count": 1
+   },
+   {
+    "modern": "夊",
+    "count": 1
+   },
+   {
+    "modern": "勿",
+    "count": 1
+   },
+   {
+    "modern": "旾",
+    "count": 1
+   },
+   {
+    "modern": "𦘒",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "戈",
+  "n_characters": 31,
+  "persistence_rate": 0.387,
+  "n_descendants": 1,
+  "entropy": 1.748,
+  "descendants": [
+   {
+    "modern": "弋",
+    "count": 4
+   },
+   {
+    "modern": "戌",
+    "count": 1
+   },
+   {
+    "modern": "上",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "武",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "𢦏",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "弋",
+    "count": 4
+   },
+   {
+    "modern": "𢦏",
+    "count": 3
+   },
+   {
+    "modern": "可",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "戌",
+    "count": 1
+   },
+   {
+    "modern": "上",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "戊",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "日",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "禾",
+  "n_characters": 30,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "厤",
+    "count": 1
+   },
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "木",
+    "count": 2
+   },
+   {
+    "modern": "束",
+    "count": 1
+   },
+   {
+    "modern": "刂",
+    "count": 1
+   },
+   {
+    "modern": "厂",
+    "count": 1
+   },
+   {
+    "modern": "秝",
+    "count": 1
+   },
+   {
+    "modern": "秦",
+    "count": 1
+   },
+   {
+    "modern": "年",
+    "count": 1
+   },
+   {
+    "modern": "它",
+    "count": 1
+   },
+   {
+    "modern": "厤",
+    "count": 1
+   },
+   {
+    "modern": "牛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "刀",
+  "n_characters": 33,
+  "persistence_rate": 0.182,
+  "n_descendants": 1,
+  "entropy": 1.074,
+  "descendants": [
+   {
+    "modern": "刂",
+    "count": 5
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "𠃌",
+    "count": 1
+   },
+   {
+    "modern": "召",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "刂",
+    "count": 12
+   },
+   {
+    "modern": "丿",
+    "count": 3
+   },
+   {
+    "modern": "亡",
+    "count": 3
+   },
+   {
+    "modern": "乍",
+    "count": 2
+   },
+   {
+    "modern": "𠃌",
+    "count": 2
+   },
+   {
+    "modern": "岡",
+    "count": 2
+   },
+   {
+    "modern": "勹",
+    "count": 2
+   },
+   {
+    "modern": "召",
+    "count": 2
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "月",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "矢",
+  "n_characters": 27,
+  "persistence_rate": 0.296,
+  "n_descendants": 0,
+  "entropy": 1.946,
+  "descendants": [
+   {
+    "modern": "厸",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "失",
+    "count": 1
+   },
+   {
+    "modern": "𠂉",
+    "count": 1
+   },
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "丆",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 2
+   },
+   {
+    "modern": "氵",
+    "count": 2
+   },
+   {
+    "modern": "畐",
+    "count": 2
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "夷",
+    "count": 1
+   },
+   {
+    "modern": "𤰇",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "由",
+    "count": 1
+   },
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "彳",
+  "n_characters": 31,
+  "persistence_rate": 0.258,
+  "n_descendants": 1,
+  "entropy": 1.04,
+  "descendants": [
+   {
+    "modern": "廴",
+    "count": 2
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "辶",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "辶",
+    "count": 16
+   },
+   {
+    "modern": "廴",
+    "count": 2
+   },
+   {
+    "modern": "亻",
+    "count": 2
+   },
+   {
+    "modern": "合",
+    "count": 1
+   },
+   {
+    "modern": "𫶧",
+    "count": 1
+   },
+   {
+    "modern": "孚",
+    "count": 1
+   },
+   {
+    "modern": "巛",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "見",
+    "count": 1
+   },
+   {
+    "modern": "寸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "田",
+  "n_characters": 29,
+  "persistence_rate": 0.241,
+  "n_descendants": 1,
+  "entropy": 1.748,
+  "descendants": [
+   {
+    "modern": "畺",
+    "count": 2
+   },
+   {
+    "modern": "鬼",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "由",
+    "count": 1
+   },
+   {
+    "modern": "家",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "十",
+    "count": 3
+   },
+   {
+    "modern": "鬼",
+    "count": 3
+   },
+   {
+    "modern": "畺",
+    "count": 2
+   },
+   {
+    "modern": "白",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "尃",
+    "count": 1
+   },
+   {
+    "modern": "尗",
+    "count": 1
+   },
+   {
+    "modern": "⺆",
+    "count": 1
+   },
+   {
+    "modern": "𠮷",
+    "count": 1
+   },
+   {
+    "modern": "有",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丁",
+  "n_characters": 29,
+  "persistence_rate": 0.034,
+  "n_descendants": 2,
+  "entropy": 1.885,
+  "descendants": [
+   {
+    "modern": "一",
+    "count": 4
+   },
+   {
+    "modern": "口",
+    "count": 3
+   },
+   {
+    "modern": "亅",
+    "count": 1
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "方",
+    "count": 1
+   },
+   {
+    "modern": "邕",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "口",
+    "count": 5
+   },
+   {
+    "modern": "一",
+    "count": 4
+   },
+   {
+    "modern": "厶",
+    "count": 2
+   },
+   {
+    "modern": "正",
+    "count": 2
+   },
+   {
+    "modern": "免",
+    "count": 2
+   },
+   {
+    "modern": "亅",
+    "count": 1
+   },
+   {
+    "modern": "𠂇",
+    "count": 1
+   },
+   {
+    "modern": "⺼",
+    "count": 1
+   },
+   {
+    "modern": "厷",
+    "count": 1
+   },
+   {
+    "modern": "尗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "子",
+  "n_characters": 24,
+  "persistence_rate": 0.417,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "巳",
+    "count": 1
+   },
+   {
+    "modern": "昜",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "孚",
+    "count": 3
+   },
+   {
+    "modern": "亻",
+    "count": 3
+   },
+   {
+    "modern": "𠫓",
+    "count": 2
+   },
+   {
+    "modern": "乚",
+    "count": 1
+   },
+   {
+    "modern": "有",
+    "count": 1
+   },
+   {
+    "modern": "呆",
+    "count": 1
+   },
+   {
+    "modern": "巳",
+    "count": 1
+   },
+   {
+    "modern": "扌",
+    "count": 1
+   },
+   {
+    "modern": "攵",
+    "count": 1
+   },
+   {
+    "modern": "孝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "皿",
+  "n_characters": 24,
+  "persistence_rate": 0.542,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "氵",
+    "count": 5
+   },
+   {
+    "modern": "丁",
+    "count": 2
+   },
+   {
+    "modern": "寍",
+    "count": 2
+   },
+   {
+    "modern": "𬐘",
+    "count": 1
+   },
+   {
+    "modern": "亅",
+    "count": 1
+   },
+   {
+    "modern": "㝉",
+    "count": 1
+   },
+   {
+    "modern": "罒",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "畾",
+    "count": 1
+   },
+   {
+    "modern": "木",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "亼",
+  "n_characters": 22,
+  "persistence_rate": 0.273,
+  "n_descendants": 1,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "今",
+    "count": 4
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "今",
+    "count": 4
+   },
+   {
+    "modern": "辶",
+    "count": 2
+   },
+   {
+    "modern": "合",
+    "count": 2
+   },
+   {
+    "modern": "余",
+    "count": 2
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "㝴",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "壹",
+    "count": 1
+   },
+   {
+    "modern": "俞",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "豕",
+  "n_characters": 24,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "彑",
+    "count": 1
+   },
+   {
+    "modern": "𧰨",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𧰨",
+    "count": 2
+   },
+   {
+    "modern": "彑",
+    "count": 2
+   },
+   {
+    "modern": "鹿",
+    "count": 2
+   },
+   {
+    "modern": "彖",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "丅",
+    "count": 1
+   },
+   {
+    "modern": "攵",
+    "count": 1
+   },
+   {
+    "modern": "耳",
+    "count": 1
+   },
+   {
+    "modern": "古",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "羊",
+  "n_characters": 17,
+  "persistence_rate": 0.176,
+  "n_descendants": 2,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "𦍌",
+    "count": 4
+   },
+   {
+    "modern": "丨",
+    "count": 2
+   },
+   {
+    "modern": "䒑",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "干",
+    "count": 1
+   },
+   {
+    "modern": "卝",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𦍌",
+    "count": 6
+   },
+   {
+    "modern": "丨",
+    "count": 2
+   },
+   {
+    "modern": "馬",
+    "count": 2
+   },
+   {
+    "modern": "享",
+    "count": 1
+   },
+   {
+    "modern": "攵",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "翟",
+    "count": 1
+   },
+   {
+    "modern": "䒑",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "干",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "辛",
+  "n_characters": 22,
+  "persistence_rate": 0.091,
+  "n_descendants": 1,
+  "entropy": 1.332,
+  "descendants": [
+   {
+    "modern": "言",
+    "count": 2
+   },
+   {
+    "modern": "亲",
+    "count": 1
+   },
+   {
+    "modern": "立",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "言",
+    "count": 5
+   },
+   {
+    "modern": "立",
+    "count": 3
+   },
+   {
+    "modern": "几",
+    "count": 3
+   },
+   {
+    "modern": "菐",
+    "count": 2
+   },
+   {
+    "modern": "金",
+    "count": 2
+   },
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "舌",
+    "count": 1
+   },
+   {
+    "modern": "朩",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丂",
+  "n_characters": 23,
+  "persistence_rate": 0.13,
+  "n_descendants": 1,
+  "entropy": 1.748,
+  "descendants": [
+   {
+    "modern": "幵",
+    "count": 2
+   },
+   {
+    "modern": "㇉",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "丁",
+    "count": 1
+   },
+   {
+    "modern": "开",
+    "count": 1
+   },
+   {
+    "modern": "可",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丁",
+    "count": 4
+   },
+   {
+    "modern": "幵",
+    "count": 2
+   },
+   {
+    "modern": "可",
+    "count": 2
+   },
+   {
+    "modern": "寍",
+    "count": 2
+   },
+   {
+    "modern": "氵",
+    "count": 2
+   },
+   {
+    "modern": "雥",
+    "count": 1
+   },
+   {
+    "modern": "𣶒",
+    "count": 1
+   },
+   {
+    "modern": "㇉",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "乎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "肉",
+  "n_characters": 18,
+  "persistence_rate": 0.111,
+  "n_descendants": 2,
+  "entropy": 1.33,
+  "descendants": [
+   {
+    "modern": "月",
+    "count": 2
+   },
+   {
+    "modern": "⺼",
+    "count": 2
+   },
+   {
+    "modern": "夕",
+    "count": 1
+   },
+   {
+    "modern": "虍",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "⺼",
+    "count": 3
+   },
+   {
+    "modern": "月",
+    "count": 2
+   },
+   {
+    "modern": "夗",
+    "count": 2
+   },
+   {
+    "modern": "冫",
+    "count": 2
+   },
+   {
+    "modern": "𠂊",
+    "count": 2
+   },
+   {
+    "modern": "將",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "有",
+    "count": 1
+   },
+   {
+    "modern": "夕",
+    "count": 1
+   },
+   {
+    "modern": "旡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "犬",
+  "n_characters": 17,
+  "persistence_rate": 0.412,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "犭",
+    "count": 1
+   },
+   {
+    "modern": "言",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "犭",
+    "count": 7
+   },
+   {
+    "modern": "火",
+    "count": 1
+   },
+   {
+    "modern": "瓜",
+    "count": 1
+   },
+   {
+    "modern": "良",
+    "count": 1
+   },
+   {
+    "modern": "酋",
+    "count": 1
+   },
+   {
+    "modern": "守",
+    "count": 1
+   },
+   {
+    "modern": "廾",
+    "count": 1
+   },
+   {
+    "modern": "𦬫",
+    "count": 1
+   },
+   {
+    "modern": "貍",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "耳",
+  "n_characters": 21,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "取",
+    "count": 3
+   },
+   {
+    "modern": "執",
+    "count": 1
+   },
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "廷",
+    "count": 1
+   },
+   {
+    "modern": "扌",
+    "count": 1
+   },
+   {
+    "modern": "𡈼",
+    "count": 1
+   },
+   {
+    "modern": "𦔻",
+    "count": 1
+   },
+   {
+    "modern": "聚",
+    "count": 1
+   },
+   {
+    "modern": "馬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "殳",
+  "n_characters": 18,
+  "persistence_rate": 0.556,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "𠘧",
+    "count": 1
+   },
+   {
+    "modern": "又",
+    "count": 1
+   },
+   {
+    "modern": "殸",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "又",
+    "count": 2
+   },
+   {
+    "modern": "殸",
+    "count": 2
+   },
+   {
+    "modern": "朩",
+    "count": 1
+   },
+   {
+    "modern": "般",
+    "count": 1
+   },
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "戠",
+    "count": 1
+   },
+   {
+    "modern": "𠘧",
+    "count": 1
+   },
+   {
+    "modern": "𭚧",
+    "count": 1
+   },
+   {
+    "modern": "癶",
+    "count": 1
+   },
+   {
+    "modern": "攵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "凵",
+  "n_characters": 18,
+  "persistence_rate": 0.056,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "龍",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 3
+   },
+   {
+    "modern": "臼",
+    "count": 3
+   },
+   {
+    "modern": "亅",
+    "count": 2
+   },
+   {
+    "modern": "コ",
+    "count": 2
+   },
+   {
+    "modern": "氶",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "凶",
+    "count": 1
+   },
+   {
+    "modern": "欠",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "央",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "心",
+  "n_characters": 17,
+  "persistence_rate": 0.647,
+  "n_descendants": 1,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "忄",
+    "count": 2
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "忄",
+    "count": 3
+   },
+   {
+    "modern": "𬐘",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "コ",
+    "count": 1
+   },
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "𢖻",
+    "count": 1
+   },
+   {
+    "modern": "乛",
+    "count": 1
+   },
+   {
+    "modern": "粦",
+    "count": 1
+   },
+   {
+    "modern": "畫",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "土",
+  "n_characters": 19,
+  "persistence_rate": 0.263,
+  "n_descendants": 1,
+  "entropy": 1.332,
+  "descendants": [
+   {
+    "modern": "圭",
+    "count": 2
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   },
+   {
+    "modern": "鬲",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 4
+   },
+   {
+    "modern": "丿",
+    "count": 3
+   },
+   {
+    "modern": "丨",
+    "count": 2
+   },
+   {
+    "modern": "坴",
+    "count": 2
+   },
+   {
+    "modern": "圭",
+    "count": 2
+   },
+   {
+    "modern": "十",
+    "count": 1
+   },
+   {
+    "modern": "𠈌",
+    "count": 1
+   },
+   {
+    "modern": "丸",
+    "count": 1
+   },
+   {
+    "modern": "垚",
+    "count": 1
+   },
+   {
+    "modern": "兀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "牛",
+  "n_characters": 18,
+  "persistence_rate": 0.556,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "氵",
+    "count": 2
+   },
+   {
+    "modern": "馬",
+    "count": 2
+   },
+   {
+    "modern": "冗",
+    "count": 1
+   },
+   {
+    "modern": "冘",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "𭷔",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "臽",
+    "count": 1
+   },
+   {
+    "modern": "辛",
+    "count": 1
+   },
+   {
+    "modern": "𬙮",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "八",
+  "n_characters": 17,
+  "persistence_rate": 0.412,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "心",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丷",
+    "count": 3
+   },
+   {
+    "modern": "兄",
+    "count": 1
+   },
+   {
+    "modern": "息",
+    "count": 1
+   },
+   {
+    "modern": "心",
+    "count": 1
+   },
+   {
+    "modern": "𭥴",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "𣎳",
+    "count": 1
+   },
+   {
+    "modern": "分",
+    "count": 1
+   },
+   {
+    "modern": "朮",
+    "count": 1
+   },
+   {
+    "modern": "禾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "戶",
+  "n_characters": 16,
+  "persistence_rate": 0.375,
+  "n_descendants": 1,
+  "entropy": 1.667,
+  "descendants": [
+   {
+    "modern": "尸",
+    "count": 3
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "𠃛",
+    "count": 1
+   },
+   {
+    "modern": "𠁣",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "尸",
+    "count": 3
+   },
+   {
+    "modern": "𢼄",
+    "count": 2
+   },
+   {
+    "modern": "門",
+    "count": 2
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "攵",
+    "count": 1
+   },
+   {
+    "modern": "启",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "𠂉",
+    "count": 1
+   },
+   {
+    "modern": "兆",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "斤",
+  "n_characters": 19,
+  "persistence_rate": 0.737,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丅",
+    "count": 1
+   },
+   {
+    "modern": "𠂆",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丘",
+    "count": 1
+   },
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "丅",
+    "count": 1
+   },
+   {
+    "modern": "𠂆",
+    "count": 1
+   },
+   {
+    "modern": "欠",
+    "count": 1
+   },
+   {
+    "modern": "火",
+    "count": 1
+   },
+   {
+    "modern": "𢦏",
+    "count": 1
+   },
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "示",
+  "n_characters": 18,
+  "persistence_rate": 0.278,
+  "n_descendants": 1,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "礻",
+    "count": 3
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "礻",
+    "count": 11
+   },
+   {
+    "modern": "舌",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "異",
+    "count": 1
+   },
+   {
+    "modern": "右",
+    "count": 1
+   },
+   {
+    "modern": "兄",
+    "count": 1
+   },
+   {
+    "modern": "司",
+    "count": 1
+   },
+   {
+    "modern": "合",
+    "count": 1
+   },
+   {
+    "modern": "果",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "爪",
+  "n_characters": 15,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 0.637,
+  "descendants": [
+   {
+    "modern": "爫",
+    "count": 2
+   },
+   {
+    "modern": "𦥑",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "爫",
+    "count": 4
+   },
+   {
+    "modern": "𤔔",
+    "count": 2
+   },
+   {
+    "modern": "亻",
+    "count": 2
+   },
+   {
+    "modern": "乚",
+    "count": 1
+   },
+   {
+    "modern": "孚",
+    "count": 1
+   },
+   {
+    "modern": "爯",
+    "count": 1
+   },
+   {
+    "modern": "彐",
+    "count": 1
+   },
+   {
+    "modern": "𠂎",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   },
+   {
+    "modern": "罒",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "貝",
+  "n_characters": 14,
+  "persistence_rate": 0.714,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "目",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "寸",
+    "count": 2
+   },
+   {
+    "modern": "㝵",
+    "count": 1
+   },
+   {
+    "modern": "旦",
+    "count": 1
+   },
+   {
+    "modern": "見",
+    "count": 1
+   },
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "目",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "石",
+  "n_characters": 17,
+  "persistence_rate": 0.588,
+  "n_descendants": 0,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "厂",
+    "count": 1
+   },
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "廿",
+    "count": 1
+   },
+   {
+    "modern": "丆",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "厂",
+    "count": 3
+   },
+   {
+    "modern": "广",
+    "count": 2
+   },
+   {
+    "modern": "廿",
+    "count": 2
+   },
+   {
+    "modern": "㫗",
+    "count": 1
+   },
+   {
+    "modern": "秝",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "丆",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "殸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "䇂",
+  "n_characters": 17,
+  "persistence_rate": 0.059,
+  "n_descendants": 1,
+  "entropy": 0.637,
+  "descendants": [
+   {
+    "modern": "立",
+    "count": 2
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "立",
+    "count": 4
+   },
+   {
+    "modern": "辛",
+    "count": 4
+   },
+   {
+    "modern": "王",
+    "count": 2
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "刂",
+    "count": 1
+   },
+   {
+    "modern": "㐅",
+    "count": 1
+   },
+   {
+    "modern": "子",
+    "count": 1
+   },
+   {
+    "modern": "薛",
+    "count": 1
+   },
+   {
+    "modern": "山",
+    "count": 1
+   },
+   {
+    "modern": "𠂤",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "虫",
+  "n_characters": 15,
+  "persistence_rate": 0.4,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "蟲",
+    "count": 1
+   },
+   {
+    "modern": "禹",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "它",
+    "count": 2
+   },
+   {
+    "modern": "扌",
+    "count": 1
+   },
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "亶",
+    "count": 1
+   },
+   {
+    "modern": "殳",
+    "count": 1
+   },
+   {
+    "modern": "朮",
+    "count": 1
+   },
+   {
+    "modern": "㐅",
+    "count": 1
+   },
+   {
+    "modern": "㐄",
+    "count": 1
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "爿",
+  "n_characters": 15,
+  "persistence_rate": 0.467,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "片",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "疒",
+    "count": 3
+   },
+   {
+    "modern": "將",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   },
+   {
+    "modern": "罒",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "夕",
+    "count": 1
+   },
+   {
+    "modern": "𤕻",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   },
+   {
+    "modern": "片",
+    "count": 1
+   },
+   {
+    "modern": "夷",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "阜",
+  "n_characters": 16,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "十",
+    "count": 1
+   },
+   {
+    "modern": "𠂤",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "阝",
+    "count": 11
+   },
+   {
+    "modern": "𠂤",
+    "count": 2
+   },
+   {
+    "modern": "夷",
+    "count": 1
+   },
+   {
+    "modern": "彖",
+    "count": 1
+   },
+   {
+    "modern": "辱",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "升",
+    "count": 1
+   },
+   {
+    "modern": "夅",
+    "count": 1
+   },
+   {
+    "modern": "步",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "月",
+  "n_characters": 16,
+  "persistence_rate": 0.375,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "夕",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "𠂊",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "忄",
+    "count": 2
+   },
+   {
+    "modern": "夕",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "夂",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "子",
+    "count": 1
+   },
+   {
+    "modern": "薛",
+    "count": 1
+   },
+   {
+    "modern": "肖",
+    "count": 1
+   },
+   {
+    "modern": "亘",
+    "count": 1
+   },
+   {
+    "modern": "亙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "雨",
+  "n_characters": 15,
+  "persistence_rate": 0.933,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𠕒",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𠕒",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "弓",
+  "n_characters": 14,
+  "persistence_rate": 0.714,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "身",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "身",
+    "count": 2
+   },
+   {
+    "modern": "寸",
+    "count": 1
+   },
+   {
+    "modern": "𭚧",
+    "count": 1
+   },
+   {
+    "modern": "癶",
+    "count": 1
+   },
+   {
+    "modern": "䠶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "网",
+  "n_characters": 14,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 0.868,
+  "descendants": [
+   {
+    "modern": "罒",
+    "count": 4
+   },
+   {
+    "modern": "㐅",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "罒",
+    "count": 9
+   },
+   {
+    "modern": "岡",
+    "count": 2
+   },
+   {
+    "modern": "卓",
+    "count": 1
+   },
+   {
+    "modern": "鹿",
+    "count": 1
+   },
+   {
+    "modern": "刂",
+    "count": 1
+   },
+   {
+    "modern": "㐅",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   },
+   {
+    "modern": "且",
+    "count": 1
+   },
+   {
+    "modern": "維",
+    "count": 1
+   },
+   {
+    "modern": "䩻",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "糸",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "幺",
+    "count": 1
+   },
+   {
+    "modern": "小",
+    "count": 1
+   },
+   {
+    "modern": "糹",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "糹",
+    "count": 2
+   },
+   {
+    "modern": "幺",
+    "count": 1
+   },
+   {
+    "modern": "小",
+    "count": 1
+   },
+   {
+    "modern": "扁",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "玉",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "王",
+    "count": 1
+   },
+   {
+    "modern": "曲",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "王",
+    "count": 2
+   },
+   {
+    "modern": "菐",
+    "count": 1
+   },
+   {
+    "modern": "曲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "虎",
+  "n_characters": 13,
+  "persistence_rate": 0.462,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "虍",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "虍",
+    "count": 2
+   },
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "㳟",
+    "count": 1
+   },
+   {
+    "modern": "魯",
+    "count": 1
+   },
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "暴",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "匚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "工",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "䲨",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "東",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "者",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "辰",
+  "n_characters": 13,
+  "persistence_rate": 0.769,
+  "n_descendants": 0,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "厂",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   },
+   {
+    "modern": "𠄌",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "辱",
+    "count": 2
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "厂",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   },
+   {
+    "modern": "𠄌",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "馬",
+  "n_characters": 9,
+  "persistence_rate": 0.778,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "灬",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "䩻",
+    "count": 1
+   },
+   {
+    "modern": "罒",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "衣",
+  "n_characters": 13,
+  "persistence_rate": 0.231,
+  "n_descendants": 0,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "衤",
+    "count": 1
+   },
+   {
+    "modern": "𧘇",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "𠅃",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𧘇",
+    "count": 3
+   },
+   {
+    "modern": "衤",
+    "count": 2
+   },
+   {
+    "modern": "亠",
+    "count": 2
+   },
+   {
+    "modern": "辶",
+    "count": 2
+   },
+   {
+    "modern": "𤇾",
+    "count": 1
+   },
+   {
+    "modern": "力",
+    "count": 1
+   },
+   {
+    "modern": "比",
+    "count": 1
+   },
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "𠅃",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "小",
+  "n_characters": 13,
+  "persistence_rate": 0.308,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氵",
+    "count": 3
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "菐",
+    "count": 1
+   },
+   {
+    "modern": "叉",
+    "count": 1
+   },
+   {
+    "modern": "少",
+    "count": 1
+   },
+   {
+    "modern": "雨",
+    "count": 1
+   },
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "臼",
+    "count": 1
+   },
+   {
+    "modern": "雥",
+    "count": 1
+   },
+   {
+    "modern": "火",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "皀",
+  "n_characters": 13,
+  "persistence_rate": 0.154,
+  "n_descendants": 1,
+  "entropy": 1.561,
+  "descendants": [
+   {
+    "modern": "白",
+    "count": 2
+   },
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "㿝",
+    "count": 1
+   },
+   {
+    "modern": "𠧢",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "白",
+    "count": 2
+   },
+   {
+    "modern": "殳",
+    "count": 1
+   },
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "旡",
+    "count": 1
+   },
+   {
+    "modern": "節",
+    "count": 1
+   },
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "郎",
+    "count": 1
+   },
+   {
+    "modern": "乡",
+    "count": 1
+   },
+   {
+    "modern": "食",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "酉",
+  "n_characters": 13,
+  "persistence_rate": 0.462,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "飠",
+    "count": 1
+   },
+   {
+    "modern": "酓",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "酋",
+    "count": 3
+   },
+   {
+    "modern": "礻",
+    "count": 2
+   },
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "寸",
+    "count": 1
+   },
+   {
+    "modern": "犭",
+    "count": 1
+   },
+   {
+    "modern": "果",
+    "count": 1
+   },
+   {
+    "modern": "畐",
+    "count": 1
+   },
+   {
+    "modern": "飠",
+    "count": 1
+   },
+   {
+    "modern": "酓",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丙",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "内",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 2
+   },
+   {
+    "modern": "内",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "冏",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "乂",
+    "count": 1
+   },
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "直",
+    "count": 1
+   },
+   {
+    "modern": "罒",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "囗",
+  "n_characters": 6,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "咼",
+    "count": 1
+   },
+   {
+    "modern": "廾",
+    "count": 1
+   },
+   {
+    "modern": "死",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "自",
+  "n_characters": 5,
+  "persistence_rate": 0.4,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "刂",
+    "count": 1
+   },
+   {
+    "modern": "臬",
+    "count": 1
+   },
+   {
+    "modern": "息",
+    "count": 1
+   },
+   {
+    "modern": "鼻",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "龍",
+  "n_characters": 4,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "舟",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "关",
+    "count": 1
+   },
+   {
+    "modern": "月",
+    "count": 1
+   },
+   {
+    "modern": "㳄",
+    "count": 1
+   },
+   {
+    "modern": "皿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "帚",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "浸",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "匕",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "者",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "匚",
+    "count": 1
+   },
+   {
+    "modern": "虍",
+    "count": 1
+   },
+   {
+    "modern": "𢀡",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𠁥",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "禾",
+    "count": 2
+   },
+   {
+    "modern": "火",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "冊",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𠕁",
+    "count": 1
+   },
+   {
+    "modern": "𠱠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "糹",
+    "count": 1
+   },
+   {
+    "modern": "扁",
+    "count": 1
+   },
+   {
+    "modern": "𠕁",
+    "count": 1
+   },
+   {
+    "modern": "𠱠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "彡",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "𫶧",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "欠",
+  "n_characters": 7,
+  "persistence_rate": 0.571,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "壹",
+    "count": 1
+   },
+   {
+    "modern": "旡",
+    "count": 1
+   },
+   {
+    "modern": "㳄",
+    "count": 1
+   },
+   {
+    "modern": "皿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𠂤",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "𧾷",
+    "count": 1
+   },
+   {
+    "modern": "俞",
+    "count": 1
+   },
+   {
+    "modern": "㐄",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "歺",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "鬲",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "者",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "豆",
+  "n_characters": 4,
+  "persistence_rate": 0.75,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "壹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "㚔",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "𢆉",
+    "count": 1
+   },
+   {
+    "modern": "幸",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "執",
+    "count": 2
+   },
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "𢆉",
+    "count": 1
+   },
+   {
+    "modern": "幸",
+    "count": 1
+   },
+   {
+    "modern": "手",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "京",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 2,
+  "entropy": 1.33,
+  "descendants": [
+   {
+    "modern": "口",
+    "count": 2
+   },
+   {
+    "modern": "亠",
+    "count": 2
+   },
+   {
+    "modern": "小",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "口",
+    "count": 2
+   },
+   {
+    "modern": "亠",
+    "count": 2
+   },
+   {
+    "modern": "小",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "且",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "虘",
+    "count": 2
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "力",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "𠃌",
+    "count": 1
+   },
+   {
+    "modern": "劦",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "𠃌",
+    "count": 1
+   },
+   {
+    "modern": "劦",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "卣",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "𠧪",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "朩",
+    "count": 1
+   },
+   {
+    "modern": "覀",
+    "count": 1
+   },
+   {
+    "modern": "𠧪",
+    "count": 1
+   },
+   {
+    "modern": "差",
+    "count": 1
+   },
+   {
+    "modern": "疒",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "歺",
+  "n_characters": 5,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "歹",
+    "count": 2
+   },
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "朱",
+    "count": 1
+   },
+   {
+    "modern": "比",
+    "count": 1
+   },
+   {
+    "modern": "白",
+    "count": 1
+   },
+   {
+    "modern": "廾",
+    "count": 1
+   },
+   {
+    "modern": "死",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "其",
+  "n_characters": 5,
+  "persistence_rate": 0.4,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "菐",
+    "count": 1
+   },
+   {
+    "modern": "𠫓",
+    "count": 1
+   },
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "廿",
+    "count": 1
+   },
+   {
+    "modern": "米",
+    "count": 1
+   },
+   {
+    "modern": "異",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "卜",
+  "n_characters": 5,
+  "persistence_rate": 0.2,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "乍",
+    "count": 2
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   },
+   {
+    "modern": "𠄌",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   },
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "咼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "單",
+  "n_characters": 5,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "嘼",
+    "count": 1
+   },
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "㽞",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "礻",
+    "count": 2
+   },
+   {
+    "modern": "嘼",
+    "count": 1
+   },
+   {
+    "modern": "守",
+    "count": 1
+   },
+   {
+    "modern": "犭",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "㽞",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "壴",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "豆",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "豆",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "必",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "𢎨",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "鼎",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "貝",
+    "count": 1
+   },
+   {
+    "modern": "刂",
+    "count": 1
+   },
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "𠃊",
+    "count": 1
+   },
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "目",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "山",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "王",
+    "count": 1
+   },
+   {
+    "modern": "菐",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "己",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "弓",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "弓",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "𢎨",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "𧾷",
+    "count": 1
+   },
+   {
+    "modern": "忌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "㫃",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "方",
+    "count": 2
+   },
+   {
+    "modern": "𭻾",
+    "count": 1
+   },
+   {
+    "modern": "𠂉",
+    "count": 1
+   },
+   {
+    "modern": "兆",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "斿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "米",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "禾",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "者",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "禾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "井",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "丹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "亯",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "尤",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "享",
+    "count": 2
+   },
+   {
+    "modern": "丸",
+    "count": 1
+   },
+   {
+    "modern": "𦎫",
+    "count": 1
+   },
+   {
+    "modern": "𠃨",
+    "count": 1
+   },
+   {
+    "modern": "尤",
+    "count": 1
+   },
+   {
+    "modern": "攵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "魚",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   },
+   {
+    "modern": "𠂊",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "鱼",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   },
+   {
+    "modern": "𠂊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "凡",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "𠬝",
+    "count": 1
+   },
+   {
+    "modern": "月",
+    "count": 1
+   },
+   {
+    "modern": "朩",
+    "count": 1
+   },
+   {
+    "modern": "般",
+    "count": 1
+   },
+   {
+    "modern": "䒑",
+    "count": 1
+   },
+   {
+    "modern": "刖",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "匚",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "土",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "匸",
+    "count": 1
+   },
+   {
+    "modern": "若",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "浸",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "首",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "頁",
+    "count": 2
+   },
+   {
+    "modern": "且",
+    "count": 1
+   },
+   {
+    "modern": "系",
+    "count": 1
+   },
+   {
+    "modern": "小",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "鹿",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "臽",
+    "count": 1
+   },
+   {
+    "modern": "攵",
+    "count": 1
+   },
+   {
+    "modern": "林",
+    "count": 1
+   },
+   {
+    "modern": "月",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "㐭",
+  "n_characters": 5,
+  "persistence_rate": 0.2,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "亶",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "亶",
+    "count": 2
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "啚",
+    "count": 1
+   },
+   {
+    "modern": "回",
+    "count": 1
+   },
+   {
+    "modern": "从",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "由",
+  "n_characters": 3,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "束",
+  "n_characters": 5,
+  "persistence_rate": 0.4,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "中",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "中",
+    "count": 1
+   },
+   {
+    "modern": "言",
+    "count": 1
+   },
+   {
+    "modern": "朱",
+    "count": 1
+   },
+   {
+    "modern": "速",
+    "count": 1
+   },
+   {
+    "modern": "弓",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "申",
+  "n_characters": 5,
+  "persistence_rate": 0.2,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "畾",
+    "count": 2
+   },
+   {
+    "modern": "雨",
+    "count": 2
+   },
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "壽",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "乃",
+  "n_characters": 5,
+  "persistence_rate": 0.2,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "𠄎",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "𠄎",
+    "count": 1
+   },
+   {
+    "modern": "夗",
+    "count": 1
+   },
+   {
+    "modern": "辛",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   },
+   {
+    "modern": "可",
+    "count": 1
+   },
+   {
+    "modern": "言",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "中",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丰",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "𠁳",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "𠁳",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "乙",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "囗",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "囗",
+    "count": 1
+   },
+   {
+    "modern": "良",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "于",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "亏",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "亏",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "勹",
+  "n_characters": 5,
+  "persistence_rate": 0.2,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "包",
+    "count": 2
+   },
+   {
+    "modern": "几",
+    "count": 2
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   },
+   {
+    "modern": "飠",
+    "count": 1
+   },
+   {
+    "modern": "鳥",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "庚",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "コ",
+    "count": 1
+   },
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "广",
+    "count": 3
+   },
+   {
+    "modern": "コ",
+    "count": 1
+   },
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "隶",
+    "count": 1
+   },
+   {
+    "modern": "禾",
+    "count": 1
+   },
+   {
+    "modern": "康",
+    "count": 1
+   },
+   {
+    "modern": "𬎾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "臣",
+  "n_characters": 3,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "才",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "𢦏",
+    "count": 2
+   },
+   {
+    "modern": "火",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "夕",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "几",
+    "count": 1
+   },
+   {
+    "modern": "歹",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "爻",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "皕",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "攵",
+    "count": 2
+   },
+   {
+    "modern": "皕",
+    "count": 1
+   },
+   {
+    "modern": "子",
+    "count": 1
+   },
+   {
+    "modern": "𦥯",
+    "count": 1
+   },
+   {
+    "modern": "學",
+    "count": 1
+   },
+   {
+    "modern": "孝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "戉",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "成",
+    "count": 1
+   },
+   {
+    "modern": "𣥂",
+    "count": 1
+   },
+   {
+    "modern": "戌",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𣥂",
+    "count": 2
+   },
+   {
+    "modern": "戌",
+    "count": 2
+   },
+   {
+    "modern": "成",
+    "count": 1
+   },
+   {
+    "modern": "山",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "鳥",
+  "n_characters": 5,
+  "persistence_rate": 0.4,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "灬",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "翟",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "川",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "州",
+    "count": 1
+   },
+   {
+    "modern": "辶",
+    "count": 1
+   },
+   {
+    "modern": "巛",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "𣶒",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "行",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 1.04,
+  "descendants": [
+   {
+    "modern": "彳",
+    "count": 2
+   },
+   {
+    "modern": "亍",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "彳",
+    "count": 2
+   },
+   {
+    "modern": "亍",
+    "count": 1
+   },
+   {
+    "modern": "彡",
+    "count": 1
+   },
+   {
+    "modern": "龰",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "虍",
+  "n_characters": 5,
+  "persistence_rate": 0.4,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "虘",
+    "count": 2
+   },
+   {
+    "modern": "比",
+    "count": 1
+   },
+   {
+    "modern": "白",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "龜",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "禾",
+    "count": 1
+   },
+   {
+    "modern": "火",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "竹",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "冄",
+    "count": 1
+   },
+   {
+    "modern": "冉",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "冄",
+    "count": 1
+   },
+   {
+    "modern": "冉",
+    "count": 1
+   },
+   {
+    "modern": "次",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "豸",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "㣇",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "㣇",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "不",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "來",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "从",
+    "count": 2
+   },
+   {
+    "modern": "回",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "里",
+    "count": 1
+   },
+   {
+    "modern": "𠩺",
+    "count": 1
+   },
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "夕",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "同",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "王",
+    "count": 2
+   },
+   {
+    "modern": "赞",
+    "count": 1
+   },
+   {
+    "modern": "贊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "旬",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "勹",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "勹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "午",
+  "n_characters": 5,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "秦",
+    "count": 1
+   },
+   {
+    "modern": "彳",
+    "count": 1
+   },
+   {
+    "modern": "卸",
+    "count": 1
+   },
+   {
+    "modern": "御",
+    "count": 1
+   },
+   {
+    "modern": "舂",
+    "count": 1
+   },
+   {
+    "modern": "𡗗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "王",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "啚",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "甾",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "異",
+    "count": 1
+   },
+   {
+    "modern": "𢦏",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "巢",
+    "count": 1
+   },
+   {
+    "modern": "甹",
+    "count": 1
+   },
+   {
+    "modern": "只",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "立",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "㚘",
+    "count": 1
+   },
+   {
+    "modern": "竝",
+    "count": 1
+   },
+   {
+    "modern": "白",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "㚘",
+    "count": 1
+   },
+   {
+    "modern": "竝",
+    "count": 1
+   },
+   {
+    "modern": "白",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "翼",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 0.637,
+  "descendants": [
+   {
+    "modern": "羽",
+    "count": 2
+   },
+   {
+    "modern": "立",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "羽",
+    "count": 2
+   },
+   {
+    "modern": "立",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "㐁",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "土",
+    "count": 2
+   },
+   {
+    "modern": "从",
+    "count": 1
+   },
+   {
+    "modern": "卯",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "彐",
+    "count": 1
+   },
+   {
+    "modern": "工",
+    "count": 1
+   },
+   {
+    "modern": "寸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "朿",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "龶",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "龶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "兔",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "貍",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "貍",
+    "count": 1
+   },
+   {
+    "modern": "臼",
+    "count": 1
+   },
+   {
+    "modern": "㲋",
+    "count": 1
+   },
+   {
+    "modern": "吾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "允",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "夋",
+    "count": 1
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "夋",
+    "count": 2
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "高",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "豕",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "五",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "𫝀",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "䀠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𫝀",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "䀠",
+    "count": 1
+   },
+   {
+    "modern": "𤕻",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "冉",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "爯",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "叀",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𤰔",
+    "count": 1
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "專",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "𤰔",
+    "count": 1
+   },
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "𦆕",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "冃",
+  "n_characters": 3,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "㿝",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "飠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "飠",
+    "count": 2
+   },
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "良",
+    "count": 1
+   },
+   {
+    "modern": "包",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "史",
+  "n_characters": 5,
+  "persistence_rate": 0.6,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "事",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "吏",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "事",
+    "count": 1
+   },
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "吏",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "圭",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "土",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "土",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "未",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "辶",
+    "count": 1
+   },
+   {
+    "modern": "曹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "我",
+  "n_characters": 4,
+  "persistence_rate": 0.75,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "丂",
+    "count": 1
+   },
+   {
+    "modern": "禾",
+    "count": 1
+   },
+   {
+    "modern": "𦍌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丮",
+  "n_characters": 5,
+  "persistence_rate": 0.4,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "丸",
+    "count": 1
+   },
+   {
+    "modern": "享",
+    "count": 1
+   },
+   {
+    "modern": "𦎫",
+    "count": 1
+   },
+   {
+    "modern": "𠃨",
+    "count": 1
+   },
+   {
+    "modern": "手",
+    "count": 1
+   },
+   {
+    "modern": "執",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "白",
+  "n_characters": 3,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "用",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "𬎾",
+    "count": 1
+   },
+   {
+    "modern": "先",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "彗",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "コ",
+    "count": 1
+   },
+   {
+    "modern": "丰",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "羽",
+    "count": 1
+   },
+   {
+    "modern": "彐",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "コ",
+    "count": 1
+   },
+   {
+    "modern": "丰",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "羽",
+    "count": 1
+   },
+   {
+    "modern": "彐",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "甲",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "𠂇",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𠂇",
+    "count": 1
+   },
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "⺼",
+    "count": 1
+   },
+   {
+    "modern": "隋",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "离",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "囧",
+  "n_characters": 5,
+  "persistence_rate": 0.4,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "四",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   },
+   {
+    "modern": "明",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "四",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   },
+   {
+    "modern": "明",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "几",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "⺌",
+    "count": 1
+   },
+   {
+    "modern": "冋",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "覃",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "厂",
+    "count": 1
+   },
+   {
+    "modern": "㫗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "万",
+  "n_characters": 4,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 1.748,
+  "descendants": [
+   {
+    "modern": "一",
+    "count": 2
+   },
+   {
+    "modern": "𠃌",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "丏",
+    "count": 1
+   },
+   {
+    "modern": "𣥂",
+    "count": 1
+   },
+   {
+    "modern": "貝",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 2
+   },
+   {
+    "modern": "𠃌",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "丏",
+    "count": 1
+   },
+   {
+    "modern": "𣥂",
+    "count": 1
+   },
+   {
+    "modern": "貝",
+    "count": 1
+   },
+   {
+    "modern": "賓",
+    "count": 1
+   },
+   {
+    "modern": "女",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丑",
+  "n_characters": 4,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "乂",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "凶",
+    "count": 1
+   },
+   {
+    "modern": "𦘒",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "亘",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "旦",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "旦",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "亞",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "亚",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "亚",
+    "count": 1
+   },
+   {
+    "modern": "宗",
+    "count": 1
+   },
+   {
+    "modern": "王",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "亡",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𠃊",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𠃊",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "刅",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "朩",
+    "count": 1
+   },
+   {
+    "modern": "犭",
+    "count": 1
+   },
+   {
+    "modern": "瓜",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "厂",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "ユ",
+    "count": 1
+   },
+   {
+    "modern": "厃",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "亻",
+    "count": 1
+   },
+   {
+    "modern": "ユ",
+    "count": 1
+   },
+   {
+    "modern": "厃",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "壬",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "士",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "𣬉",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "士",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "𣬉",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "冖",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "免",
+    "count": 2
+   },
+   {
+    "modern": "女",
+    "count": 1
+   },
+   {
+    "modern": "子",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "文",
+  "n_characters": 4,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "乂",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "吝",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "乂",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "吝",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "鼄",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "朱",
+    "count": 1
+   },
+   {
+    "modern": "黽",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "朱",
+    "count": 3
+   },
+   {
+    "modern": "歹",
+    "count": 1
+   },
+   {
+    "modern": "言",
+    "count": 1
+   },
+   {
+    "modern": "黽",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "至",
+  "n_characters": 3,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "身",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "乃",
+    "count": 1
+   },
+   {
+    "modern": "⺼",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "乃",
+    "count": 1
+   },
+   {
+    "modern": "⺼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "尸",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "歹",
+    "count": 1
+   },
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "疒",
+    "count": 1
+   },
+   {
+    "modern": "夷",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "屯",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "𡗗",
+    "count": 1
+   },
+   {
+    "modern": "旾",
+    "count": 1
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "黄",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 2,
+  "entropy": 1.55,
+  "descendants": [
+   {
+    "modern": "八",
+    "count": 2
+   },
+   {
+    "modern": "田",
+    "count": 2
+   },
+   {
+    "modern": "廿",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "龷",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "八",
+    "count": 2
+   },
+   {
+    "modern": "田",
+    "count": 2
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "黃",
+    "count": 1
+   },
+   {
+    "modern": "廿",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "龷",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "巳",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "異",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "㣇",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "兓",
+    "count": 1
+   },
+   {
+    "modern": "豕",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "角",
+  "n_characters": 3,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "老",
+  "n_characters": 4,
+  "persistence_rate": 0.25,
+  "n_descendants": 1,
+  "entropy": 0.562,
+  "descendants": [
+   {
+    "modern": "耂",
+    "count": 3
+   },
+   {
+    "modern": "匕",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "耂",
+    "count": 3
+   },
+   {
+    "modern": "匕",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丯",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "彡",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "彡",
+    "count": 1
+   },
+   {
+    "modern": "韋",
+    "count": 1
+   },
+   {
+    "modern": "𣐺",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "冬",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "夂",
+    "count": 1
+   },
+   {
+    "modern": "⺀",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "夂",
+    "count": 1
+   },
+   {
+    "modern": "⺀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "㠯",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "以",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "以",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丩",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "句",
+    "count": 1
+   },
+   {
+    "modern": "勹",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "句",
+    "count": 1
+   },
+   {
+    "modern": "勹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "革",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "雨",
+    "count": 1
+   },
+   {
+    "modern": "䩗",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "冎",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "骨",
+    "count": 1
+   },
+   {
+    "modern": "𭁟",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "骨",
+    "count": 1
+   },
+   {
+    "modern": "𭁟",
+    "count": 1
+   },
+   {
+    "modern": "冂",
+    "count": 1
+   },
+   {
+    "modern": "刂",
+    "count": 1
+   },
+   {
+    "modern": "咼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "乇",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "七",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "七",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "交",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "父",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "父",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "入",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "人",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "人",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "二",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "兂",
+    "count": 1
+   },
+   {
+    "modern": "兀",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "八",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "六",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "阝",
+    "count": 1
+   },
+   {
+    "modern": "坴",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "晶",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "𠫯",
+    "count": 1
+   },
+   {
+    "modern": "彡",
+    "count": 1
+   },
+   {
+    "modern": "生",
+    "count": 1
+   },
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "畾",
+    "count": 1
+   },
+   {
+    "modern": "木",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𠃊",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "匚",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "匚",
+    "count": 1
+   },
+   {
+    "modern": "廴",
+    "count": 1
+   },
+   {
+    "modern": "聿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "甶",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 1.332,
+  "descendants": [
+   {
+    "modern": "丿",
+    "count": 2
+   },
+   {
+    "modern": "㐅",
+    "count": 1
+   },
+   {
+    "modern": "囗",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "囗",
+    "count": 2
+   },
+   {
+    "modern": "丿",
+    "count": 2
+   },
+   {
+    "modern": "㐅",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   },
+   {
+    "modern": "𠂭",
+    "count": 1
+   },
+   {
+    "modern": "⺊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𠦪",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "夲",
+    "count": 1
+   },
+   {
+    "modern": "𠦄",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𡗗",
+    "count": 2
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "天",
+    "count": 1
+   },
+   {
+    "modern": "夲",
+    "count": 1
+   },
+   {
+    "modern": "𠦄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "它",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   },
+   {
+    "modern": "攴",
+    "count": 1
+   },
+   {
+    "modern": "也",
+    "count": 1
+   },
+   {
+    "modern": "㐌",
+    "count": 1
+   },
+   {
+    "modern": "方",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "矛",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "龶",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   },
+   {
+    "modern": "楙",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "龶",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   },
+   {
+    "modern": "楙",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "巾",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "攵",
+    "count": 1
+   },
+   {
+    "modern": "㡀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "彔",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 1.04,
+  "descendants": [
+   {
+    "modern": "氺",
+    "count": 2
+   },
+   {
+    "modern": "彑",
+    "count": 1
+   },
+   {
+    "modern": "彐",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氺",
+    "count": 2
+   },
+   {
+    "modern": "彑",
+    "count": 1
+   },
+   {
+    "modern": "彐",
+    "count": 1
+   },
+   {
+    "modern": "录",
+    "count": 1
+   },
+   {
+    "modern": "纟",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "齊",
+  "n_characters": 3,
+  "persistence_rate": 0.667,
+  "n_descendants": 0,
+  "entropy": 1.792,
+  "descendants": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "丫",
+    "count": 1
+   },
+   {
+    "modern": "刀",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "丫",
+    "count": 1
+   },
+   {
+    "modern": "刀",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "氒",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 1.04,
+  "descendants": [
+   {
+    "modern": "氏",
+    "count": 2
+   },
+   {
+    "modern": "十",
+    "count": 1
+   },
+   {
+    "modern": "勺",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氏",
+    "count": 2
+   },
+   {
+    "modern": "十",
+    "count": 1
+   },
+   {
+    "modern": "勺",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "西",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𠁤",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𠁤",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "早",
+    "count": 1
+   },
+   {
+    "modern": "覀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "寅",
+  "n_characters": 3,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "萬",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 1,
+  "entropy": 0.637,
+  "descendants": [
+   {
+    "modern": "禺",
+    "count": 2
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "禺",
+    "count": 2
+   },
+   {
+    "modern": "艹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "畀",
+  "n_characters": 3,
+  "persistence_rate": 0.333,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丌",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "鼻",
+    "count": 1
+   },
+   {
+    "modern": "氵",
+    "count": 1
+   },
+   {
+    "modern": "丌",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "而",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.792,
+  "descendants": [
+   {
+    "modern": "𦓐",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "或",
+    "count": 1
+   },
+   {
+    "modern": "耳",
+    "count": 1
+   },
+   {
+    "modern": "頁",
+    "count": 1
+   },
+   {
+    "modern": "彡",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𦓐",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "或",
+    "count": 1
+   },
+   {
+    "modern": "耳",
+    "count": 1
+   },
+   {
+    "modern": "頁",
+    "count": 1
+   },
+   {
+    "modern": "彡",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "鹵",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "早",
+    "count": 1
+   },
+   {
+    "modern": "覀",
+    "count": 1
+   },
+   {
+    "modern": "辶",
+    "count": 1
+   },
+   {
+    "modern": "西",
+    "count": 1
+   },
+   {
+    "modern": "卤",
+    "count": 1
+   },
+   {
+    "modern": "𠃊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "麑",
+  "n_characters": 3,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 0.637,
+  "descendants": [
+   {
+    "modern": "鹿",
+    "count": 2
+   },
+   {
+    "modern": "米",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "鹿",
+    "count": 2
+   },
+   {
+    "modern": "コ",
+    "count": 1
+   },
+   {
+    "modern": "比",
+    "count": 1
+   },
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   },
+   {
+    "modern": "米",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "黽",
+  "n_characters": 3,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "幸",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "𢆉",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "辶",
+    "count": 1
+   },
+   {
+    "modern": "兔",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𢆉",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "辶",
+    "count": 1
+   },
+   {
+    "modern": "兔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "缶",
+  "n_characters": 2,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "言",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "音",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "丘",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "疋",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "气",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "𠂉",
+    "count": 1
+   },
+   {
+    "modern": "乁",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "乎",
+    "count": 1
+   },
+   {
+    "modern": "𠂉",
+    "count": 1
+   },
+   {
+    "modern": "乁",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "九",
+  "n_characters": 2,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "云",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "厶",
+    "count": 1
+   },
+   {
+    "modern": "二",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "亥",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "𠂈",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "𠂈",
+    "count": 1
+   },
+   {
+    "modern": "丂",
+    "count": 1
+   },
+   {
+    "modern": "禾",
+    "count": 1
+   },
+   {
+    "modern": "𦍌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "今",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "㇇",
+    "count": 1
+   },
+   {
+    "modern": "亼",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "㇇",
+    "count": 1
+   },
+   {
+    "modern": "亼",
+    "count": 1
+   },
+   {
+    "modern": "奄",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "畐",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "田",
+    "count": 1
+   },
+   {
+    "modern": "𠮛",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "田",
+    "count": 1
+   },
+   {
+    "modern": "𠮛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "兕",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 1.332,
+  "descendants": [
+   {
+    "modern": "凹",
+    "count": 2
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "勹",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "凹",
+    "count": 2
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "勹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "卅",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "川",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "川",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "斗",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "廾",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "干",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "尃",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "卯",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "卩",
+    "count": 1
+   },
+   {
+    "modern": "𠂎",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "卩",
+    "count": 1
+   },
+   {
+    "modern": "𠂎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "厃",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "厂",
+    "count": 1
+   },
+   {
+    "modern": "𠂊",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "厂",
+    "count": 1
+   },
+   {
+    "modern": "𠂊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "門",
+  "n_characters": 2,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "禺",
+  "n_characters": 2,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "𦰩",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "夫",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "廿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "口",
+    "count": 2
+   },
+   {
+    "modern": "廿",
+    "count": 2
+   },
+   {
+    "modern": "龶",
+    "count": 1
+   },
+   {
+    "modern": "夫",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𩫏",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.792,
+  "descendants": [
+   {
+    "modern": "庸",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "回",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "庸",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   },
+   {
+    "modern": "回",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "十",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "周",
+  "n_characters": 2,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "宁",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丁",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丁",
+    "count": 1
+   },
+   {
+    "modern": "宀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "屰",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "䒑",
+    "count": 1
+   },
+   {
+    "modern": "屮",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "䒑",
+    "count": 1
+   },
+   {
+    "modern": "屮",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "帝",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "巾",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "丷",
+    "count": 1
+   },
+   {
+    "modern": "巾",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "廌",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "コ",
+    "count": 1
+   },
+   {
+    "modern": "广",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "コ",
+    "count": 2
+   },
+   {
+    "modern": "广",
+    "count": 2
+   },
+   {
+    "modern": "丨",
+    "count": 2
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "𢖻",
+    "count": 1
+   },
+   {
+    "modern": "乛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "尗",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "弋",
+    "count": 1
+   },
+   {
+    "modern": "叔",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "弋",
+    "count": 1
+   },
+   {
+    "modern": "叔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "戌",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "戊",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "戊",
+    "count": 2
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "𠃌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "禽",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "离",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "离",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "方",
+  "n_characters": 2,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "燕",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "北",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "廿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "北",
+    "count": 1
+   },
+   {
+    "modern": "灬",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "廿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "盾",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "毌",
+    "count": 1
+   },
+   {
+    "modern": "𥃭",
+    "count": 1
+   },
+   {
+    "modern": "𠂆",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "毌",
+    "count": 1
+   },
+   {
+    "modern": "𥃭",
+    "count": 1
+   },
+   {
+    "modern": "𠂆",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "襄",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "𧘇",
+    "count": 1
+   },
+   {
+    "modern": "𠀎",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "吅",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𧘇",
+    "count": 1
+   },
+   {
+    "modern": "𠀎",
+    "count": 1
+   },
+   {
+    "modern": "亠",
+    "count": 1
+   },
+   {
+    "modern": "吅",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "爵",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "𡬠",
+    "count": 1
+   },
+   {
+    "modern": "罒",
+    "count": 1
+   },
+   {
+    "modern": "爫",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𡬠",
+    "count": 1
+   },
+   {
+    "modern": "罒",
+    "count": 1
+   },
+   {
+    "modern": "爫",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "能",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "䏍",
+    "count": 1
+   },
+   {
+    "modern": "𫧇",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "䏍",
+    "count": 1
+   },
+   {
+    "modern": "𫧇",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "象",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "𫩏",
+    "count": 1
+   },
+   {
+    "modern": "𧰨",
+    "count": 1
+   },
+   {
+    "modern": "𠂊",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "爲",
+    "count": 1
+   },
+   {
+    "modern": "𫩏",
+    "count": 1
+   },
+   {
+    "modern": "𧰨",
+    "count": 1
+   },
+   {
+    "modern": "𠂊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "鬼",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   },
+   {
+    "modern": "𠄌",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𠤕",
+  "n_characters": 2,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "交叉环符",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "差",
+    "count": 1
+   },
+   {
+    "modern": "疒",
+    "count": 1
+   },
+   {
+    "modern": "糹",
+    "count": 1
+   },
+   {
+    "modern": "翏",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "臀",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "殿",
+    "count": 1
+   },
+   {
+    "modern": "⺼",
+    "count": 1
+   },
+   {
+    "modern": "几",
+    "count": 1
+   },
+   {
+    "modern": "兀",
+    "count": 1
+   },
+   {
+    "modern": "尸",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "殿",
+    "count": 1
+   },
+   {
+    "modern": "⺼",
+    "count": 1
+   },
+   {
+    "modern": "几",
+    "count": 1
+   },
+   {
+    "modern": "兀",
+    "count": 1
+   },
+   {
+    "modern": "尸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "蝉",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 1,
+  "entropy": 1.04,
+  "descendants": [
+   {
+    "modern": "虫",
+    "count": 2
+   },
+   {
+    "modern": "单",
+    "count": 1
+   },
+   {
+    "modern": "單",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "虫",
+    "count": 2
+   },
+   {
+    "modern": "单",
+    "count": 1
+   },
+   {
+    "modern": "單",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "車",
+  "n_characters": 2,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "長",
+  "n_characters": 2,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "𠄌",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "𠫔",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𠄌",
+    "count": 1
+   },
+   {
+    "modern": "乀",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   },
+   {
+    "modern": "𠫔",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "麗",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "丽",
+    "count": 1
+   },
+   {
+    "modern": "鹿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丽",
+    "count": 1
+   },
+   {
+    "modern": "鹿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "齒",
+  "n_characters": 2,
+  "persistence_rate": 0.5,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𠚕",
+    "count": 1
+   },
+   {
+    "modern": "止",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𠚕",
+    "count": 1
+   },
+   {
+    "modern": "止",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "羍",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "羊",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "羊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "司",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "南",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𠔼",
+    "count": 1
+   },
+   {
+    "modern": "士",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𠔼",
+    "count": 1
+   },
+   {
+    "modern": "士",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "七",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "乚",
+    "count": 1
+   },
+   {
+    "modern": "㇀",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "乚",
+    "count": 1
+   },
+   {
+    "modern": "㇀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "上",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "⺊",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "⺊",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "下",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "卜",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "卜",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "亅",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "尹",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "克",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "古",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "儿",
+    "count": 1
+   },
+   {
+    "modern": "古",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "囟",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "臼",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "兩",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "巾",
+    "count": 1
+   },
+   {
+    "modern": "𠓜",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "巾",
+    "count": 1
+   },
+   {
+    "modern": "𠓜",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "弗",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "豖",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "鼻",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "卌",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "畢",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "早",
+    "count": 1
+   },
+   {
+    "modern": "⺊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "右",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "亚",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "壹",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "墨",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "黑",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "黑",
+    "count": 1
+   },
+   {
+    "modern": "土",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "壺",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "士",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "士",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "夭",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "大",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𦣞",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "妾",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "女",
+    "count": 1
+   },
+   {
+    "modern": "卑",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "枼",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "戠",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "先",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "丵",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "业",
+    "count": 1
+   },
+   {
+    "modern": "𦍌",
+    "count": 1
+   },
+   {
+    "modern": "寸",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "毛",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "巫",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "从",
+    "count": 1
+   },
+   {
+    "modern": "工",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "从",
+    "count": 1
+   },
+   {
+    "modern": "工",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "币",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "巾",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "巾",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "帶",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "巾",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "巾",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "廿",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "弋",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𫠠",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𫠠",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "缠绕符",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "弓",
+    "count": 1
+   },
+   {
+    "modern": "丨",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "穴室符",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "𠂉",
+    "count": 1
+   },
+   {
+    "modern": "日",
+    "count": 1
+   },
+   {
+    "modern": "夊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "齿刀",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "彳",
+    "count": 1
+   },
+   {
+    "modern": "𢽠",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "戊",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "或",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "戈",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "戈",
+    "count": 1
+   },
+   {
+    "modern": "口",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "倒三角符",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "音",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "音",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "拘",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "扌",
+    "count": 1
+   },
+   {
+    "modern": "句",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "扌",
+    "count": 1
+   },
+   {
+    "modern": "句",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "斝",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "斗",
+    "count": 1
+   },
+   {
+    "modern": "吅",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "斗",
+    "count": 1
+   },
+   {
+    "modern": "吅",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "每",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "曲",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "元",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "夊",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "夋",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "比",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "氏",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "求",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "氺",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "氺",
+    "count": 1
+   },
+   {
+    "modern": "丶",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "罙",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "粦",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "爾",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.386,
+  "descendants": [
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "巾",
+    "count": 1
+   },
+   {
+    "modern": "㸚",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "八",
+    "count": 1
+   },
+   {
+    "modern": "巾",
+    "count": 1
+   },
+   {
+    "modern": "㸚",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "橐",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "良",
+    "count": 1
+   },
+   {
+    "modern": "犭",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "󿴙",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "玨",
+    "count": 1
+   },
+   {
+    "modern": "必",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "十",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "甲",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "甲",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "囿",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "玄",
+    "count": 1
+   },
+   {
+    "modern": "田",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "癸",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "天",
+    "count": 1
+   },
+   {
+    "modern": "癶",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "天",
+    "count": 1
+   },
+   {
+    "modern": "癶",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "皃",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "白",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "白",
+    "count": 1
+   },
+   {
+    "modern": "儿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "皇",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "白",
+    "count": 1
+   },
+   {
+    "modern": "王",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "白",
+    "count": 1
+   },
+   {
+    "modern": "王",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "祗",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "氐",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "礻",
+    "count": 1
+   },
+   {
+    "modern": "氐",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "兄",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "畟",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "畟",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "舀",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "稻穗符",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "㣎",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "㣎",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "乍",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "熊",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "羽",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "耒",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "肩",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "戶",
+    "count": 1
+   },
+   {
+    "modern": "⺼",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "戶",
+    "count": 1
+   },
+   {
+    "modern": "⺼",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "复",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "余",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "人",
+    "count": 1
+   },
+   {
+    "modern": "舌",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "虹",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "工",
+    "count": 1
+   },
+   {
+    "modern": "虫",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "工",
+    "count": 1
+   },
+   {
+    "modern": "虫",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "蝠",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "畐",
+    "count": 1
+   },
+   {
+    "modern": "虫",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "畐",
+    "count": 1
+   },
+   {
+    "modern": "虫",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "豰",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.609,
+  "descendants": [
+   {
+    "modern": "豕",
+    "count": 1
+   },
+   {
+    "modern": "殳",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "士",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "豕",
+    "count": 1
+   },
+   {
+    "modern": "殳",
+    "count": 1
+   },
+   {
+    "modern": "冖",
+    "count": 1
+   },
+   {
+    "modern": "士",
+    "count": 1
+   },
+   {
+    "modern": "一",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "貞",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "貝",
+    "count": 1
+   },
+   {
+    "modern": "⺊",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "貝",
+    "count": 1
+   },
+   {
+    "modern": "⺊",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "襾",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": -0.0,
+  "descendants": [
+   {
+    "modern": "覀",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "覀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "夂",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "𧾷",
+    "count": 1
+   },
+   {
+    "modern": "甬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "甫",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "冓",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "釆",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "米",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "米",
+    "count": 1
+   },
+   {
+    "modern": "丿",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "妻",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "非",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "包围圆",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": [
+   {
+    "modern": "丆",
+    "count": 1
+   },
+   {
+    "modern": "囬",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "馘",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "首",
+    "count": 1
+   },
+   {
+    "modern": "或",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "首",
+    "count": 1
+   },
+   {
+    "modern": "或",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "習",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "鬯",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "𠚍",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "匕",
+    "count": 1
+   },
+   {
+    "modern": "𠚍",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "黹",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "业",
+    "count": 1
+   },
+   {
+    "modern": "㡀",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "业",
+    "count": 1
+   },
+   {
+    "modern": "㡀",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𠑹",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "兮",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ },
+ {
+  "radical": "𡴘",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "屰",
+    "count": 1
+   },
+   {
+    "modern": "夭",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "屰",
+    "count": 1
+   },
+   {
+    "modern": "夭",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𡿪",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "夕",
+    "count": 1
+   },
+   {
+    "modern": "巛",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "夕",
+    "count": 1
+   },
+   {
+    "modern": "巛",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𣎴",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "獻",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "木",
+    "count": 1
+   },
+   {
+    "modern": "獻",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𦟀",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 1.099,
+  "descendants": [
+   {
+    "modern": "丮",
+    "count": 1
+   },
+   {
+    "modern": "月",
+    "count": 1
+   },
+   {
+    "modern": "吂",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "丮",
+    "count": 1
+   },
+   {
+    "modern": "月",
+    "count": 1
+   },
+   {
+    "modern": "吂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𣎆",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "䏎",
+    "count": 1
+   },
+   {
+    "modern": "吂",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "䏎",
+    "count": 1
+   },
+   {
+    "modern": "吂",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "𨪐",
+  "n_characters": 1,
+  "persistence_rate": 0.0,
+  "n_descendants": 0,
+  "entropy": 0.693,
+  "descendants": [
+   {
+    "modern": "𠁁",
+    "count": 1
+   },
+   {
+    "modern": "金",
+    "count": 1
+   }
+  ],
+  "descendants_all": [
+   {
+    "modern": "𠁁",
+    "count": 1
+   },
+   {
+    "modern": "金",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "radical": "㠩",
+  "n_characters": 1,
+  "persistence_rate": 1.0,
+  "n_descendants": 0,
+  "entropy": 0.0,
+  "descendants": [],
+  "descendants_all": []
+ }
+]
